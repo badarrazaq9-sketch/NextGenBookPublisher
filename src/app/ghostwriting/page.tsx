@@ -22,9 +22,9 @@ export default function GhostwritingPage() {
           <div className="container-site relative">
             <PageHeader
               kicker="Ghostwriting"
-              title="Your Story, Your Voice,"
-              highlight="Our Words"
-              description="Work one-on-one with an award-winning ghostwriter who learns your voice, respects your vision, and delivers a manuscript that sounds unmistakably like you."
+              title="Ghostwriting Services"
+              highlight="for Authors"
+              description="Hire a ghostwriter who learns your voice and writes your book in it. Fiction, memoir and business books, with full confidentiality."
               align="center"
             />
           </div>
@@ -101,7 +101,7 @@ export default function GhostwritingPage() {
                 <Star size={32} className="mx-auto text-gold-400" fill="currentColor" />
                 <h2 className="mt-6 font-display text-2xl font-bold text-cream md:text-3xl">Why This Service Matters</h2>
                 <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-                  A great ghostwriter doesn't just write they listen. Our writers have credits at Big-5 houses and national bestseller lists. They know how to structure a narrative, build tension, and keep readers turning pages. Most importantly, they know when to get out of the way and let your voice shine through.
+                  A great ghostwriter doesn't just write they listen. Our writers know how to structure a narrative, build tension, and keep readers turning pages. Most importantly, they know when to get out of the way and let your voice shine through.
                 </p>
               </div>
             </Reveal>
@@ -144,10 +144,17 @@ export default function GhostwritingPage() {
                   <Link href="/contact" className="btn-gold inline-flex items-center gap-2">
                     Book a Free Consultation <ArrowRight size={16} />
                   </Link>
-                  <a href="tel:+18885550142" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
+                  <a href="tel:+18434109324" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
                     <Phone size={16} /> Call Us Now
                   </a>
                 </div>
+                <p className="mt-8 text-sm text-muted">
+                  Wondering what it costs first? Read{" "}
+                  <Link href="/blog/how-much-does-a-ghostwriter-cost" className="font-semibold text-gold-300 underline-offset-4 hover:underline">
+                    how much a ghostwriter costs in 2026
+                  </Link>
+                  .
+                </p>
               </div>
             </Reveal>
           </div>

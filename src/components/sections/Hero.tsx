@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight, Star } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import { heroStats } from "@/lib/data";
 
@@ -13,55 +13,45 @@ export default function Hero() {
       </div>
 
       <div className="container-site relative grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
-        {/* Copy */}
+        {/* Copy: rendered directly, not behind a reveal animation, so the
+            H1 paints immediately and the page loads faster. */}
         <div>
-          <Reveal>
-            <span className="kicker">A Premium Publishing House</span>
-          </Reveal>
+          <span className="kicker">Self-Publishing Services for Authors</span>
 
-          <Reveal delay={0.1}>
-            <h1 className="mt-6 font-display text-[2.6rem] font-semibold leading-[1.08] text-cream sm:text-6xl lg:text-[4.2rem]">
-              Where Great Stories
-              <br />
-              Become <span className="text-gold-shimmer italic">Published</span>
-              <br />
-              Legacies.
-            </h1>
-          </Reveal>
+          <h1 className="mt-6 font-display text-[2.6rem] font-semibold leading-[1.08] text-cream sm:text-6xl lg:text-[4.2rem]">
+            How to Publish a Book,
+            <br />
+            From First Draft
+            <br />
+            to <span className="text-gold-shimmer italic">Bookstore.</span>
+          </h1>
 
-          <Reveal delay={0.2}>
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-              From a spark of an idea to a beautifully bound book in readers'
-              hands  NexGen handles ghostwriting, editing, design, publishing,
-              and marketing under one gilded roof. You keep every right and
-              every royalty.
-            </p>
-          </Reveal>
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
+            You finished the manuscript, or you are close. NexGen handles
+            ghostwriting, editing, cover design, publishing and marketing
+            under one roof, for authors in the USA and UK. You keep every
+            right and every royalty.
+          </p>
 
-          <Reveal delay={0.3} className="mt-9 flex flex-wrap items-center gap-4">
+          <div className="mt-9 flex flex-wrap items-center gap-4">
             <a href="#contact" className="btn-gold">
               Start Your Book
               <ArrowRight size={16} />
             </a>
-            <a href="#services" className="btn-outline">
-              Explore Services
+            <a href="/blog/how-to-publish-a-book" className="btn-outline">
+              Read the Publishing Guide
             </a>
-          </Reveal>
+          </div>
 
-          <Reveal delay={0.4} className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3">
-            <div className="flex items-center gap-2">
-              <div className="flex">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} size={15} className="fill-gold-400 text-gold-400" />
-                ))}
-              </div>
-              <span className="text-sm text-cream/70">4.9/5 from 380+ authors</span>
-            </div>
+          <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3">
+            <span className="text-sm text-cream/70">
+              Free 30-minute consultation, no obligation
+            </span>
             <span className="hidden h-4 w-px bg-gold-500/20 sm:block" />
             <span className="text-sm text-cream/70">
-              Trusted by first-time & bestselling authors alike
+              First-time and experienced authors welcome
             </span>
-          </Reveal>
+          </div>
         </div>
 
         {/* Emblem */}

@@ -20,9 +20,9 @@ export default function CoverDesignPage() {
           <div className="container-site relative">
             <PageHeader
               kicker="Cover Design & Typesetting"
-              title="A Cover That Sells, An Interior That"
-              highlight="Reads Beautifully"
-              description="Bespoke cover art and meticulously crafted interior layouts that meet industry standards and captivate readers at first sight."
+              title="Book Cover Design"
+              highlight="Services"
+              description="Book cover design services for authors. Custom cover art and interior typesetting that stand out on a shelf and work at thumbnail size on Amazon."
               align="center"
             />
           </div>
@@ -95,7 +95,7 @@ export default function CoverDesignPage() {
                 <Star size={32} className="mx-auto text-gold-400" fill="currentColor" />
                 <h2 className="mt-6 font-display text-2xl font-bold text-cream md:text-3xl">Why This Service Matters</h2>
                 <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-                  A professional cover signals a professional book. Our designers have created covers for bestsellers across every major genre. They understand market trends, retailer requirements, and the subtle visual cues that make a reader click 'Buy.'
+                  A professional cover signals a professional book. Our designers work across every major genre. They understand market trends, retailer requirements, and the subtle visual cues that make a reader click 'Buy.'
                 </p>
               </div>
             </Reveal>
@@ -136,7 +136,7 @@ export default function CoverDesignPage() {
                   <Link href="/contact" className="btn-gold inline-flex items-center gap-2">
                     Book a Free Consultation <ArrowRight size={16} />
                   </Link>
-                  <a href="tel:+18885550142" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
+                  <a href="tel:+18434109324" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
                     <Phone size={16} /> Call Us Now
                   </a>
                 </div>

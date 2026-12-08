@@ -50,7 +50,7 @@ export async function POST(request: Request) {
     const mailOptions = {
       from: `"NexGen Leads" <${smtpEmail}>`,
       to: adminEmail,
-      subject: `📩 New Lead: ${name} — ${service || "General Inquiry"}`,
+      subject: `New Lead: ${name} — ${service || "General Inquiry"}`,
       replyTo: email,
       html: `
         <!DOCTYPE html>
@@ -143,8 +143,10 @@ export async function POST(request: Request) {
     );
   } catch (error: any) {
     console.error("Contact API Error:", error.message || error);
+    // Generic message to the visitor: never leak the mail provider's
+    // error text (it used to expose Gmail login failures).
     return NextResponse.json(
-      { error: error.message || "Failed to send email. Please try again." },
+      { error: "Something went wrong sending your message. Please try again, or email us directly at hello@nextgenbookpublishers.com." },
       { status: 500 }
     );
   }

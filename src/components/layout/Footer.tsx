@@ -2,15 +2,12 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Facebook, Instagram, Linkedin, Twitter, Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
 import { footerColumns, site } from "@/lib/data";
 
-const socials = [
-  { icon: Facebook, href: "https://facebook.com/nexgenpublishers", label: "Facebook" },
-  { icon: Instagram, href: "https://instagram.com/nexgenpublishers", label: "Instagram" },
-  { icon: Twitter, href: "https://twitter.com/nexgenpublishers", label: "Twitter" },
-  { icon: Linkedin, href: "https://linkedin.com/company/nexgenpublishers", label: "LinkedIn" },
-];
+/* Social links removed Dec 2026: the nexgenpublishers profiles are
+   unverified, and the name is also used by other businesses. Add them
+   back only once the owner confirms they belong to this agency. */
 
 export default function Footer() {
   return (
@@ -29,23 +26,9 @@ export default function Footer() {
             />
           </Link>
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted">
-            A premium publishing house for authors who expect more from first
+            A publishing house for authors who expect more from first
             idea to bookshelf, we craft books that endure.
           </p>
-          <div className="mt-6 flex gap-3">
-            {socials.map(({ icon: Icon, href, label }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={label}
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-gold-500/20 text-gold-300 transition-all duration-300 hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200"
-              >
-                <Icon size={16} />
-              </a>
-            ))}
-          </div>
         </div>
 
         {/* Link columns Services, Company, Legal */}

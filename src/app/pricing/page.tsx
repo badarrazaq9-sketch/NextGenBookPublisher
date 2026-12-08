@@ -118,7 +118,7 @@ const pricingSchema = {
     "@type": "Offer",
     name: plan.name,
     description: plan.description,
-    url: `https://nexgenpublishers.com/contact?plan=${plan.id}`,
+    url: `https://www.nextgenbookpublishers.com/contact?plan=${plan.id}`,
     price: plan.price.replace(/[$,]/g, ""),
     priceCurrency: "USD",
     priceValidUntil: "2026-12-31",
@@ -126,7 +126,7 @@ const pricingSchema = {
     seller: {
       "@type": "LocalBusiness",
       name: "NexGen Book Publishers",
-      telephone: "+1-555-123-4567",
+      telephone: "+1-843-410-9324",
     },
     itemOffered: {
       "@type": "Service",
@@ -134,12 +134,6 @@ const pricingSchema = {
       description: plan.description,
     },
   })),
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "2847",
-    bestRating: "5",
-  },
 };
 
 /* ─────────── Schema: PriceSpecification for each plan ─────────── */

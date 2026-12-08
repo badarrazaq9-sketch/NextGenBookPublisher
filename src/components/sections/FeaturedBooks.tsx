@@ -9,10 +9,10 @@ export default function FeaturedBooks() {
     <section id="books" className="relative py-24 lg:py-32">
       <div className="container-site">
         <SectionHeading
-          kicker="Our Shelf"
-          title="Books we've brought"
-          highlight="into the world."
-          description="A selection of titles ghostwritten, designed, published, and launched by the NexGen studio."
+          kicker="Sample Cover Designs"
+          title="Cover designs from"
+          highlight="the NexGen studio."
+          description="Sample cover designs created by our studio, across fiction, memoir, business and more. Titles and authors shown are illustrative, so you can see the range of genres and styles we design."
         />
 
         <div className="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
@@ -23,7 +23,7 @@ export default function FeaturedBooks() {
                   <div className="relative aspect-[2/3] w-full">
                     <Image
                       src={book.cover}
-                      alt={`${book.title} by ${book.author}  book cover`}
+                      alt={`${book.title}, a sample ${book.genre.toLowerCase()} cover design by NexGen Book Publishers`}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"

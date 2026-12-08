@@ -14,6 +14,7 @@ const navLinks = [
   { label: "Process", href: "/process" },
   { label: "Portfolio", href: "/Ourbook" },
   { label: "Pricing", href: "/pricing" },
+  { label: "Blog", href: "/blog" },
   { label: "FAQ", href: "/Faq" },
   { label: "Contact", href: "/contact" },
 ];

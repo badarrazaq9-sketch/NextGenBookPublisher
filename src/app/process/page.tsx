@@ -67,7 +67,7 @@ const processSteps: ProcessStep[] = [
     icon: Palette,
     title: "Cover & Interior Design",
     description:
-      "Our award-winning designers create a stunning cover that captures your book's essence. Interior formatting ensures a professional reading experience across all formats.",
+      "Our designers create a stunning cover that captures your book's essence. Interior formatting ensures a professional reading experience across all formats.",
     duration: "2–4 Weeks",
     deliverables: [
       "Custom cover design (print + digital)",
@@ -134,11 +134,7 @@ const howToSchema = {
     position: index + 1,
     name: step.title,
     text: step.description,
-    url: `https://nexgenpublishers.com/process#step-${step.number}`,
-    image: {
-      "@type": "ImageObject",
-      url: `https://nexgenpublishers.com/images/process/step-${step.number}.jpg`,
-    },
+    url: `https://www.nextgenbookpublishers.com/process#step-${step.number}`,
   })),
 };
 
@@ -150,14 +146,14 @@ const serviceSchema = {
   provider: {
     "@type": "LocalBusiness",
     name: "NexGen Book Publishers",
-    telephone: "+1-555-123-4567",
+    telephone: "+1-843-410-9324",
     email: "hello@nexgenpublishers.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "123 Publishing Ave",
-      addressLocality: "New York",
-      addressRegion: "NY",
-      postalCode: "10001",
+      streetAddress: "1320 Main St, Suite 300",
+      addressLocality: "Columbia",
+      addressRegion: "SC",
+      postalCode: "29201",
       addressCountry: "US",
     },
   },
@@ -182,7 +178,7 @@ const serviceSchema = {
       },
     })),
   },
-  url: "https://nexgenpublishers.com/process",
+  url: "https://www.nextgenbookpublishers.com/process",
 };
 
 /* ─────────── Components ─────────── */

@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ArrowRight, PenTool, FileText, Palette, BookOpen, BarChart3, Sparkles, Phone } from "lucide-react";
+import { Check, ArrowRight, PenTool, FileText, Palette, BookOpen, BarChart3, Headphones, Phone } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import PageHeader from "@/components/ui/PageHeader";
@@ -29,11 +29,11 @@ const services: ServiceDetail[] = [
     id: "ghostwriting",
     icon: PenTool,
     title: "Ghostwriting",
-     href: "/services/ghostwriting",   // ← ADD
+     href: "/ghostwriting",   // ← ADD
     image: "/services/ghostwriting.png", // ← ADD
     shortDesc: "Your voice, our words  professionally written manuscripts that sound exactly like you.",
     fullDesc:
-      "Our elite ghostwriting team transforms your ideas, expertise, and stories into compelling manuscripts. Whether it's a memoir, business book, or fiction novel, we capture your unique voice while delivering publishable quality prose. Every project includes unlimited revisions and full confidentiality.",
+      "Our ghostwriting team transforms your ideas, expertise, and stories into compelling manuscripts. Whether it's a memoir, business book, or fiction novel, we capture your unique voice while delivering publishable quality prose. Every project includes unlimited revisions and full confidentiality.",
     features: [
       "Dedicated ghostwriter matched to your genre",
       "In-depth interviews & research",
@@ -50,7 +50,7 @@ const services: ServiceDetail[] = [
     image: "/services/editing.png",
     shortDesc: "From developmental editing to proofreading  polish your manuscript to perfection.",
     fullDesc:
-      "Our editorial team includes former acquisitions editors from major publishing houses. We offer three tiers: developmental editing (structure & story), copy editing (grammar & style), and proofreading (final polish). Each tier ensures your book meets industry standards.",
+      "Our editorial team includes experienced editors who have worked across traditional and independent publishing. We offer three tiers: developmental editing (structure & story), copy editing (grammar & style), and proofreading (final polish). Each tier ensures your book meets industry standards.",
     features: [
       "Developmental, copy, and line editing",
       "Chicago Manual of Style compliance",
@@ -65,9 +65,9 @@ const services: ServiceDetail[] = [
     title: "Cover Design",
      href: "/services/cover-design-typesetting",
     image: "/services/design.png",
-    shortDesc: "Stunning covers that sell  designed by award-winning cover artists.",
+    shortDesc: "Stunning covers that sell  designed by experienced cover artists.",
     fullDesc:
-      "Your book cover is your #1 marketing tool. Our designers have created covers for New York Times bestsellers. We deliver print-ready files, eBook covers, 3D mockups, and social media banners  all designed to make readers stop scrolling and start buying.",
+      "Your book cover is your #1 marketing tool. Our designers have created covers across every major genre. We deliver print-ready files, eBook covers, 3D mockups, and social media banners  all designed to make readers stop scrolling and start buying.",
     features: [
       "Custom original artwork  no templates",
       "Print + eBook + audiobook covers",
@@ -106,25 +106,25 @@ const services: ServiceDetail[] = [
       "Amazon Advertising (AMS) management",
       "Social media launch campaigns",
       "Email list building & newsletters",
-      "Book review outreach (50+ reviewers)",
+      "Book review outreach",
       "Press release & media pitching",
     ],
   },
   {
-    id: "branding",
-    icon: Sparkles,
-    title: "Author Branding",
-     href: "/services/audiobook-production", // or create /services/branding
-    image: "/services/branding.png",
-    shortDesc: "Build a brand that readers remember  websites, logos, and social presence.",
+    id: "audiobook",
+    icon: Headphones,
+    title: "Audiobook Production",
+    href: "/audiobook-production",
+    image: "",
+    shortDesc: "Studio-grade audio that brings your book to life for listeners on Audible, Apple Books and Spotify.",
     fullDesc:
-      "Successful authors are brands. We create cohesive author branding including custom websites, logos, social media kits, email signatures, and brand guidelines. Stand out in a crowded market with a professional presence that converts browsers into buyers.",
+      "Your book, performed. Professional narration, studio mastering and distribution to Audible, Apple Books, Spotify and library platforms. Your audiobook is produced to the same standard as your print and ebook editions.",
     features: [
-      "Custom author website design",
-      "Logo & visual identity system",
-      "Social media branding kit",
-      "Email signature & stationery",
-      "Brand guidelines document",
+      "Pro narrator casting",
+      "Studio mastering",
+      "ACX-ready delivery",
+      "Audible, Apple Books & Spotify",
+      "Full rights stay with you",
     ],
   },
 ];
@@ -138,18 +138,24 @@ function ServiceCard({ service, index }: { service: ServiceDetail; index: number
   return (
     <Reveal delay={index * 0.1}>
       <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-        {/* Image / Icon Placeholder */}
+        {/* Image / Icon panel */}
         <div className={`relative overflow-hidden rounded-2xl border border-gold-500/10 ${!isEven ? "lg:order-2" : ""}`}>
-  <Link href={service.href} className="block relative aspect-[4/3]">
-    <Image
-      src={service.image}
-      alt={service.title}
-      fill
-      className="object-cover transition-transform duration-700 hover:scale-105"
-      sizes="(max-width: 1024px) 100vw, 50vw"
-    />
-    <div className="absolute inset-0 bg-gradient-to-t from-ink-900/60 to-transparent" />
-  </Link>
+  {service.image ? (
+    <Link href={service.href} className="block relative aspect-[4/3]">
+      <Image
+        src={service.image}
+        alt={service.title}
+        fill
+        className="object-cover transition-transform duration-700 hover:scale-105"
+        sizes="(max-width: 1024px) 100vw, 50vw"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink-900/60 to-transparent" />
+    </Link>
+  ) : (
+    <Link href={service.href} className="flex aspect-[4/3] items-center justify-center bg-gradient-to-br from-gold-500/15 via-ink-800 to-ink-900">
+      <Icon size={72} className="text-gold-400/60" strokeWidth={1} />
+    </Link>
+  )}
 </div>
 
         {/* Content */}

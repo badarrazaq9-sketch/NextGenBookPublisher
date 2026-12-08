@@ -1,45 +1,50 @@
-import { Quote, Star } from "lucide-react";
+import { ArrowRight, PenLine } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
-import { testimonials } from "@/lib/data";
 
+/* The old testimonials on this site were invented, including names that
+   were also the supposed authors of invented books, so they were removed
+   in Dec 2026. This section is an honest call to action instead. Add
+   real author testimonials here only when they are genuine and the
+   author has agreed to be named. */
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="relative py-24 lg:py-32">
+    <section id="authors" className="relative py-24 lg:py-32">
       <div className="container-site">
         <SectionHeading
-          kicker="Authors Speak"
-          title="Trusted by the writers"
-          highlight="behind the books."
-          description="First-time memoirists, CEOs, and career novelists  here's what they say about publishing with NexGen."
+          kicker="For Authors"
+          title="Your book could be"
+          highlight="the next one."
+          description="Every published book starts the same way: an author decides to finish it. If that is where you are, talk to us about the next step."
         />
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {testimonials.map((t, i) => (
-            <Reveal key={t.name} delay={(i % 4) * 0.08}>
-              <figure className="card-surface flex h-full flex-col p-7 transition-all duration-500 hover:-translate-y-1.5 hover:border-gold-500/30">
-                <Quote size={26} className="text-gold-500/50" />
-                <div className="mt-4 flex gap-0.5">
-                  {Array.from({ length: 5 }).map((_, s) => (
-                    <Star key={s} size={13} className="fill-gold-400 text-gold-400" />
-                  ))}
-                </div>
-                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-cream/80">
-                  “{t.quote}”
-                </blockquote>
-                <figcaption className="mt-6 flex items-center gap-3 border-t border-gold-500/10 pt-5">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-full border border-gold-500/30 bg-gold-500/10 font-display text-sm font-semibold text-gold-300">
-                    {t.initials}
-                  </span>
-                  <div>
-                    <p className="text-sm font-semibold text-cream">{t.name}</p>
-                    <p className="text-xs text-muted">{t.role}</p>
-                  </div>
-                </figcaption>
-              </figure>
-            </Reveal>
-          ))}
-        </div>
+        <Reveal className="mt-14">
+          <div className="relative overflow-hidden rounded-3xl border border-gold-500/25 bg-gradient-to-br from-ink-700 via-ink-800 to-ink-900 px-8 py-14 text-center sm:px-16">
+            <div className="pointer-events-none absolute left-1/2 top-0 h-72 w-[720px] -translate-x-1/2 rounded-full bg-gold-500/10 blur-[100px]" />
+            <div className="relative">
+              <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold-500/30 bg-gold-500/10 text-gold-300">
+                <PenLine size={22} />
+              </span>
+              <h3 className="mx-auto mt-6 max-w-xl font-display text-2xl font-semibold text-cream sm:text-3xl">
+                Are you a NexGen author with a story to share?
+              </h3>
+              <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-muted">
+                We would love to hear how publishing with us went, in your own
+                words. And if you have not published with us yet, book a free
+                consultation and tell us about your book.
+              </p>
+              <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+                <a href="/contact" className="btn-gold">
+                  Book a Free Consultation
+                  <ArrowRight size={16} />
+                </a>
+                <a href="/blog/how-to-publish-a-book" className="btn-outline">
+                  Read the Publishing Guide
+                </a>
+              </div>
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

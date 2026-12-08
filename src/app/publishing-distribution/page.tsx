@@ -23,9 +23,9 @@ export default function PublishingPage() {
           <div className="container-site relative">
             <PageHeader
               kicker="Publishing & Distribution"
-              title="Your Name, Your ISBN,"
-              highlight="Global Reach"
-              description="We publish under your name with full ISBN registration and distribute to Amazon, Barnes & Noble, and 40,000+ retailers worldwide."
+              title="Book Publishing and"
+              highlight="Distribution"
+              description="Book publishing and distribution for authors. We publish under your name with full ISBN registration and distribute to Amazon, Barnes and Noble, and 40,000+ retailers worldwide."
               align="center"
             />
           </div>
@@ -139,7 +139,7 @@ export default function PublishingPage() {
                   <Link href="/contact" className="btn-gold inline-flex items-center gap-2">
                     Book a Free Consultation <ArrowRight size={16} />
                   </Link>
-                  <a href="tel:+18885550142" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
+                  <a href="tel:+18434109324" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
                     <Phone size={16} /> Call Us Now
                   </a>
                 </div>

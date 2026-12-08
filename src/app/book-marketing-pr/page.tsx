@@ -21,9 +21,9 @@ export default function MarketingPage() {
           <div className="container-site relative">
             <PageHeader
               kicker="Book Marketing & PR"
-              title="Launch Campaigns That"
-              highlight="Hit Bestseller Lists"
-              description="Strategic marketing, press outreach, and platform building that put your book in front of the readers who will love it most."
+              title="Book Marketing and"
+              highlight="PR Services"
+              description="Book marketing and PR services for authors with a finished book. Launch campaigns, Amazon ads, press outreach and author platform building."
               align="center"
             />
           </div>
@@ -96,7 +96,7 @@ export default function MarketingPage() {
                 <Star size={32} className="mx-auto text-gold-400" fill="currentColor" />
                 <h2 className="mt-6 font-display text-2xl font-bold text-cream md:text-3xl">Why This Service Matters</h2>
                 <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-                  A book without marketing is a book without readers. Our marketing team has launched titles onto category bestseller lists and secured coverage in major publications. We treat every launch like the event it deserves to be.
+                  A book without marketing is a book without readers. Our marketing team builds focused launch campaigns and press outreach for every book. We treat every launch like the event it deserves to be.
                 </p>
               </div>
             </Reveal>
@@ -137,7 +137,7 @@ export default function MarketingPage() {
                   <Link href="/contact" className="btn-gold inline-flex items-center gap-2">
                     Book a Free Consultation <ArrowRight size={16} />
                   </Link>
-                  <a href="tel:+18885550142" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
+                  <a href="tel:+18434109324" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
                     <Phone size={16} /> Call Us Now
                   </a>
                 </div>
