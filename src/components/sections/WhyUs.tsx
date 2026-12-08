@@ -44,7 +44,7 @@ export default function WhyUs() {
             </h2>
             <p className="max-w-xl text-base leading-relaxed text-muted">
               We built NexGen for authors who refuse to choose between creative
-              control and professional polish. You get a Big-5 caliber team 
+              control and professional polish. You get an experienced team
               and a contract that keeps the book entirely, legally yours.
             </p>
           </Reveal>

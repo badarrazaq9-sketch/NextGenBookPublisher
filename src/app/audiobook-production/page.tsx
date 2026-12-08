@@ -20,9 +20,9 @@ export default function AudiobookPage() {
           <div className="container-site relative">
             <PageHeader
               kicker="Audiobook Production"
-              title="Studio-Grade Audio That"
-              highlight="Brings Stories to Life"
-              description="Professional narration, engineering, and distribution to Audible, Apple Books, Spotify, and beyond."
+              title="Audiobook Production"
+              highlight="Services"
+              description="Audiobook production services for authors. Professional narration, studio mastering and distribution to Audible, Apple Books, Spotify and beyond."
               align="center"
             />
           </div>
@@ -95,7 +95,7 @@ export default function AudiobookPage() {
                 <Star size={32} className="mx-auto text-gold-400" fill="currentColor" />
                 <h2 className="mt-6 font-display text-2xl font-bold text-cream md:text-3xl">Why This Service Matters</h2>
                 <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-                  Audiobooks aren't just read aloud they're performed. Our narrators are actors and voice artists who understand pacing, emotion, and character distinction. Combined with broadcast-quality engineering, your audiobook will sound indistinguishable from a Big-5 production.
+                  Audiobooks aren't just read aloud they're performed. Our narrators are actors and voice artists who understand pacing, emotion, and character distinction. Combined with broadcast-quality engineering, your audiobook will sound like a professional studio production.
                 </p>
               </div>
             </Reveal>
@@ -136,7 +136,7 @@ export default function AudiobookPage() {
                   <Link href="/contact" className="btn-gold inline-flex items-center gap-2">
                     Book a Free Consultation <ArrowRight size={16} />
                   </Link>
-                  <a href="tel:+18885550142" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
+                  <a href="tel:+18434109324" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
                     <Phone size={16} /> Call Us Now
                   </a>
                 </div>

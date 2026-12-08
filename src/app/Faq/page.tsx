@@ -100,7 +100,7 @@ const faqs: FAQ[] = [
     category: "Marketing",
     question: "Will my book become a bestseller?",
     answer:
-      "While we can't guarantee bestseller status (no one can), our marketing strategies have helped 35+ of our authors achieve bestseller status on Amazon and other platforms. We focus on building a strong launch, gathering reviews, and creating sustained visibility. Success depends on genre, market conditions, and marketing investment.",
+      "While we can't guarantee bestseller status (no one can), our marketing focuses on building a strong launch, gathering reviews, and creating sustained visibility. Success depends on genre, market conditions, and marketing investment.",
   },
   {
     category: "Support",
@@ -139,15 +139,15 @@ const businessSchema = {
   name: "NexGen Book Publishers",
   description:
     "Premium book publishing services including ghostwriting, editing, cover design, publishing, and marketing. Serving authors nationwide.",
-  url: "https://nexgenpublishers.com/faq",
-  telephone: "+1-555-123-4567",
+  url: "https://www.nextgenbookpublishers.com/Faq",
+  telephone: "+1-843-410-9324",
   email: "hello@nexgenpublishers.com",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "123 Publishing Ave",
-    addressLocality: "New York",
-    addressRegion: "NY",
-    postalCode: "10001",
+    streetAddress: "1320 Main St, Suite 300",
+    addressLocality: "Columbia",
+    addressRegion: "SC",
+    postalCode: "29201",
     addressCountry: "US",
   },
   openingHoursSpecification: [
@@ -160,7 +160,7 @@ const businessSchema = {
   ],
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+1-555-123-4567",
+    telephone: "+1-843-410-9324",
     contactType: "customer service",
     availableLanguage: ["English"],
   },
@@ -299,11 +299,11 @@ export default function FAQPage() {
                     <ArrowRight size={14} />
                   </a>
                   <a
-                    href="tel:+15551234567"
+                    href="tel:+18434109324"
                     className="inline-flex items-center gap-2 text-sm font-medium text-cream/75 transition-colors hover:text-gold-300"
                   >
                     <Phone size={14} className="text-gold-400" />
-                    +1 (555) 123-4567
+                    +1 (843) 410-9324
                   </a>
                 </div>
               </div>

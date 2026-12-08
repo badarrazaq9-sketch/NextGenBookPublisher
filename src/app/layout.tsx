@@ -14,32 +14,37 @@ const inter = Inter({
   display: "swap",
 });
 
-import { orgSchema, localSchema, siteName } from "@/lib/seo";
+import { orgSchema, localSchema, siteName, siteUrl, ogImage } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.nextgenbookpublishers.com"),
   title: {
-    default: `${siteName} | Premium Ghostwriting & Publishing House`,
+    default: "How to Publish a Book | NexGen Book Publishers",
     template: `%s | ${siteName}`,
   },
   description:
-    "A premium publishing house for authors who expect more. Ghostwriting, editing, design, publishing, and marketing under one roof. You keep 100% rights & royalties.",
+    "How to publish a book in the USA, from finished manuscript to a book readers can buy. Ghostwriting, editing, cover design, publishing and marketing under one roof. You keep every right and royalty.",
   keywords: [
-    "book publishers",
-    "ghostwriting services",
-    "self publishing",
-    "book editing",
-    "cover design",
-    "audiobook production",
-    "book marketing",
-    "ISBN registration",
-    "Columbia SC publishers",
+    "how to publish a book",
     "publish my book",
+    "self-publishing services",
+    "book publishing companies USA",
+    "ghostwriting services",
+    "hire a ghostwriter",
+    "book editing services",
+    "book cover design services",
+    "ebook publishing services",
+    "book marketing services",
+    "audiobook production services",
+    "how much does it cost to publish a book",
   ],
   authors: [{ name: siteName }],
   creator: siteName,
   publisher: siteName,
+  alternates: {
+    canonical: siteUrl,
+  },
   robots: {
     index: true,
     follow: true,
@@ -56,18 +61,22 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.nextgenbookpublishers.com",
     siteName,
-    title: `${siteName} | Premium Ghostwriting & Publishing House`,
+    title: "How to Publish a Book | NexGen Book Publishers",
     description:
       "From first draft to global distribution. You keep every right and every royalty.",
+    images: [{ url: ogImage, width: 1200, height: 630, alt: "NexGen Book Publishers" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: siteName,
-    description: "Premium ghostwriting & publishing house. You keep 100% rights & royalties.",
+    title: "How to Publish a Book | NexGen Book Publishers",
+    description: "Ghostwriting, editing, cover design, publishing and marketing. You keep every right and royalty.",
+    images: [ogImage],
   },
-verification: {
-  google: "U8umgHsbByMjxcJOCrT2vA9LZMwqe1syXf_Eyz7-OIo",
-},
+  verification: {
+    // Old tag kept so any existing verification tied to it is not broken.
+    // New tag verifies the property under Kelley Jackson in Search Console.
+    google: ["U8umgHsbByMjxcJOCrT2vA9LZMwqe1syXf_Eyz7-OIo", "_qAO9jnFGVB6jvbA0JXZRzPoOAOWulLtTrIQ-IODdM8"],
+  },
 };
 
 export default function RootLayout({
@@ -76,7 +85,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
       <body className="font-sans">
-                <JsonLd data={[orgSchema, localSchema]} />
+        <JsonLd data={[orgSchema, localSchema]} />
 
         {children}</body>
     </html>

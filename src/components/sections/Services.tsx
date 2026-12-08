@@ -31,7 +31,7 @@ export default function Services() {
           kicker="What We Do"
           title="Every chapter of publishing,"
           highlight="mastered."
-          description="Six disciplines, one team, zero hand-offs. Choose a single service or let us carry your book from blank page to bestseller list."
+          description="Six disciplines, one team, zero hand-offs. Choose a single service or let us carry your book from blank page to published book."
         />
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

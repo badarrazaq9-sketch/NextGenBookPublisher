@@ -8,7 +8,7 @@ export const site = {
   shortName: "NexGen",
   tagline: "Where great stories become published legacies.",
   phone: "+1 (843) 410-9324",
-  phoneHref: "tel:+18885550142",
+  phoneHref: "tel:+18434109324",
   email: "hello@nexgenbookpublishers.com",
   address: "1320 Main St, Suite 300, Columbia, SC 29201, United States",
   hours: "Mon – Fri, 9:00 AM – 6:00 PM EST",
@@ -22,11 +22,14 @@ const navLinks = [
   { label: "FAQ", href: "/Faq" },
   { label: "Contact", href: "/contact" },
 ];
+/* Stats are honest facts about the service, not unverified results.
+   Do not put book counts, bestseller counts, satisfaction percentages
+   or years in business here until the owner confirms real figures. */
 export const heroStats = [
-  { value: "500+", label: "Books Published" },
-  { value: "120+", label: "Bestselling Titles" },
-  { value: "98%", label: "Client Satisfaction" },
-  { value: "12 yrs", label: "Of Publishing Craft" },
+  { value: "100%", label: "Rights You Keep" },
+  { value: "Free", label: "30-Min Consultation" },
+  { value: "1", label: "Dedicated Project Manager" },
+  { value: "40K+", label: "Retailer Network" },
 ];
 
 export const services = [
@@ -36,7 +39,7 @@ export const services = [
     icon: "PenLine",
     title: "Ghostwriting",
     description:
-      "Award-winning writers who capture your voice and turn your ideas, notes, or interviews into a manuscript worth signing.",
+      "Ghostwriting services for authors who have a book in them and no time to write it. Our writers capture your voice and turn your ideas, notes or interviews into a manuscript that sounds like you.",
     points: ["Fiction & non-fiction", "Memoir & biography", "Full confidentiality"],
   },
   {
@@ -45,7 +48,7 @@ export const services = [
     icon: "BookOpenCheck",
     title: "Editing & Proofreading",
     description:
-      "Developmental, line, and copy editing by career editors who refine structure, pacing, and prose without losing your style.",
+      "Book editing services by career editors. Developmental, line and copy editing plus a final proofread, so your manuscript is ready for design and distribution.",
     points: ["Developmental editing", "Line & copy editing", "Final proofread"],
   },
   {
@@ -54,7 +57,7 @@ export const services = [
     icon: "Palette",
     title: "Cover Design & Typesetting",
     description:
-      "Bespoke covers and interior layouts engineered to stand out on a shelf and in a thumbnail.",
+      "Book cover design services that sell. Custom cover art and interior typesetting made for your genre, your readers and the Amazon thumbnail.",
     points: ["Custom cover art", "Interior typesetting", "eBook formatting"],
   },
   {
@@ -63,7 +66,7 @@ export const services = [
     icon: "Library",
     title: "Publishing & Distribution",
     description:
-      "We publish under your name with ISBN registration and distribution to Amazon, Barnes & Noble, and 40,000+ retailers.",
+      "Ebook publishing services and print distribution under your name. ISBN registration, print on demand and distribution to Amazon, Barnes and Noble and bookstores worldwide.",
     points: ["ISBN & copyright", "Print-on-demand", "Global distribution"],
   },
   {
@@ -72,7 +75,7 @@ export const services = [
     icon: "Megaphone",
     title: "Book Marketing & PR",
     description:
-      "Launch campaigns, press outreach, and platform building that put your book in front of readers who will love it.",
+      "Book marketing services for authors with a finished book. Launch campaigns, Amazon ads, press outreach and author platform building.",
     points: ["Launch strategy", "Media & press kits", "Amazon optimization"],
   },
   {
@@ -81,7 +84,7 @@ export const services = [
     icon: "Headphones",
     title: "Audiobook Production",
     description:
-      "Studio-grade narration, engineering, and distribution to Audible, Apple Books, and Spotify.",
+      "Audiobook production services for authors. Professional narration, studio mastering and distribution to Audible, Apple Books and Spotify.",
     points: ["Pro narrators", "Studio mastering", "ACX-ready delivery"],
   },
 ];
@@ -120,42 +123,42 @@ export const books = [
     title: "The Gilded Hour",
     author: "Eleanor Vance",
     genre: "Historical Fiction",
-    badge: "Bestseller",
+    badge: "Sample Cover",
   },
   {
     cover: "/images/book-silent-witness.jpg",
     title: "Silent Witness",
     author: "J.R. Calloway",
     genre: "Thriller",
-    badge: "Editor's Pick",
+    badge: "Sample Cover",
   },
   {
     cover: "/images/book-last-letter.jpg",
     title: "The Last Letter",
     author: "Clara Bennett",
     genre: "Romance",
-    badge: "New Release",
+    badge: "Sample Cover",
   },
   {
     cover: "/images/book-empire-mind.jpg",
     title: "Empire of Mind",
     author: "Marcus Reid",
     genre: "Business",
-    badge: "Bestseller",
+    badge: "Sample Cover",
   },
   {
     cover: "/images/book-echoes.jpg",
     title: "Echoes of Tomorrow",
     author: "A.D. Sinclair",
     genre: "Science Fiction",
-    badge: "Award Finalist",
+    badge: "Sample Cover",
   },
   {
     cover: "/images/book-silver-skies.jpg",
     title: "Beneath Silver Skies",
     author: "Amelia Hart",
     genre: "Memoir",
-    badge: "New Release",
+    badge: "Sample Cover",
   },
 ];
 
@@ -165,8 +168,8 @@ export const whyUsPoints = [
     description: "Your name on the cover, your copyright, every dollar of royalty  always.",
   },
   {
-    title: "Vetted, bestselling talent",
-    description: "Writers and editors with credits at Big-5 houses and national bestseller lists.",
+    title: "An experienced publishing team",
+    description: "Writers and editors who know what readers expect, and what retailers and reviewers look for in a professional book.",
   },
   {
     title: "One dedicated project manager",
@@ -178,36 +181,10 @@ export const whyUsPoints = [
   },
 ];
 
-export const testimonials = [
-  {
-    quote:
-      "I came in with 400 pages of scattered notes and left with a memoir I'm proud to sign. The team treated my story like their own.",
-    name: "Dr. Helen Marsh",
-    role: "Memoir Author",
-    initials: "HM",
-  },
-  {
-    quote:
-      "My thriller hit three category bestseller lists in launch week. Their marketing plan was as strong as their editing.",
-    name: "J.R. Calloway",
-    role: "Author, Silent Witness",
-    initials: "JC",
-  },
-  {
-    quote:
-      "As a CEO, I had no time to write  but I had a book in me. NexGen extracted it in interviews and wrote in my exact voice.",
-    name: "Marcus Reid",
-    role: "Author, Empire of Mind",
-    initials: "MR",
-  },
-  {
-    quote:
-      "From cover design to distribution, everything felt like a five-star house. I never once chased them for an update.",
-    name: "Amelia Hart",
-    role: "Author, Beneath Silver Skies",
-    initials: "AH",
-  },
-];
+/* Testimonials removed Dec 2026: the four quotes on the site were
+   invented, and three of the named authors were the supposed authors of
+   invented books. Add real author testimonials here only when they are
+   genuine and the author has agreed to be named. */
 
 export const pricingPlans = [
   {
@@ -313,6 +290,7 @@ export const footerColumns = [
       { label: "Published Books", href: "/Ourbook" },
       // { label: "Why NexGen", href: "#why-us" },
       { label: "Pricing", href: "/pricing" },
+      { label: "Blog", href: "/blog" },
       { label: "Contact Us", href: "/contact" },
     ],
   },
@@ -369,39 +347,39 @@ export const footerColumns = [
 /** Page header data for each route */
 export const pageHeaders = {
   home: {
-    kicker: "Premium Publishing House",
-    title: "Where Stories Become",
-    highlight: "Timeless Books",
+    kicker: "Self-Publishing Services for Authors",
+    title: "How to Publish",
+    highlight: "Your Book",
     description:
-      "From first draft to global distribution, we transform manuscripts into masterpieces that captivate readers worldwide.",
+      "From first draft to global distribution, we help first-time and experienced authors publish a professional book in the USA and UK, and keep every right and royalty.",
   },
   services: {
     kicker: "What We Do",
-    title: "Services Built for",
-    highlight: "Serious Authors",
+    title: "Self-Publishing Services",
+    highlight: "for Authors",
     description:
-      "From the first word to the final sale, we provide everything you need to publish a professional book that stands out in the market.",
+      "From the first word to the final sale, everything you need to publish a professional book that stands out, from one team.",
   },
   process: {
     kicker: "Our Process",
     title: "From Idea to",
     highlight: "Published Book",
     description:
-      "A proven 6-step journey that transforms your manuscript into a professionally published book available worldwide.",
+      "A clear journey that takes your manuscript from first draft to a published book available worldwide, with a milestone timeline you control.",
   },
   portfolio: {
-    kicker: "Our Work",
-    title: "Books That",
-    highlight: "Inspire Readers",
+    kicker: "Sample Cover Designs",
+    title: "Covers From",
+    highlight: "Our Studio",
     description:
-      "Explore our portfolio of published works  from memoirs to thrillers, each book crafted with precision and passion.",
+      "Sample cover designs created by the NexGen studio, across fiction, memoir, business and more. Titles and authors shown are illustrative.",
   },
   pricing: {
     kicker: "Investment",
-    title: "Publishing Plans for",
-    highlight: "Every Author",
+    title: "How Much Does It Cost",
+    highlight: "to Publish a Book",
     description:
-      "Transparent pricing with no hidden fees. Choose the package that fits your vision and budget.",
+      "Clear packages with no hidden fees. Choose the package that fits your book and your budget, and get a free consultation before you commit.",
   },
   faq: {
     kicker: "Common Questions",
@@ -419,9 +397,9 @@ export const pageHeaders = {
   },
   about: {
     kicker: "Who We Are",
-    title: "Crafting Literary",
-    highlight: "Excellence",
+    title: "A Publishing Team",
+    highlight: "for Authors",
     description:
-      "Two decades of publishing expertise, hundreds of bestsellers, and a passion for bringing extraordinary stories to life.",
+      "A publishing team built for authors who want professional polish and full creative control, from first draft to launch day.",
   },
 } as const;

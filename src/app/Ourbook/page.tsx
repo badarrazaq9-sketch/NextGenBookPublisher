@@ -1,223 +1,25 @@
 "use client";
 
-import { Star, ExternalLink, BookOpen, Phone, Award, TrendingUp, Users } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import Image from "next/image";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import PageHeader from "@/components/ui/PageHeader";
 import Reveal from "@/components/ui/Reveal";
-import { pageHeaders } from "@/lib/data";
+import { pageHeaders, books } from "@/lib/data";
 import Contact from "@/components/sections/Contact";
 
-/* ─────────── Types ─────────── */
-interface Book {
-  id: string;
-  title: string;
-  author: string;
-  genre: string;
-  description: string;
-  rating: number;
-  reviews: number;
-  award?: string;
-  coverImage: string;
-  amazonUrl?: string;
-  publishDate: string;
-  isbn?: string;
-}
+/* Sample cover designs from the NexGen studio.
+   Titles and authors shown are illustrative, so visitors can see the
+   range of genres and styles we design. These are NOT real published
+   books: no ratings, no review counts, no awards, no ISBNs and no
+   Amazon links are shown here, and no Book or CollectionPage schema is
+   emitted for them. Add real published books only when they are genuine
+   and the author has agreed to be named. */
 
-/* ─────────── Data ─────────── */
-const featuredBooks: Book[] = [
-  {
-    id: "book-1",
-    title: "The Silent Echo",
-    author: "Sarah Mitchell",
-    genre: "Literary Fiction",
-    description:
-      "A haunting tale of memory and redemption that spent 12 weeks on the New York Times bestseller list. A masterpiece of emotional storytelling.",
-    rating: 4.8,
-    reviews: 2847,
-    award: "Pulitzer Prize Finalist",
-    coverImage: "/images/books/silent-echo.jpg",
-    amazonUrl: "https://amazon.com",
-    publishDate: "2024-03-15",
-    isbn: "978-1-234567-89-0",
-  },
-  {
-    id: "book-2",
-    title: "Beyond the Horizon",
-    author: "James Thornton",
-    genre: "Business & Leadership",
-    description:
-      "A groundbreaking guide to transformative leadership that has reshaped how Fortune 500 executives approach organizational change.",
-    rating: 4.9,
-    reviews: 1532,
-    award: "Wall Street Journal Bestseller",
-    coverImage: "/images/books/beyond-horizon.jpg",
-    amazonUrl: "https://amazon.com",
-    publishDate: "2024-01-20",
-    isbn: "978-1-234567-90-6",
-  },
-  {
-    id: "book-3",
-    title: "Whispers in the Dark",
-    author: "Elena Vasquez",
-    genre: "Psychological Thriller",
-    description:
-      "A gripping psychological thriller that keeps readers on the edge of their seats. Optioned for a major motion picture adaptation.",
-    rating: 4.7,
-    reviews: 3210,
-    coverImage: "/images/books/whispers-dark.jpg",
-    amazonUrl: "https://amazon.com",
-    publishDate: "2023-11-08",
-    isbn: "978-1-234567-91-3",
-  },
-  {
-    id: "book-4",
-    title: "The Art of Stillness",
-    author: "Dr. Michael Chen",
-    genre: "Self-Help & Wellness",
-    description:
-      "A transformative journey into mindfulness and presence. Featured on Oprah's Book Club and translated into 23 languages.",
-    rating: 4.9,
-    reviews: 4521,
-    award: "Oprah's Book Club Selection",
-    coverImage: "/images/books/art-stillness.jpg",
-    amazonUrl: "https://amazon.com",
-    publishDate: "2023-09-12",
-    isbn: "978-1-234567-92-0",
-  },
-  {
-    id: "book-5",
-    title: "Empire of Shadows",
-    author: "Robert Blackwood",
-    genre: "Historical Fiction",
-    description:
-      "An epic historical saga spanning three generations. Winner of the National Book Award and critically acclaimed worldwide.",
-    rating: 4.6,
-    reviews: 1893,
-    award: "National Book Award Winner",
-    coverImage: "/images/books/empire-shadows.jpg",
-    amazonUrl: "https://amazon.com",
-    publishDate: "2023-07-30",
-    isbn: "978-1-234567-93-7",
-  },
-  {
-    id: "book-6",
-    title: "Digital Renaissance",
-    author: "Amara Okafor",
-    genre: "Technology & Future",
-    description:
-      "A visionary exploration of AI, creativity, and the future of human expression. Required reading at MIT and Stanford.",
-    rating: 4.8,
-    reviews: 987,
-    coverImage: "/images/books/digital-renaissance.jpg",
-    amazonUrl: "https://amazon.com",
-    publishDate: "2024-05-01",
-    isbn: "978-1-234567-94-4",
-  },
-];
-
-const stats = [
-  { icon: BookOpen, value: "200+", label: "Books Published" },
-  { icon: Award, value: "47", label: "Awards Won" },
-  { icon: TrendingUp, value: "35", label: "Bestsellers" },
-  { icon: Users, value: "50K+", label: "Happy Readers" },
-];
-
-/* ─────────── Schema: CollectionPage ─────────── */
 const siteUrl = "https://www.nextgenbookpublishers.com";
 
-const collectionSchema = {
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  name: "NexGen Book Publishers Portfolio",
-  description:
-    "Explore our portfolio of published books — from Pulitzer finalists to Wall Street Journal bestsellers. Award-winning books across every genre.",
-  url: `${siteUrl}/portfolio`,
-  isPartOf: {
-    "@type": "WebSite",
-    name: "NexGen Book Publishers",
-    url: siteUrl,
-  },
-  about: {
-    "@type": "Thing",
-    name: "Published Books Portfolio",
-  },
-  mainEntity: {
-    "@type": "ItemList",
-    itemListElement: featuredBooks.map((book, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      item: {
-        "@type": "Book",
-        name: book.title,
-        author: {
-          "@type": "Person",
-          name: book.author,
-        },
-        genre: book.genre,
-        description: book.description,
-        isbn: book.isbn,
-        datePublished: book.publishDate,
-        image: `${siteUrl}${book.coverImage}`,
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: book.rating,
-          reviewCount: book.reviews,
-          bestRating: 5,
-        },
-        ...(book.award && { award: book.award }),
-        ...(book.amazonUrl && {
-          offers: {
-            "@type": "Offer",
-            url: book.amazonUrl,
-            availability: "https://schema.org/InStock",
-          },
-        }),
-        publisher: {
-          "@type": "Organization",
-          name: "NexGen Book Publishers",
-          logo: `${siteUrl}/images/Nextgen.png`,
-        },
-      },
-    })),
-  },
-};
-
-/* ─────────── Schema: Organization + BookStore ─────────── */
-const organizationSchema = {
-  "@context": "https://schema.org",
-  "@type": ["Organization", "BookStore"],
-  name: "NexGen Book Publishers",
-  url: siteUrl,
-  logo: `${siteUrl}/images/Nextgen.png`,
-  description:
-    "Premium publishing house for authors who expect more. Ghostwriting, editing, design, publishing & marketing. You keep 100% rights & royalties.",
-  telephone: "+1-843-410-9324",
-  email: "hello@nextgenbookpublishers.com",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "1320 Main St, Suite 300",
-    addressLocality: "Columbia",
-    addressRegion: "SC",
-    postalCode: "29201",
-    addressCountry: "US",
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "2847",
-    bestRating: "5",
-  },
-  sameAs: [
-    "https://facebook.com/nexgenpublishers",
-    "https://instagram.com/nexgenpublishers",
-    "https://twitter.com/nexgenpublishers",
-    "https://linkedin.com/company/nexgenpublishers",
-  ],
-};
-
-/* ─────────── Schema: BreadcrumbList ─────────── */
+/* ─────────── Schema: BreadcrumbList only ─────────── */
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -231,51 +33,31 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 2,
-      name: "Portfolio",
-      item: `${siteUrl}/portfolio`,
+      name: "Published Book Samples",
+      item: `${siteUrl}/Ourbook`,
     },
   ],
 };
 
 /* ─────────── Components ─────────── */
 
-function StarRating({ rating, reviews }: { rating: number; reviews: number }) {
+function SampleCoverCard({ book, index }: { book: (typeof books)[number]; index: number }) {
   return (
-    <div className="flex items-center gap-2">
-      <div className="flex items-center gap-0.5">
-        {[1, 2, 3, 4, 5].map((star) => (
-          <Star
-            key={star}
-            size={14}
-            className={
-              star <= Math.round(rating)
-                ? "fill-gold-400 text-gold-400"
-                : "text-gold-500/20"
-            }
-          />
-        ))}
-      </div>
-      <span className="text-sm font-medium text-cream">{rating}</span>
-      <span className="text-xs text-muted">({reviews.toLocaleString()} reviews)</span>
-    </div>
-  );
-}
-
-function BookCard({ book, index }: { book: Book; index: number }) {
-  return (
-    <Reveal delay={index * 0.1}>
+    <Reveal delay={(index % 3) * 0.1}>
       <div className="group relative overflow-hidden rounded-2xl border border-gold-500/10 bg-ink-800/50 transition-all duration-500 hover:border-gold-500/25 hover:bg-ink-800">
-        <div className="grid gap-6 p-6 sm:grid-cols-[140px_1fr] sm:p-8">
+        <div className="grid gap-6 p-6 sm:grid-cols-[160px_1fr] sm:p-8">
           {/* Cover */}
           <div className="relative aspect-[2/3] overflow-hidden rounded-xl bg-ink-700">
-            <div className="absolute inset-0 flex items-center justify-center">
-              <BookOpen size={40} className="text-gold-500/15" />
-            </div>
-            {book.award && (
-              <div className="absolute -right-8 top-4 rotate-45 bg-gold-500 px-10 py-1 text-[10px] font-bold uppercase tracking-wider text-ink-900">
-                Awarded
-              </div>
-            )}
+            <Image
+              src={book.cover}
+              alt={`${book.title}, a sample ${book.genre.toLowerCase()} cover design by NexGen Book Publishers`}
+              fill
+              sizes="(max-width: 640px) 50vw, 160px"
+              className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+            />
+            <span className="absolute left-3 top-3 rounded-full border border-gold-500/40 bg-ink-900/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-gold-300 backdrop-blur">
+              Sample Cover
+            </span>
           </div>
 
           {/* Info */}
@@ -285,7 +67,6 @@ function BookCard({ book, index }: { book: Book; index: number }) {
                 <span className="rounded-full border border-gold-500/20 bg-gold-500/5 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-gold-400">
                   {book.genre}
                 </span>
-                <span className="text-xs text-muted">{book.publishDate}</span>
               </div>
 
               <h3 className="mt-3 font-display text-xl font-semibold text-cream sm:text-2xl">
@@ -293,33 +74,17 @@ function BookCard({ book, index }: { book: Book; index: number }) {
               </h3>
               <p className="mt-1 text-sm text-gold-400">by {book.author}</p>
 
-              <p className="mt-3 text-sm leading-relaxed text-muted line-clamp-3">
-                {book.description}
+              <p className="mt-3 flex items-start gap-2 text-sm leading-relaxed text-muted">
+                <BookOpen size={15} className="mt-0.5 shrink-0 text-gold-400/70" />
+                A sample cover design from the NexGen studio. The title and
+                author shown are illustrative, to show the look we can create
+                for your genre.
               </p>
-
-              <div className="mt-4">
-                <StarRating rating={book.rating} reviews={book.reviews} />
-              </div>
-
-              {book.award && (
-                <div className="mt-3 inline-flex items-center gap-1.5 rounded-lg border border-gold-500/15 bg-gold-500/5 px-3 py-1.5 text-xs font-medium text-gold-300">
-                  <Award size={12} />
-                  {book.award}
-                </div>
-              )}
             </div>
 
-            {book.amazonUrl && (
-              <a
-                href={book.amazonUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-outline mt-5 w-fit text-xs"
-              >
-                View on Amazon
-                <ExternalLink size={12} />
-              </a>
-            )}
+            <a href="/contact" className="btn-outline mt-5 w-fit text-xs">
+              Design a Cover Like This
+            </a>
           </div>
         </div>
       </div>
@@ -329,25 +94,11 @@ function BookCard({ book, index }: { book: Book; index: number }) {
 
 /* ─────────── Page ─────────── */
 export default function PortfolioPage() {
-  const header = pageHeaders.portfolio || {
-    kicker: "Our Work",
-    title: "Books That",
-    highlight: "Inspire Readers",
-    description:
-      "Explore our portfolio of published works — from memoirs to thrillers, each book crafted with precision and passion.",
-  };
+  const header = pageHeaders.portfolio;
 
   return (
     <>
       {/* Schema.org JSON-LD */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
@@ -370,34 +121,23 @@ export default function PortfolioPage() {
               description={header.description}
             />
 
-            {/* Stats */}
             <Reveal delay={0.2}>
-              <div className="mt-16 grid grid-cols-2 gap-6 rounded-2xl border border-gold-500/10 bg-ink-800/30 p-8 lg:grid-cols-4">
-                {stats.map((stat) => {
-                  const Icon = stat.icon;
-                  return (
-                    <div key={stat.label} className="text-center">
-                      <Icon size={24} className="mx-auto text-gold-400" />
-                      <p className="mt-3 font-display text-3xl font-bold text-gold-300">
-                        {stat.value}
-                      </p>
-                      <p className="mt-1 text-xs uppercase tracking-wider text-muted">
-                        {stat.label}
-                      </p>
-                    </div>
-                  );
-                })}
-              </div>
+              <p className="mx-auto mt-10 max-w-2xl rounded-2xl border border-gold-500/15 bg-ink-800/50 p-6 text-center text-sm leading-relaxed text-cream/80">
+                These covers are samples made by our studio to show what your
+                book could look like. When your book is published with us, the
+                cover is designed for your story, your genre and your readers,
+                and it is yours to keep.
+              </p>
             </Reveal>
           </div>
         </section>
 
-        {/* ── Books Grid ── */}
+        {/* ── Sample Covers Grid ── */}
         <section className="bg-ink-950 py-20 lg:py-28">
           <div className="container-site">
             <div className="space-y-8">
-              {featuredBooks.map((book, index) => (
-                <BookCard key={book.id} book={book} index={index} />
+              {books.map((book, index) => (
+                <SampleCoverCard key={book.title} book={book} index={index} />
               ))}
             </div>
           </div>

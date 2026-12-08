@@ -4,6 +4,7 @@ import Contact from "@/components/sections/Contact";
 import CtaBanner from "@/components/sections/CtaBanner";
 import Faq from "@/components/sections/Faq";
 import FeaturedBooks from "@/components/sections/FeaturedBooks";
+import BlogTeaser from "@/components/sections/BlogTeaser";
 import Hero from "@/components/sections/Hero";
 import Pricing from "@/components/sections/Pricing";
 import Process from "@/components/sections/Process";
@@ -25,6 +26,7 @@ export default function Home() {
         <Testimonials />
         <Pricing />
         <Faq />
+        <BlogTeaser />
         <CtaBanner />
         <Contact />
       </main>

@@ -20,9 +20,9 @@ export default function EditingPage() {
           <div className="container-site relative">
             <PageHeader
               kicker="Editing & Proofreading"
-              title="Refine Your Manuscript to"
-              highlight="Publishing Perfection"
-              description="Career editors who strengthen your structure, sharpen your prose, and catch every typo without ever losing your unique voice."
+              title="Book Editing and"
+              highlight="Proofreading Services"
+              description="Book editing services for authors. Developmental, line and copy editing by career editors, then a final proofread, without ever losing your voice."
               align="center"
             />
           </div>
@@ -95,7 +95,7 @@ export default function EditingPage() {
                 <Star size={32} className="mx-auto text-gold-400" fill="currentColor" />
                 <h2 className="mt-6 font-display text-2xl font-bold text-cream md:text-3xl">Why This Service Matters</h2>
                 <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-                  An unedited book is an unfinished book. Our editors have worked at major publishing houses and know exactly what agents, retailers, and readers expect. They don't just fix errors they elevate your writing while keeping it authentically yours.
+                  An unedited book is an unfinished book. Our editors know exactly what agents, retailers, and readers expect from a professional book. They don't just fix errors they elevate your writing while keeping it authentically yours.
                 </p>
               </div>
             </Reveal>
@@ -136,7 +136,7 @@ export default function EditingPage() {
                   <Link href="/contact" className="btn-gold inline-flex items-center gap-2">
                     Book a Free Consultation <ArrowRight size={16} />
                   </Link>
-                  <a href="tel:+18885550142" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
+                  <a href="tel:+18434109324" className="rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200 inline-flex items-center gap-2">
                     <Phone size={16} /> Call Us Now
                   </a>
                 </div>
