@@ -190,7 +190,7 @@ export const pricingPlans = [
   {
     name: "Manuscript Essentials",
     tagline: "For authors with a finished draft",
-    price: "$1,495",
+    price: "$2,499",
     period: "starting at",
     featured: false,
     features: [
@@ -206,7 +206,7 @@ export const pricingPlans = [
   {
     name: "Signature Publication",
     tagline: "Our most popular end-to-end package",
-    price: "$4,995",
+    price: "$5,999",
     period: "starting at",
     featured: true,
     features: [
@@ -223,8 +223,8 @@ export const pricingPlans = [
   {
     name: "Legacy & Bestseller",
     tagline: "Ghostwritten, published & promoted",
-    price: "Custom",
-    period: "tailored engagement",
+    price: "$12,499",
+    period: "starting at",
     featured: false,
     features: [
       "Everything in Signature",
@@ -267,7 +267,7 @@ export const faqs = [
   {
     question: "What does it cost to publish with NexGen?",
     answer:
-      "Editing-and-publishing packages start at $1,495; full ghostwriting engagements are quoted per project after a free consultation. Payment plans are available on every package.",
+      "Editing-and-publishing packages start at $2,499; full ghostwriting engagements are quoted per project after a free consultation. Payment plans are available on every package.",
   },
 ];
 

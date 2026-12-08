@@ -83,7 +83,7 @@ export const posts: BlogPost[] = [
       {
         heading: "What it costs, honestly",
         paragraphs: [
-          "Uploading to KDP is free. The real costs are the services around it. Editing runs 500 to 3,000 dollars depending on depth. A professional cover costs 100 to 800 dollars. Formatting runs 100 to 700 dollars. Marketing is open ended, from 100 dollars to a few thousand. A full-service package that covers all of it typically starts around 1,495 dollars for the basics and goes up from there. Get a quote in writing before you commit to anything.",
+          "Uploading to KDP is free. The real costs are the services around it. Editing runs 500 to 3,000 dollars depending on depth. A professional cover costs 100 to 800 dollars. Formatting runs 100 to 700 dollars. Marketing is open ended, from 100 dollars to a few thousand. A full-service package that covers all of it typically starts around 2,499 dollars for the basics and goes up from there. Get a quote in writing before you commit to anything.",
         ],
       },
       {
@@ -191,7 +191,7 @@ export const posts: BlogPost[] = [
         heading: "What self-publishing gives you",
         paragraphs: [
           "You are in charge. You choose the cover, the price, the release date and the platforms. You keep most of the money: 70 percent on ebooks priced between 2.99 and 9.99 dollars on Amazon KDP, and a larger share of paperback sales than a traditional royalty. You can publish in weeks, not years. And you keep your rights. If the book takes off, nobody else owns it.",
-          "The price is that you pay for everything upfront. Editing, cover design, formatting and marketing come out of your pocket, or you hire a team to handle them. A basic full-service package starts around 1,495 dollars. You also do your own marketing. Nobody will push your book into bookstores for you unless you work for it.",
+          "The price is that you pay for everything upfront. Editing, cover design, formatting and marketing come out of your pocket, or you hire a team to handle them. A basic full-service package starts around 2,499 dollars. You also do your own marketing. Nobody will push your book into bookstores for you unless you work for it.",
         ],
       },
       {
