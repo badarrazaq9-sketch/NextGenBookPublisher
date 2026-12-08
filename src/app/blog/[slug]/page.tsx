@@ -31,7 +31,7 @@ export async function generateMetadata({
       description: post.description,
       url,
       siteName: "NexGen Book Publishers",
-      images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],
+      images: [{ url: ogImage, width: 1251, height: 835, alt: post.title }],
       locale: "en_US",
       type: "article",
       publishedTime: `${post.date}T12:00:00-05:00`,

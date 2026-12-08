@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     title: "How to Publish a Book | NexGen Book Publishers",
     description:
       "From first draft to global distribution. You keep every right and every royalty.",
-    images: [{ url: ogImage, width: 1200, height: 630, alt: "NexGen Book Publishers" }],
+    images: [{ url: ogImage, width: 1251, height: 835, alt: "NexGen Book Publishers" }],
   },
   twitter: {
     card: "summary_large_image",

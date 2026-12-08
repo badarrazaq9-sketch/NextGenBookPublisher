@@ -44,7 +44,7 @@ export function makeMetadata({ title, description, path }: MetaPreset): Metadata
       description,
       url,
       siteName,
-      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
+      images: [{ url: ogImage, width: 1251, height: 835, alt: title }],
       locale: "en_US",
       type: "website",
     },
