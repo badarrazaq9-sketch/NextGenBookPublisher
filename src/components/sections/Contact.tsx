@@ -5,6 +5,7 @@ import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, Loader2 } from "lucide-
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
 import { services, site } from "@/lib/data";
+import { collectSourceInfo } from "@/lib/source-tracking";
 
 const contactCards = [
   { icon: Phone, label: "Call Us", value: site.phone, href: site.phoneHref },
@@ -30,6 +31,9 @@ export default function Contact() {
       phone: formData.get("phone") as string,
       service: formData.get("service") as string,
       message: formData.get("message") as string,
+      // Source tracking: UTM params + referrer + landing page, read at
+      // submit time (document.referrer is only available in the browser).
+      ...collectSourceInfo(),
     };
 
     try {
