@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
+import { createClient } from "@supabase/supabase-js";
+import { sendLeadNotification } from "@/lib/notify";
 
 export async function POST(request: Request) {
   try {
@@ -10,6 +12,43 @@ export async function POST(request: Request) {
       return NextResponse.json(
         { error: "Name, email and message are required" },
         { status: 400 }
+      );
+    }
+
+    // ✅ DATABASE-FIRST: save the lead to Supabase BEFORE anything else,
+    // so a lead is never lost because email fails (the Gmail send is
+    // currently broken live). If the DB insert fails (e.g. Supabase env
+    // vars not configured yet), fall through to the old email-only
+    // behaviour — never crash the form.
+    let savedToDb = false;
+    const supabaseUrl = process.env.SUPABASE_URL;
+    const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
+    if (supabaseUrl && supabaseKey) {
+      try {
+        const supabase = createClient(supabaseUrl, supabaseKey);
+        const { error } = await supabase
+          .from("nextgen_contact_messages")
+          .insert({
+            name,
+            email,
+            phone: phone || null,
+            service: service || null,
+            message,
+          });
+        if (error) {
+          console.error("Supabase insert failed:", error.message);
+        } else {
+          savedToDb = true;
+        }
+      } catch (dbError: any) {
+        console.error(
+          "Supabase insert failed:",
+          dbError?.message || dbError
+        );
+      }
+    } else {
+      console.warn(
+        "Supabase env vars not set — contact form running email-only (DB save skipped)."
       );
     }
 
@@ -24,6 +63,22 @@ export async function POST(request: Request) {
         SMTP_PASSWORD: smtpPass ? "set" : "MISSING",
         ADMIN_EMAIL: adminEmail ? "set" : "MISSING",
       });
+      // Lead already saved in the DB — the request still succeeds.
+      if (savedToDb) {
+        await sendLeadNotification({
+          brand: "NextGen Book Publishers",
+          type: "Contact form",
+          name,
+          email,
+          phone,
+          service,
+          message,
+        });
+        return NextResponse.json(
+          { success: true, message: "Message received" },
+          { status: 200 }
+        );
+      }
       return NextResponse.json(
         { error: "Server email config missing. Check env variables." },
         { status: 500 }
@@ -43,9 +98,6 @@ export async function POST(request: Request) {
         rejectUnauthorized: false,
       },
     });
-
-    // Verify connection
-    await transporter.verify();
 
     const mailOptions = {
       from: `"NexGen Leads" <${smtpEmail}>`,
@@ -135,10 +187,46 @@ export async function POST(request: Request) {
       `,
     };
 
-    await transporter.sendMail(mailOptions);
+    // Verify connection + send. Email failure must not lose the lead when
+    // it is already saved in the DB — see the catch below.
+    let emailSent = false;
+    try {
+      await transporter.verify();
+      await transporter.sendMail(mailOptions);
+      emailSent = true;
+    } catch (emailError: any) {
+      // Email failed (e.g. the Gmail login is currently broken live).
+      // If the lead is already saved in the DB, the request still succeeds
+      // — never lose a lead because email fails. Otherwise keep the old
+      // error behaviour.
+      console.error("Contact email failed:", emailError.message || emailError);
+      if (!savedToDb) {
+        return NextResponse.json(
+          { error: "Something went wrong sending your message. Please try again, or email us directly at hello@nextgenbookpublishers.com." },
+          { status: 500 }
+        );
+      }
+    }
+
+    // Best-effort Discord notification — never fails the request
+    // (sendLeadNotification swallows its own errors).
+    await sendLeadNotification({
+      brand: "NextGen Book Publishers",
+      type: "Contact form",
+      name,
+      email,
+      phone,
+      service,
+      message,
+    });
 
     return NextResponse.json(
-      { success: true, message: "Email sent successfully" },
+      {
+        success: true,
+        message: emailSent
+          ? "Email sent successfully"
+          : "Message received — we'll be in touch soon.",
+      },
       { status: 200 }
     );
   } catch (error: any) {
