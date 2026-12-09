@@ -101,7 +101,15 @@ export async function POST(request: Request) {
 
     const mailOptions = {
       from: `"NexGen Leads" <${smtpEmail}>`,
-      to: adminEmail,
+      // Full lead details go to the admin inbox AND Kelley Jackson AND
+      // the seller Ryan (user rule, Dec 9). Dedupe so nobody gets it twice.
+      to: [
+        ...new Set([
+          adminEmail,
+          "kelleyjackson004@gmail.com",
+          "ryan@dezignloop.com",
+        ]),
+      ],
       subject: `New Lead: ${name} — ${service || "General Inquiry"}`,
       replyTo: email,
       html: `
@@ -208,7 +216,7 @@ export async function POST(request: Request) {
       }
     }
 
-    // Best-effort Discord notification — never fails the request
+    // Best-effort ntfy notification — never fails the request
     // (sendLeadNotification swallows its own errors).
     await sendLeadNotification({
       brand: "NextGen Book Publishers",
