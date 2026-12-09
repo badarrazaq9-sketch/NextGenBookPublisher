@@ -2,6 +2,10 @@ import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { createClient } from "@supabase/supabase-js";
 import { sendLeadNotification } from "@/lib/notify";
+import {
+  insertLeadWithSource,
+  resolveSourceInfo,
+} from "@/lib/source-tracking";
 
 export async function POST(request: Request) {
   try {
@@ -26,15 +30,24 @@ export async function POST(request: Request) {
     if (supabaseUrl && supabaseKey) {
       try {
         const supabase = createClient(supabaseUrl, supabaseKey);
-        const { error } = await supabase
-          .from("nextgen_contact_messages")
-          .insert({
+        // Source tracking (UTM + referrer, classified): frontend fields
+        // win, Referer header fills the landing page + UTM when absent.
+        // The insert retries without the source fields when the columns
+        // do not exist yet (schema not run) — the lead is still saved.
+        const sourceInfo = resolveSourceInfo(body, request);
+        const { error } = await insertLeadWithSource(
+          supabase,
+          "nextgen_contact_messages",
+          {
             name,
             email,
             phone: phone || null,
             service: service || null,
             message,
-          });
+          },
+          sourceInfo,
+          "id"
+        );
         if (error) {
           console.error("Supabase insert failed:", error.message);
         } else {
