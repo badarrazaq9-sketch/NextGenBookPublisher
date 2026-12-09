@@ -314,4 +314,161 @@ export const posts: BlogPost[] = [
       { label: "Book editing services", href: "/editing-proofreading" },
     ],
   },
+  {
+    slug: "how-to-market-a-self-published-book",
+    title: "How to Market a Self-Published Book: A Practical Plan That Works",
+    keyword: "how to market a self-published book",
+    description:
+      "A practical plan for marketing a self-published book, from pre-launch and your Amazon page to reviews, email and BookTok.",
+    date: "2026-12-09",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Publishing your book is only half the job. The other half is getting readers to find it, and that is where most self-published books quietly fail. It is not because the book is bad. It is because nobody knew it existed. Learning how to market a self-published book is not about shouting louder than everyone else. It is about a short list of practical steps, done in the right order, that put your book in front of the readers most likely to buy it.",
+        ],
+      },
+      {
+        heading: "Start marketing before launch day",
+        paragraphs: [
+          "The biggest marketing mistake self-published authors make is waiting until release day. By then, the best opportunities are already gone. Reviewers need your book weeks or months early. Bookstores and libraries plan ahead. Podcast hosts book guests in advance. Start about three to six months before launch if you can, and at least a month if you cannot.",
+          "Before launch, gather a small group of early readers. Twenty to forty people is enough. Give them a free advance copy and ask for an honest review on launch day. These are not paid reviewers. They are real readers who liked the book enough to help. Their reviews give your Amazon page the social proof new buyers look for, and they help Amazon show your book to more people.",
+        ],
+      },
+      {
+        heading: "Fix your Amazon page before you spend a penny",
+        paragraphs: [
+          "Your Amazon page is your shop window, and most marketing fails because the window is broken. Before you spend anything on ads or promotion, check four things. First, the cover reads clearly at thumbnail size. Second, the title and subtitle say what the book is and who it is for. Third, the description reads like a sales page, not a summary, with a hook in the first line and a clear promise of what the reader gets. Fourth, your seven backend keywords are phrases real readers type, like small town romance slow burn, not single words like book or novel.",
+          "Categories matter just as much. Amazon lets you pick two, and a narrower category is usually better than a broad one. Ranking near the top of a small, accurate category puts you in front of readers who actually want your kind of book. Sitting at number forty thousand in a huge category puts you in front of nobody. Fix the page first, then drive traffic to it. Every click on a weak page is a wasted click.",
+        ],
+      },
+      {
+        heading: "Build an email list, even a small one",
+        paragraphs: [
+          "Social media can change its rules overnight. Your email list cannot be taken away from you. It is the one channel you own outright, and for most authors it is the channel that sells the most books over time. You do not need thousands of subscribers. Three hundred people who actually want to hear from you will do more than ten thousand followers who scroll past.",
+          "Offer something free in exchange for an email address. A short prequel, a sample chapter, a checklist from the book, a bonus scene. Put the offer on your website and mention it at the back of the book. Then email your list when the book launches, when you have news, and when you have something useful to share. Keep it short and regular, once or twice a month. A list you email once a year is a list that forgot you exist.",
+        ],
+      },
+      {
+        heading: "Earn reviews the honest way",
+        paragraphs: [
+          "Reviews are the fuel of book marketing. Readers check them before they buy, and Amazon uses them to decide how widely to show your book. The honest way to earn them is slow and simple. Ask your launch team. Ask readers at the back of the book, in plain words, to leave a review if they enjoyed it. Ask your email list once, politely, in launch week.",
+          "Never buy reviews and never trade them. Amazon removes fake reviews and can remove your book with them. Services like NetGalley and Edelweiss can put your book in front of real reviewers, librarians and booksellers for a fee, and that is a legitimate route. A steady trickle of genuine reviews beats a burst of suspicious ones every time.",
+        ],
+      },
+      {
+        heading: "Use BookTok and social media without living on them",
+        paragraphs: [
+          "BookTok, the book community on TikTok, is a real sales engine for many genres, especially romance, fantasy and young adult. Bookstagram, the same community on Instagram, works well for literary fiction and nonfiction. You do not need to be on every platform. Pick one where your readers already spend time, and show up there a few times a week.",
+          "The content that works is not buy my book repeated ten times a day. Talk about the book the way readers talk about books. Share a line that made you laugh. Film the cover reveal. Answer a question about your research. React to a review. One genuine post a week beats ten desperate ones, and it leaves you time to write the next book, which is the best marketing of all.",
+        ],
+      },
+      {
+        heading: "Paid ads: small budgets, warm readers",
+        paragraphs: [
+          "Paid ads work best when they reach people who already know you. A small budget aimed at your own website visitors, your email list, or people who watched your videos will usually beat a big budget aimed at strangers. Start with twenty or thirty dollars, test one cover and one description, and only spend more when you can see sales coming back. If an ad is not selling books, fix the Amazon page and the cover before you spend another dollar.",
+        ],
+      },
+      {
+        heading: "Keep going after launch week",
+        paragraphs: [
+          "Most authors market hard for one week and then stop. That is why most books stop selling. Marketing is a habit, not an event. Keep the email list warm. Keep posting once or twice a week. Pitch podcasts a few at a time over months, not all in one day. Look for book clubs, local events and online communities where your readers gather. A book that is still being talked about six months after launch is a book that is still selling.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Start before launch day, fix your Amazon page, build a small email list, earn honest reviews, pick one social channel and use it well, spend a little on ads only once the page converts, and keep going after launch week. That is how to market a self-published book without burning out or going broke. The work is steady, not flashy, and that is exactly why it works.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+      { label: "Self-publishing services", href: "/services" },
+      { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+    ],
+  },
+  {
+    slug: "how-much-does-book-cover-design-cost",
+    title: "How Much Does Book Cover Design Cost in 2026",
+    keyword: "how much does book cover design cost",
+    description:
+      "What a book cover costs in 2026, from premade covers to freelance designers and agencies, and how to choose without wasting money.",
+    date: "2026-12-09",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Ask ten authors what a book cover costs and you will get ten different answers. Some paid fifty dollars. Some paid two thousand. Both might be right, because a book cover is not one product. It is a range of services, from a ready made design you buy off the shelf to a fully illustrated original made just for your book. This guide answers the question authors ask most, how much does book cover design cost in 2026, what you get at each price, and how to choose without wasting money.",
+        ],
+      },
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "For most self-published authors, a professional custom cover costs between 300 and 1,200 dollars. That is the range reported by several 2026 pricing guides, and it matches what most freelancers charge for an ebook cover with a print wrap. Reedsy, the largest marketplace for publishing freelancers, analysed more than 9,600 cover projects completed on its platform in 2025 and reported an average of 880 dollars, with most projects falling between 625 and 1,250 dollars. Treat that as a benchmark, not a price list. Your book, your genre and your designer will move the number.",
+          "Below that range, premade covers run 50 to 350 dollars. Above it, design agencies charge 1,000 to 2,500 dollars and more, and original illustration can push the price past 3,000 dollars. The right choice depends on your budget, your genre and how much the cover matters to your sales, which in most genres is a great deal.",
+        ],
+      },
+      {
+        heading: "Premade covers: 50 to 350 dollars",
+        paragraphs: [
+          "A premade cover is a finished design a designer made in advance and sells once, to one author. You pick it from a catalogue, the designer swaps in your title and name, and the cover is yours. Most premade ebook covers cost 75 to 200 dollars, and adding a print wrap usually brings the total to 150 to 350 dollars.",
+          "Premade covers suit authors on a tight budget and books in genres with clear visual conventions, like romance and cosy mystery. The risk is fit. The cover was not made for your book, so it may not match your story or your tone. If you go premade, choose a cover made for your exact genre and check that the title space fits your title. A long title squeezed onto a cover made for a short one looks wrong at any size.",
+        ],
+      },
+      {
+        heading: "Freelance designers: 300 to 1,200 dollars",
+        paragraphs: [
+          "Hiring a freelance designer is the most common route for serious self-published authors. You get a cover made for your book, in your genre, with your title and your tone. Most freelancers charge 300 to 800 dollars for an ebook cover, and 400 to 1,200 dollars when the print wrap is included. Designers with long waiting lists and genre specialisms charge at the top of that range and above.",
+          "Where the designer works matters. Budget marketplaces can be as cheap as 30 to 150 dollars, but the quality varies wildly and many of those covers are built from the same templates. Vetted marketplaces like Reedsy cost more because the designers are screened and matched to your genre. A designer who knows your genre is worth paying for. They already know what your readers expect to see, and they will not hand you a thriller cover for a romance novel.",
+        ],
+      },
+      {
+        heading: "Design agencies: 1,000 to 2,500 dollars and up",
+        paragraphs: [
+          "A design agency gives you a team rather than one designer: an art director, a designer and a project manager. Most agencies charge 1,000 to 2,500 dollars for a cover package, which usually includes the ebook cover, the print wrap and the source files. That price suits authors launching a series, publishers with several books, and anyone who wants a consistent brand across a whole catalogue.",
+          "For a single first book, an agency is usually more than you need. The same money spent with a good freelancer buys a cover just as strong.",
+        ],
+      },
+      {
+        heading: "What changes the price",
+        paragraphs: [
+          "Four things move the price more than anything else. The first is the artwork. A cover built from licensed photography and typography costs less than one built from original illustration. An illustrated fantasy scene can add 800 to 5,000 dollars on its own. The second is the genre. Romance and fantasy cost more than nonfiction on average, because the artwork is more complex and the competition is fiercer.",
+          "The third is format. An ebook front cover is one flat image. A paperback wrap is the front, spine and back as one print-ready file, and it usually adds 100 to 300 dollars. A hardcover with a dust jacket adds more. The fourth is speed. A rush job, two days instead of two weeks, can add 60 to 350 dollars. Revisions matter too. Most designers include two or three rounds. Check how many are in the price before you pay, because extra rounds cost extra.",
+        ],
+      },
+      {
+        heading: "Ebook cover versus print cover",
+        paragraphs: [
+          "If you only sell ebooks, you only need a front cover, usually 1600 by 2560 pixels. If you sell paperbacks, you need a full wrap, and the spine width depends on your page count, so the cover cannot be finished until the book is formatted. Order the print wrap after the manuscript is final. A cover built for a 200 page book will not fit a 300 page book, and fixing it later costs money.",
+          "The thumbnail test applies to both. Shrink the cover to the size of a postage stamp. If you cannot read the title and tell the genre, the cover is not working. Test it on your phone, because that is where most readers will see it first.",
+        ],
+      },
+      {
+        heading: "DIY and AI covers",
+        paragraphs: [
+          "You can design a cover yourself with Canva or BookBrush for little or nothing, and AI cover tools now produce a usable image for 20 to 60 dollars. For a nonfiction book with a clean typographic cover, that can be enough. For fiction, a homemade cover usually shows, and readers notice.",
+          "If you do go the DIY route, be careful with stock images. Amazon has removed books whose covers used improperly licensed images, including some from popular design tools. Use images you have a proper licence for, and keep the design simple. One strong image, one clear title, your name. That is all a good cover needs.",
+        ],
+      },
+      {
+        heading: "How to choose a designer",
+        paragraphs: [
+          "Start with the portfolio. Look for covers in your genre, not just covers you like. A designer who makes beautiful literary covers may be the wrong choice for your thriller. Ask for the full price in writing, including the print wrap, the source files and the number of revisions. Ask how long it takes and what happens if you do not like the first draft.",
+          "Get two or three quotes before you decide. The cheapest quote is rarely the best value, and the most expensive is rarely the best cover. What you are buying is a designer who understands your readers and can make your book look like it belongs next to the books they already buy.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "A professional custom book cover costs most authors 300 to 1,200 dollars in 2026, with premade covers at 50 to 350 dollars and agencies from 1,000 dollars up. Pay for a designer who knows your genre, get the price and the revisions in writing, and test the cover at thumbnail size before you approve it. The cover is the smallest line in your publishing budget and the one that sells the most books. Spend it well.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book cover design services", href: "/cover-design-typesetting" },
+      { label: "Self-publishing services", href: "/services" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+    ],
+  },
 ];
