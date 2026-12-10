@@ -875,4 +875,143 @@ export const posts: BlogPost[] = [
       { label: "How to self-publish a book on Amazon", href: "/blog/how-to-self-publish-a-book-on-amazon" },
     ],
   },
+  {
+    slug: "how-to-publish-an-audiobook",
+    title: "How to Publish an Audiobook: A Guide for Self-Published Authors",
+    keyword: "how to publish an audiobook",
+    description:
+      "Publish your audiobook from manuscript to storefront: narration, recording specs, royalties, and where to sell it.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "You finished the book and it sells in print and ebook, but a growing share of readers never opens a printed page. They listen on the commute, in the gym, and while they cook, and a book that only exists in print and ebook misses all of them. Learning how to publish an audiobook sounds technical, but the process is straightforward once you see it in order. You prepare the manuscript for the ear, you get it narrated, you produce the files to the standard the stores ask for, and you upload them where readers listen. This guide walks through each step in plain order.",
+        ],
+      },
+      {
+        heading: "How to publish an audiobook: the short answer",
+        paragraphs: [
+          "You take your finished manuscript, produce clean narration, either by recording it yourself, hiring a narrator, or sharing royalties with one, split it into one audio file per chapter that meets the distributor's technical specification, and upload those files to a platform like ACX, Spotify for Authors, Kobo Writing Life, or a distributor such as Voices by INaudio. Uploading is free on all of them. That is the whole arc of how to publish an audiobook, and the details are where authors get stuck, so the rest of this guide takes them one at a time.",
+          "The money works like this. ACX, Audible's own platform, pays 50 percent royalties on exclusive titles and 30 percent on non-exclusive ones under its new rates, which replace the old 40 and 25 percent rates at the end of 2026. Spotify for Authors pays 50 percent of the price. Kobo Writing Life pays 45 percent. Voices by INaudio pays 80 percent of what the stores pay it. Going exclusive with ACX rules out the other routes, so that choice matters more than any other decision in the process.",
+        ],
+      },
+      {
+        heading: "Step one: prepare the manuscript for the ear",
+        paragraphs: [
+          "A book written for the eye does not always work for the ear, so start by reading the manuscript out loud. You will find sentences that look fine on the page and fall apart when spoken. Mark every name, place, and foreign term that could trip a narrator, and write a short pronunciation guide. Decide what gets read aloud and what gets left out. Front matter like the copyright page and the table of contents is normally skipped, and footnotes, long appendices, and charts usually need to be rewritten as spoken sentences or dropped. If a chart is essential to the book, describe it in words the listener can follow.",
+          "Prepare a short script for the opening and closing credits, with the title, your name, and the narrator's name exactly as they appear on the cover. Add a spoken chapter announcement at the top of every chapter, such as Chapter One, so listeners always know where they are. These small details are what make an audiobook feel professional instead of improvised.",
+        ],
+      },
+      {
+        heading: "Step two: choose how to narrate it",
+        paragraphs: [
+          "There are three ways to get a book narrated, and each one changes your budget, your schedule, and your store options. The first is to narrate it yourself. You pay for a microphone and spend your own time recording and editing, and you keep the full royalty. It suits nonfiction authors and memoirists, because listeners often want to hear the author's own voice, but it takes far longer than most authors expect. A 90,000 word novel runs to roughly nine or ten finished hours of audio, at about 9,300 words per finished hour, and recording takes several times that long.",
+          "The second way is to hire a narrator and pay per finished hour. You pay up front, the narrator delivers finished files, and you keep the full royalty. Listen to auditions read from your own pages, not from demo reels, and choose the voice that matches your main character's age, tone, and accent. Most candidates will sound professional, so listen for fit, not polish. The third way is royalty share, where a narrator or producer works for no up-front fee and takes half of your royalty instead. On ACX this option requires exclusive distribution, so weigh it against going wide.",
+          "A fourth option, synthetic narration, is cheap and fast, but it is not accepted everywhere. Audible accepts AI narrated audiobooks under its own program with specific rules, while ACX bans unauthorised text to speech narration. Check each store's rules first, or you may produce a book you cannot sell.",
+        ],
+      },
+      {
+        heading: "Step three: record and master the files",
+        paragraphs: [
+          "Whatever route you choose, the files have to meet the technical standard of the store you upload to. Produce one file per chapter, plus a separate opening credits file and a closing credits file. ACX asks for files mastered to an RMS level between minus 23 and minus 18 dB, with peaks under minus 3 dB, a noise floor under minus 60 dB, and 192 kbps constant bit rate MP3 files. Other stores have their own numbers, but they are close to these. If your files fail the check, the store rejects them, so test them before you upload. ACX provides a free checking tool for exactly this.",
+          "You also need a square cover, 3000 by 3000 pixels, with the title and your name readable at the size of a phone screen. The same cover rules apply as in print: genre appropriate, title legible, no clutter.",
+        ],
+      },
+      {
+        heading: "Step four: choose where to sell it",
+        paragraphs: [
+          "ACX is the self-serve route to Audible, the biggest audiobook market by a wide margin, and it also puts your book on Amazon and Apple Books. That reach is why most authors start there. Spotify for Authors lets you upload a finished audiobook straight to Spotify, free and non-exclusive, and it usually goes live within three business days. Kobo Writing Life and Google Play Books cover other readers directly. A distributor such as Voices by INaudio takes your finished audio and sends it to retail, library, and streaming stores, including Audible, Apple, Spotify, Google Play, Hoopla, and Libby, with no exclusivity, and you keep all your rights.",
+          "The real decision is exclusive or wide. Exclusive with ACX pays the higher royalty and puts you in front of the largest audience, but you cannot sell the audiobook anywhere else. Wide means a smaller royalty per sale in some stores, but your book is everywhere, including libraries, where many listeners discover new authors. Most titles go live within days to weeks, though Audible through a distributor can take one to two months, so plan your launch date around that.",
+        ],
+      },
+      {
+        heading: "What it costs",
+        paragraphs: [
+          "Uploading is free, so the cost of an audiobook is almost entirely the narration. Self-narration costs a microphone and editing software, roughly a few hundred dollars, plus your time. A hired narrator charges per finished hour, and the total for a full novel runs into the low thousands of dollars. Royalty share costs nothing up front but gives away half of every sale. A producer or studio that handles recording, editing, and mastering adds to the bill but saves you weeks of work. Get the price in writing before recording starts, with the number of revision rounds spelled out, because fixing a finished recording costs more than recording it right the first time.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Prepare the manuscript for the ear, choose your narrator, record one file per chapter to the store's specification, and upload through ACX for Audible or a distributor for everywhere else. Decide early whether to go exclusive or wide, because that choice shapes everything after it.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Audiobook production services", href: "/audiobook-production" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+    ],
+  },
+  {
+    slug: "how-to-write-a-book-blurb",
+    title: "How to Write a Book Blurb That Sells: A Practical Guide for Authors",
+    keyword: "how to write a book blurb",
+    description:
+      "Write a book blurb that turns browsers into buyers: the four-part formula, fiction and nonfiction, length by platform, and the mistakes to avoid.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Your cover earns the click. Your blurb earns the sale. A reader who finds your book on Amazon sees the cover first, then reads the description, and in about twenty seconds decides whether to buy or move on. That description is your blurb, and learning how to write a book blurb that sells is one of the highest leverage skills an author can develop. It is not a summary of your plot, and it is definitely not a synopsis. It is short sales copy that promises a specific reading experience and leaves a question the reader can only answer by opening the book.",
+        ],
+      },
+      {
+        heading: "How to write a book blurb: the four-part formula",
+        paragraphs: [
+          "Most effective fiction blurbs share one shape, and you can write a rough first draft in ten minutes with it. Write in third person and present tense, which is the convention in nearly every genre, even when the book itself is in first person. The shape has four parts: a hook, a setup, stakes, and a close.",
+          "The hook is one bold line that sets the tone and grabs attention, often the core conflict or a striking situation. Something like: the lighthouse has been dark for thirty years, and someone just lit it. The setup introduces the protagonist and what they want, in two or three sentences. Name one main character, or two in a romance, not five. The stakes say what stands in the way and what they lose if they fail. Be specific. Losing everything is weaker than losing the lighthouse and the only family she has left. The close ends on an unresolved question or a turn, never on the answer. Then, if you have room, add one line that tells the reader who the book is for, such as perfect for fans of slow burn romance and found family.",
+          "Write the hook last, not first. Most authors get stuck trying to nail the opening line before anything else exists. Draft the middle first, the conflict and the stakes, and the hook usually writes itself once you can see what the book is really about.",
+        ],
+      },
+      {
+        heading: "Blurb versus synopsis: know the difference",
+        paragraphs: [
+          "A blurb sells the promise of the story. A synopsis reveals how the story resolves. Agents and publishers ask for a synopsis to prove your story works structurally, so it walks through the major plot points in order, including the ending. A blurb does the opposite. It opens a question and refuses to close it, because the only way for the reader to get the answer is to buy the book.",
+          "If your blurb reads like a book report, you have written a synopsis. Rewrite it. Cut every sentence that explains what happens after the middle of the book, and replace it with a sentence that raises the stakes. The test is simple. After reading the blurb, a stranger should know who the book is about, what they want, what stands in the way, and what they stand to lose. They should not know how it ends.",
+        ],
+      },
+      {
+        heading: "The nonfiction blurb works differently",
+        paragraphs: [
+          "Nonfiction blurbs follow a different logic. Readers are not looking for suspense. They are looking for a promise, and your blurb must answer one question: what will I get from reading this? The shape is problem, promise, credibility, and takeaways. Name the reader's pain point first, and be specific. Vague problems attract nobody. Name the exact problem, such as running your first team meeting without losing the room, not the general idea of leadership.",
+          "Then state what the book delivers, the transformation or knowledge the reader walks away with, and why they should believe you. A line about your experience, your research, or the number of people you have helped is enough. Close with three to five specific takeaways, written as plain statements. Bullet points work well here and are standard on Amazon listings. A nonfiction reader buys a result, so sell the result, not the chapters.",
+        ],
+      },
+      {
+        heading: "Length and format by platform",
+        paragraphs: [
+          "One size does not fit all. Different platforms need different lengths. Amazon and other online retailers work best at 150 to 250 words, long enough to hook and to carry a few keywords, short enough to read in under a minute. A back cover on a paperback has less room, about 100 to 150 words, because the cover real estate is limited. Ad copy needs only 20 to 30 words, one sentence of hook and one of stakes. Write the long version first, then cut it down for each platform.",
+          "Mind the rules of the store you publish on. Amazon can flag a listing that makes claims you cannot support, that quotes reviews you did not earn, or that stuffs keywords into the description. Keep the language honest, keep the promises in the book itself, and let the blurb describe what the reader will actually find inside. A blurb that overpromises wins one sale and loses the reader for the next book.",
+        ],
+      },
+      {
+        heading: "Mistakes that kill a blurb",
+        paragraphs: [
+          "The most common mistake is giving away the ending. The second is writing a summary instead of a sales pitch, listing events in order instead of building tension. The third is naming too many characters. One protagonist, one problem, one threat. Every extra name dilutes the hook. The fourth is vague stakes. A blurb that says she must risk everything tells the reader nothing, while a blurb that names the exact loss makes them feel it.",
+          "The fifth mistake is burying the hook. If the interesting thing about your book is in the third paragraph, most readers never reach it. Put the most striking sentence first and earn the rest. And the last mistake is sounding like everyone else. A blurb that could belong to any book in your genre will sell like any book in your genre. Read five blurbs from the top sellers in your category, then write yours in the voice of your book, not theirs.",
+        ],
+      },
+      {
+        heading: "Test the blurb before you publish",
+        paragraphs: [
+          "Before you publish, test the blurb the way a reader will meet it. Read it out loud and time it. If it takes longer than twenty seconds, cut it. Show it to three people who read your genre and have not read your book, and ask them what they think the book is about and whether they would buy it. If they cannot answer, the blurb is not clear enough. If they would not buy it, the stakes are not high enough.",
+          "After launch, the blurb is not fixed. Amazon lets you change the description at any time, so treat it as a living page. If the book is getting clicks but few sales, rewrite the blurb before you spend money on ads. Change one thing at a time, the hook or the close, and watch the sales for a week.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "A good blurb is 100 to 200 words in four parts: a hook, a setup, stakes, and an open close. Fiction sells a question the reader can only answer by buying the book. Nonfiction sells a result. Keep it short, name one character and one threat, never give away the ending, and test it on strangers in your genre before you publish. The blurb is the smallest piece of writing in your book, and it sells more copies than any other page.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+      { label: "Book cover design services", href: "/cover-design-typesetting" },
+      { label: "How to market a self-published book", href: "/blog/how-to-market-a-self-published-book" },
+    ],
+  },
 ];
