@@ -6,7 +6,7 @@
    colons, no >>, no angle brackets, no decorative double quotes. No
    invented prices, clients or results. Prices quoted here are public
    market ranges (KDP royalties, Bowker ISBN prices, Reedsy and EFA
-   ghostwriter ranges) as written in the drafts. */
+   ghostwriter ranges, EFA 2026 editing rates) as written in the drafts. */
 
 export type BlogSection = {
   heading: string;
@@ -469,6 +469,549 @@ export const posts: BlogPost[] = [
       { label: "Book cover design services", href: "/cover-design-typesetting" },
       { label: "Self-publishing services", href: "/services" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
+    ],
+  },
+  {
+    slug: "how-to-format-a-book-for-amazon-kdp",
+    title: "How to Format a Book for Amazon KDP: Ebook and Paperback, Step by Step",
+    keyword: "how to format a book for Amazon KDP",
+    description:
+      "Format your book for Amazon KDP without the headaches: ebook and paperback steps, the free tools that work, and the mistakes that get books rejected.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "You finished the manuscript, you edited it, and now Amazon KDP is asking you to upload a file. This is where many first-time authors get stuck, because formatting sounds technical and a badly formatted book looks amateur the moment a reader opens it. Learning how to format a book for Amazon KDP is mostly a matter of following a few rules in the right order. You need no design software, just a clean manuscript, the right tool, and a careful check before you hit publish.",
+        ],
+      },
+      {
+        heading: "Start with a clean manuscript file",
+        paragraphs: [
+          "Formatting goes wrong when the manuscript file is messy, so clean it first. Remove double spaces, extra blank lines and manual line breaks. Use real heading styles for your chapter titles, Heading 1 in Word, instead of bold text in a bigger font. Kindle and paperback both rely on those heading styles to build the table of contents.",
+          "Set the body text to one simple font, like Times New Roman or Garamond, at 11 or 12 point, with justified text and a first-line indent of about half an inch. Do not use the tab key or the space bar to indent paragraphs. Use the paragraph settings in Word instead. Tabs and spaces create uneven indents that show up badly on a Kindle screen.",
+        ],
+      },
+      {
+        heading: "Pick your formatting tool",
+        paragraphs: [
+          "Kindle Create is Amazon's own free tool, and it is the simplest choice for most first-time authors. You open your Word file in it, it detects your chapters, and it exports a file KDP accepts for both ebook and paperback. It handles the table of contents and the chapter headings for you, and it lets you preview the book exactly as a reader will see it.",
+          "Vellum is the favourite of many professional authors, but it only runs on Mac and costs about 250 dollars. Atticus works on any computer and costs a similar amount. Both give you more control than Kindle Create. If your book has images, tables or complex layouts, a paid tool or a professional formatter is worth the money. For a straightforward novel or nonfiction book, Kindle Create is enough.",
+        ],
+      },
+      {
+        heading: "How to format a book for Amazon KDP as an ebook",
+        paragraphs: [
+          "Ebooks reflow, which means the text rearranges itself to fit whatever screen the reader uses. Never set a fixed page size or fixed line breaks in an ebook file, because the reader's device controls those. Keep images under 5 megabytes each and size them to the width of the page, not wider. A wide image forces the reader to scroll sideways, which nobody enjoys.",
+          "Build a working table of contents. On Kindle, readers tap the contents to jump to a chapter, and a missing or broken table of contents is one of the most common complaints in reviews. Kindle Create builds one from your chapter headings automatically, so test every link. Add a clickable link at the end of the book too, pointing readers to your next book or your mailing list.",
+          "Check the look in the Kindle Previewer, Amazon's free preview app. Read the first three chapters on the smallest font size and the largest. If the text looks right at both extremes, it will look right for everyone.",
+        ],
+      },
+      {
+        heading: "Formatting the paperback",
+        paragraphs: [
+          "Paperback formatting is stricter, because the pages are fixed. Pick a trim size first, because everything else follows from it. The most common choice is 6 by 9 inches for novels and nonfiction, while shorter books often use 5.5 by 8.5 inches. Once you pick, do not change it halfway through, or you will redo every margin.",
+          "Set your margins with the binding in mind. The inside margin, the gutter, needs to be wider than the outside margin so the text does not disappear into the spine. For a 300 page book, an inside margin of 0.75 inches and an outside margin of 0.5 inches works well. Add page numbers in the footer. Many clean paperbacks skip headers entirely.",
+          "If your book has images that run to the edge of the page, set bleed, which means the image extends past the trim edge so the printer can cut it cleanly. KDP asks for a PDF with bleed of 0.125 inches on all sides. If your book has no full-bleed images, turn bleed off.",
+        ],
+      },
+      {
+        heading: "The table of contents and front matter",
+        paragraphs: [
+          "Front matter is everything before chapter one. Put the title page first, then the copyright page, then the table of contents. Do not number the front matter pages. Page numbering should start on the first page of chapter one.",
+          "Keep the front matter short. A dedication and a short author note are fine. In an ebook, the table of contents should be a proper navigable list, not a typed list of chapter names. If a reader taps a chapter name and nothing happens, the file is broken.",
+        ],
+      },
+      {
+        heading: "Common formatting mistakes that get books rejected",
+        paragraphs: [
+          "KDP rejects files for a short list of reasons, and most are easy to avoid. The most common is a missing or broken table of contents in the ebook. The second is images that are too low resolution. Kindle covers and interior images need to be at least 300 dots per inch at their printed size, or they look blurry and KDP may flag them.",
+          "Another common rejection is text running into the margins on the paperback, usually because the gutter was set too narrow for the page count. KDP shows you a preview of every page before you publish, with problem pages highlighted, so read it page by page. The third is fonts that are not embedded in the PDF. If you export the paperback PDF from Word, make sure font embedding is on, or the printer will substitute a different font and your book will look wrong.",
+        ],
+      },
+      {
+        heading: "Check the proof before you publish",
+        paragraphs: [
+          "Never publish a book you have not previewed. For the ebook, use the Kindle Previewer and read it on a phone and a tablet. For the paperback, order a printed proof copy from KDP. It costs a few dollars plus postage, and it is the only way to see what the real book looks and feels like. Check the cover alignment, the page numbers, the margins near the spine, and the first and last pages.",
+          "If you find a mistake after publishing, you can upload a corrected file at any time, and readers who already bought the ebook get the update if they have automatic updates turned on. But the first impression matters, and the readers who buy on day one are the ones who leave the first reviews. Get it right before they do.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Clean the manuscript, use real heading styles, format with Kindle Create or a tool you trust, build a working table of contents, set the paperback margins wide enough for the spine, and preview everything before you publish. A clean, professional layout tells readers the author took the book seriously, and that is exactly the impression you want.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+    ],
+  },
+  {
+    slug: "how-much-does-it-cost-to-self-publish-a-book",
+    title: "How Much Does It Cost to Self-Publish a Book in 2026",
+    keyword: "how much does it cost to self-publish a book",
+    description:
+      "The full cost of self-publishing a book in 2026, broken into three budgets: lean, standard and full, with the hidden costs first-time authors miss.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Every first-time author asks the same question, how much does it cost to self-publish a book, and every answer seems different. One author says they spent nothing. Another says five thousand dollars. Both can be right, because self-publishing is not one product with one price. It is a set of services, and you choose how many of them you buy. This guide breaks the real costs into three budgets, lean, standard and full, so you can see what each one buys.",
+        ],
+      },
+      {
+        heading: "How much does it cost to self-publish a book, in short",
+        paragraphs: [
+          "A professionally produced self-published book typically costs between 2,940 and 5,660 dollars, according to Reedsy, the largest marketplace for publishing freelancers, in its 2026 pricing data. That range covers editing, cover design, formatting and the basics of getting the book ready to sell. You can spend far less if you do most of the work yourself, and you can spend far more if you hire a full team and market aggressively. The range below shows you how.",
+        ],
+      },
+      {
+        heading: "The lean budget: under 500 dollars",
+        paragraphs: [
+          "The lean budget is for authors with more time than money. Uploading to Amazon KDP costs nothing, so the platform itself never appears in your budget. What you pay for is the preparation. A premade cover costs 50 to 350 dollars, and a good one in your genre is the single best spend at this level. Formatting is free if you use Kindle Create, Amazon's free tool, and do it yourself.",
+          "Editing is the hard part on a lean budget. A professional edit is out of reach, so you trade money for effort. Swap manuscripts with two or three other writers, ask honest readers to mark every place they got confused or bored, and read the whole book out loud yourself. That catches more than most authors expect. A single proofread from a freelancer, 200 to 500 dollars for a typical novel, is worth adding if you can stretch to it, because typos are the first thing reviewers complain about.",
+          "A lean budget can produce a good book, but it has limits. You are doing the jobs a team would normally do, and the quality depends on how honestly you judge your own work. If you go lean, spend the money on the cover and the proofread.",
+        ],
+      },
+      {
+        heading: "The standard budget: 1,500 to 3,500 dollars",
+        paragraphs: [
+          "The standard budget is where most serious self-published authors land, and it buys the three services that matter most. Copy editing for a typical novel runs 800 to 1,800 dollars, depending on length and how clean the manuscript is. A custom cover from a freelance designer runs 300 to 1,200 dollars, with most authors paying in the middle of that range. Professional formatting runs 100 to 700 dollars for ebook and paperback together.",
+          "Add the small fixed costs. An ISBN costs 125 dollars for one, or 295 dollars for a pack of ten from Bowker, and you need a separate ISBN for each format. Copyright registration with the US Copyright Office costs 45 to 65 dollars. Proof copies of the paperback cost a few dollars each. Put together, a standard budget buys a book that looks and reads like a traditionally published one.",
+          "This is also the budget where a full-service package starts to make sense. A package that covers editing, cover, formatting and distribution in one place typically costs around the same as doing it separately, and it saves you finding and managing four different freelancers. Compare the package against the separate quotes before you decide, and get what is included in writing.",
+        ],
+      },
+      {
+        heading: "The full budget: 5,000 dollars and up",
+        paragraphs: [
+          "The full budget adds two things the standard budget leaves out: deeper editing and real marketing. Developmental editing, which fixes the structure of the book rather than just the sentences, runs 1,000 to 3,000 dollars on its own. It is the most expensive edit and the one that improves a book the most.",
+          "Marketing is where the full budget grows fastest. A book launch with paid ads, review services and a publicist can run 1,000 to 5,000 dollars and more, with no ceiling. A professionally built author website adds a few hundred dollars. Original cover illustration can add 800 to 5,000 dollars. Audiobook production runs 1,500 to 4,000 dollars for a typical novel.",
+          "A full budget of 5,000 to 10,000 dollars is normal for an author launching a series or treating the book as a business. It is not necessary for a first book, and spending it does not guarantee sales. What it buys is a better book and a louder launch, which is a real advantage, but only if the book itself is ready.",
+        ],
+      },
+      {
+        heading: "The costs most first-time authors forget",
+        paragraphs: [
+          "Four costs surprise first-time authors, and all are small enough to plan for. The first is the ISBN. Many authors assume one ISBN covers the book, but each format needs its own, so an ebook and a paperback need two. If you publish only on KDP and use their free ISBN, there is no cost, but Amazon is listed as the publisher of record for that edition.",
+          "The second is proof copies. You will want at least two or three printed proofs before you approve the paperback, and each one costs a few dollars plus postage and takes days to arrive. The third is software. A tool like Vellum or Atticus costs around 250 dollars if you prefer it to Kindle Create. The fourth is your time. A first book takes most authors months of evenings and weekends, and that time has a value even if it never appears on a receipt.",
+        ],
+      },
+      {
+        heading: "Where not to cut corners",
+        paragraphs: [
+          "Two places punish corner-cutting more than any others: the cover and the editing. Readers judge a book by its cover in under a second, and a cheap-looking cover costs you sales every day the book is live. A book full of typos gets one-star reviews that no amount of marketing can fix, and those reviews stay on the listing forever.",
+          "The safest way to spend less is to do the formatting yourself, keep the marketing simple for the first book, and skip the services you do not need yet, like an audiobook or a hardcover edition. Spend the money where readers can see it: the cover, the first pages, and the editing that makes the book read cleanly from start to finish.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Self-publishing a book costs under 500 dollars if you do most of the work yourself, 1,500 to 3,500 dollars for a professionally produced book with editing, a custom cover and formatting, and 5,000 dollars or more when you add developmental editing and a marketing launch. Reedsy puts the typical professional range at 2,940 to 5,660 dollars. Start with the standard budget if you can. It is the cheapest way to publish a book you will still be proud of in five years.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book publishing services and pricing", href: "/pricing" },
+      { label: "Self-publishing services", href: "/services" },
+      { label: "Book cover design services", href: "/cover-design-typesetting" },
+    ],
+  },
+  {
+    slug: "how-to-find-a-ghostwriter",
+    title: "How to Find a Ghostwriter for Your Book",
+    keyword: "how to find a ghostwriter",
+    description:
+      "Where to find a ghostwriter you can trust, what to ask before you hire, and the red flags that mean you should keep looking.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "You have a story worth telling and no time to write it yourself. Maybe you run a business and the book is the next step. Maybe it is a memoir and the memories are clear but the writing feels out of reach. Learning how to find a ghostwriter is the first real step, because the right writer turns your ideas into a book that sounds like you, and the wrong one turns your money into a manuscript you cannot use.",
+        ],
+      },
+      {
+        heading: "How to find a ghostwriter: where to look",
+        paragraphs: [
+          "Start with people who have already done it. Ask authors you know, or authors in your field, who wrote their book and whether they would recommend the writer. A referral from an author you trust beats any search result, because you can ask what the writer was actually like to work with, not just what their website claims.",
+          "If you have no referrals, use a vetted marketplace. Reedsy is the best known, and it screens its writers before they can take work. You post your project, writers apply, and you compare their samples and their published books. The Association of Ghostwriters runs a directory of professional ghostwriters, and it is a good place to find writers who do this full time rather than as a side job.",
+          "Agencies are the third route. A ghostwriting agency matches you with a writer from its own roster and manages the project. Scribe Media is one of the better known names in this space, and other agencies work the same way. An agency costs more than hiring direct, but you get a project manager, a backup writer if the first one does not work out, and a contract that covers the whole job.",
+        ],
+      },
+      {
+        heading: "What to ask before you hire anyone",
+        paragraphs: [
+          "Treat the first call like a job interview, because that is what it is. Ask to read samples. A real ghostwriter has books you can read, even if their name is not on the cover. Ask which books they wrote and what part they played. A writer who did the research and the interviews is different from one who only polished a finished draft.",
+          "Ask for references from authors they have worked with, and actually call one. Ask how the writer handled feedback, whether they hit their deadlines, and whether the author would hire them again. Then ask about process. How many interviews will they do with you. How long does the outline take. How many drafts are included. How many revision rounds. A writer who cannot answer these questions clearly has not done this many times.",
+          "Ask who owns the copyright and get the answer in writing before you pay anything. In a normal ghostwriting deal, you own everything. The writer signs a work for hire agreement and a non-disclosure agreement, your name goes on the cover, and their name stays off it unless you agree otherwise. If a writer is vague about copyright, walk away. That vagueness is how authors lose control of their own books.",
+        ],
+      },
+      {
+        heading: "Red flags that should stop you",
+        paragraphs: [
+          "Some warning signs are easy to spot once you know them. A quote under 3,000 dollars for a full book is the biggest one. A professional ghostwriter spends hundreds of hours on a book, interviewing, structuring, drafting and revising. Nobody does that work for a few hundred dollars and does it well. A price that low means the work will be rushed, outsourced, or written by software.",
+          "A promise to finish a full book in four to six weeks is another red flag. A real book takes months. The interviews alone take weeks, and a good writer reads back each chapter to you and revises it with your feedback. Speed at that level means the writer is skipping the parts that make a book good.",
+          "Other red flags are simpler. No samples to show. No references to call. A contract that does not say how many drafts and revisions are included. A demand for the full fee upfront. Any one of these is reason to keep looking. A ghostwriter is a partner for months of work, and the wrong partner costs you far more than time.",
+        ],
+      },
+      {
+        heading: "How a good project runs",
+        paragraphs: [
+          "A good ghostwriting project has a shape you can follow. It starts with discovery calls, where the writer learns what the book is and who it is for. Then comes an outline, which you approve before any chapter is written. The writer interviews you, often for hours across several calls, to capture your stories and your voice. Then they write chapter by chapter, sending you drafts to read and comment on.",
+          "You should expect to be involved throughout. The best ghostwritten books sound like the author on their best day, and that only happens if the writer keeps checking back with you. If a writer wants to disappear for three months and return with a finished book, say no. You are the author. The book needs your voice in it, and your voice only gets in if you stay part of the process.",
+          "On price, the honest answer is that it varies widely by length, research and experience. Reedsy reported a 2026 benchmark of 18,000 to 50,000 dollars for a professionally ghostwritten nonfiction book. That is a market figure from a third party, not a quote, and your book may land above or below it. If you want the full picture on price, our guide to ghostwriter costs breaks the ranges down in detail.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Ask authors you trust for a referral, or find a vetted writer through Reedsy or the Association of Ghostwriters directory. Interview them like you would hire anyone for a serious job. Read their samples, call their references, and get the process, the revisions and the copyright in writing. Walk away from cheap quotes, impossible timelines and vague contracts. The right ghostwriter is out there, and finding them is mostly a matter of checking carefully before you commit.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Ghostwriting services", href: "/ghostwriting" },
+      { label: "How much does a ghostwriter cost", href: "/blog/how-much-does-a-ghostwriter-cost" },
+      { label: "Book editing services", href: "/editing-proofreading" },
+    ],
+  },
+  {
+    slug: "how-to-publish-a-childrens-book",
+    title: "How to Publish a Children's Book: A First-Time Author Guide",
+    keyword: "how to publish a children's book",
+    description:
+      "Publish your first children's book, from choosing the format and planning 32 pages to illustrations, printing and ordering a colour proof.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Your child has a favourite story, or you have one in your head that will not go away. Maybe you wrote it down years ago and it has sat in a drawer ever since. Learning how to publish a children's book is simpler than most first-time authors expect, once you know the steps in order. The book is shorter than an adult book, but the pictures carry as much weight as the words, and that changes how you plan it.",
+        ],
+      },
+      {
+        heading: "First, decide what kind of children's book it is",
+        paragraphs: [
+          "Children's books are not one thing. A picture book is for ages three to eight, usually 32 pages, with an illustration on nearly every spread and only a few hundred words of text. An early reader is for ages five to seven, with short sentences, larger type and pictures on most pages. A chapter book is for ages seven to ten, with short chapters and a few illustrations. Middle grade is for ages eight to twelve and reads like a short novel.",
+          "The kind of book decides everything that follows: how long the text is, how many illustrations you need, what size the book is, and where it will sell. Write the wrong kind of book for your story and the whole project fights you. A 5,000 word story with no pictures is not a picture book, and a 300 word story is not a chapter book. Decide the format first, then write to fit it.",
+        ],
+      },
+      {
+        heading: "Plan for 32 pages",
+        paragraphs: [
+          "Most picture books are 32 pages long, and that number is not an accident. Printers fold large sheets into groups of eight pages, so picture books are printed in multiples of eight, and 32 is the standard length that keeps printing costs down. If your story runs to 40 pages, it costs more to print and the price goes up. If it runs to 24, it can feel thin for the price.",
+          "Plan the book as 14 or 15 spreads, each spread a double page, plus the front matter. Write your text with the spreads in mind. Each spread should carry one moment in the story, with a clear image to match. If a spread has no clear picture in it, the story needs reworking, not the illustrator. Storyboard the book on paper before anyone draws a line. It takes an afternoon and it saves weeks of revisions later.",
+        ],
+      },
+      {
+        heading: "Illustrations: the part that takes the longest",
+        paragraphs: [
+          "For a picture book, the illustrations are half the book, and they take the longest to finish. A professional illustrator usually needs two to four months for a full picture book, and the work is done in stages: rough sketches first, then colour studies, then finished art. Agree on the stages and the number of revisions before the work starts, and get it in writing.",
+          "The technical rules are simple but strict. Illustrations must be at least 300 dots per inch at their final printed size, or they will look blurry in print. Artwork that runs to the edge of the page needs bleed, which means the image extends 0.125 inches past the trim edge so the printer can cut it cleanly. The most common trim sizes for picture books are 8.5 by 8.5 inches square and 8 by 10 inches. Pick the size before the illustrator starts, because art drawn for one size does not fit another.",
+          "Professional illustration for a full picture book typically costs 2,000 to 10,000 dollars, according to published market figures. That range covers most freelance illustrators, and it is the largest single cost in most children's books. Some illustrators charge per spread, some charge a flat project fee. Either way, agree the fee, the timeline, the file format and who owns the copyright before the first sketch.",
+        ],
+      },
+      {
+        heading: "How to publish a children's book through KDP or IngramSpark",
+        paragraphs: [
+          "Most first-time authors publish through Amazon KDP, IngramSpark, or both. KDP is free to use and prints on demand, so you hold no stock. It lists the book on Amazon, which is where most children's books are bought online. KDP paperbacks work well for picture books, but KDP hardcovers need at least 75 pages, which rules them out for a standard 32 page picture book. For colour picture books, KDP charges premium colour printing, which raises the print cost and leaves less profit per copy.",
+          "IngramSpark reaches bookstores and libraries, which KDP does not do well, and it prints hardcovers at any page count. The trade-off is cost. IngramSpark charges a setup fee per title and its colour printing is also expensive, though its bookstore distribution is stronger. Many authors use KDP for Amazon sales and IngramSpark for bookstores and libraries, publishing the same files on both platforms. If you do that, use the same ISBN on both so the book is one edition, not two.",
+        ],
+      },
+      {
+        heading: "Always order a printed colour proof",
+        paragraphs: [
+          "Never approve a children's book from a screen. Order a printed proof copy and hold the real book in your hands. Check the colours first, because screens lie about colour and a bright illustration on screen can print dull or dark. Check that nothing important sits near the trim edge, that the text is not lost in the gutter, and that the cover lines up with the spine.",
+          "Read the proof out loud to a child if you can. You will hear where the rhythm breaks and where a page turn falls flat, and those are the places to fix. A proof copy costs a few dollars plus postage and takes days to arrive, so order it early and expect to order a second one after fixes. The book will sit on shelves for years. A week spent checking proofs is cheap insurance.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Decide the format first, plan a 32 page picture book in spreads, hire an illustrator with time to do the work properly, print through KDP for Amazon and IngramSpark for bookstores, and always order a printed colour proof before you approve anything. Children's books are short, but they are not simple. Get the pictures, the pages and the proof right, and the book will look like it belongs on a shelf next to the books children already love.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "Self-publishing services", href: "/services" },
+    ],
+  },
+  {
+    slug: "how-to-self-publish-a-book-on-amazon",
+    title: "How to Self-Publish a Book on Amazon: A Step-by-Step Guide",
+    keyword: "how to self-publish a book on Amazon",
+    description:
+      "Publish your book on Amazon KDP, from a finished manuscript to a live ebook and paperback, with the 2026 royalty rates explained.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "You finished your book, or you are nearly there, and now you want it on Amazon where readers can actually buy it. Learning how to self-publish a book on Amazon is mostly a matter of following the steps in order: prepare the manuscript, set up a free KDP account, upload the files, set the price, and press publish. There is no gatekeeper and no waiting for a publisher to say yes. This guide walks through the whole process so you know what to do, what it costs, and what to watch out for along the way.",
+        ],
+      },
+      {
+        heading: "How to self-publish a book on Amazon: get the book ready first",
+        paragraphs: [
+          "Amazon does not check whether your book is good. It checks whether the files work. That means the quality is your job, and it starts before you ever open KDP. Finish the manuscript, then edit it properly. A developmental edit looks at structure and pacing, a copy edit fixes sentences and consistency, and a proofread catches the last typos. Readers leave one star reviews for books that needed an editor.",
+          "You also need a cover that works at thumbnail size, because that is how most readers will first see it. Amazon shows your cover small in search results, so the title and your name must be readable when the image is tiny. If you are publishing a paperback, the cover needs a back and a spine as well, sized to the exact page count. Get the cover and the formatting done before you start uploading, because fixing files mid-process is where most first-time authors get stuck.",
+        ],
+      },
+      {
+        heading: "Set up your KDP account",
+        paragraphs: [
+          "KDP stands for Kindle Direct Publishing, and it is the free self-publishing platform Amazon runs for authors. Go to kdp.amazon.com and sign in with your Amazon account, or create one. You will be asked for your name, address, and tax information, plus bank details so Amazon can pay you. Fill this in carefully. If your tax details are wrong, your payments can be held up, and fixing it later takes longer than getting it right the first time.",
+          "Read the royalty and tax pages while you are there. KDP pays royalties monthly, roughly 60 days after the month in which the sales happened. There is no fee to open the account and no fee to publish a book. Amazon earns its money by taking a share of each sale, not by charging you upfront.",
+        ],
+      },
+      {
+        heading: "Upload your ebook",
+        paragraphs: [
+          "Once the account is ready, start with the ebook. KDP asks for the book details first: title, subtitle, author name, description, and keywords. The description is your sales pitch, so write it for readers, not for a search engine. Pick your categories carefully, because a book in the right category gets shown to the right readers.",
+          "Then upload the manuscript file. KDP accepts Word documents and EPUB files, and it also has a free formatting tool called Kindle Create if your file needs work. Upload the cover as a separate image file, then use the online previewer to check every page. The previewer shows exactly what readers will see on a Kindle, including how the table of contents behaves. Fix anything that looks wrong before you move on.",
+          "Then comes the price. For ebooks sold on Amazon.com, you earn a 70 percent royalty on prices from 2.99 to 12.99 dollars. Price below 2.99 dollars, or above 12.99, and the royalty drops to 35 percent. That range changed in 2026, when Amazon raised the top of the 70 percent band from 9.99 to 12.99 dollars, so older guides that quote 9.99 as the ceiling are out of date. Pick a price in line with similar books in your genre, then press publish. The ebook usually goes live within about 72 hours, often faster.",
+        ],
+      },
+      {
+        heading: "Publish the paperback",
+        paragraphs: [
+          "After the ebook, you can add a paperback version from the same KDP dashboard. KDP prints on demand, so there is no print run and no stock to store. You choose the trim size, usually 5 by 8 or 6 by 9 inches, pick the paper type and the cover finish, and upload the print-ready files. KDP gives you a template for the cover based on your exact page count, so use it rather than guessing the spine width.",
+          "Paperback royalties work differently. For books priced at 9.99 dollars or more, you earn 60 percent of the list price minus the printing cost. The printing cost depends on page count, ink type, and trim size, and KDP shows you the exact figure before you publish. Always order a printed proof copy first. Check the colours, the margins, and the cover alignment with the real book in your hands, not just on screen.",
+        ],
+      },
+      {
+        heading: "KDP Select and Kindle Unlimited: worth it?",
+        paragraphs: [
+          "When you publish the ebook, KDP asks whether you want to enrol in KDP Select. Enrolling puts your ebook in Kindle Unlimited, where subscribers read it for free and you get paid per page read. It also lets you run free promotions and countdown deals. The trade is exclusivity. While the book is in KDP Select, you cannot sell the ebook on any other platform. Each enrolment lasts 90 days and renews automatically unless you turn it off.",
+          "For a first book by an unknown author, Kindle Unlimited can be a good way to get readers. For an author who already sells well on other stores, the exclusivity usually costs more than it earns. There is no wrong answer, only a trade-off. If you are unsure, try one 90 day term and look at the numbers before you renew.",
+        ],
+      },
+      {
+        heading: "What it costs, honestly",
+        paragraphs: [
+          "Publishing on KDP is free. Amazon charges nothing to upload, nothing to list, and nothing per sale beyond its royalty share. The real costs are the services around the book: editing, cover design, and formatting. Those are also the costs that decide whether the book sells. A book with a clean edit and a professional cover can compete with traditionally published books. A book without them usually cannot, however good the story is.",
+          "Budget honestly before you start. Editing is the largest cost, then the cover, then formatting. Our guide to book editing costs breaks down the current market rates. If money is tight, spend it on editing first and the cover second. Formatting can be learned, and KDP offers free tools for it. Editing and cover design cannot be faked.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Finish and edit the book, get a cover that reads at thumbnail size, open a free KDP account with your tax and bank details filled in, upload the ebook and price it inside the 70 percent band, add the paperback and order a proof, then decide whether KDP Select is right for you. Your book can be live on Amazon within about 72 hours of pressing publish. The publishing itself is the easy part. The work that makes the book sell is everything you did before you uploaded it.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Self-publishing services", href: "/services" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "How much does book editing cost", href: "/blog/how-much-does-book-editing-cost" },
+    ],
+  },
+  {
+    slug: "how-much-does-book-editing-cost",
+    title: "How Much Does Book Editing Cost in 2026?",
+    keyword: "how much does book editing cost",
+    description:
+      "What book editing costs in 2026, by type of edit and word count, using the published EFA and Reedsy market rates, plus how to get a fair quote.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "You finished the manuscript and now someone has to read it with fresh eyes before readers do. The first question most authors ask is how much does book editing cost, and the honest answer is that it depends on the kind of editing, the length of the book, and the editor. This guide uses the current published market rates to give you real numbers, so you can budget properly and spot a quote that is too good to be true.",
+        ],
+      },
+      {
+        heading: "How much does book editing cost in 2026: the short answer",
+        paragraphs: [
+          "For a typical 80,000 word novel, a single professional editing pass costs roughly 1,000 to 2,800 dollars, according to the Editorial Freelancers Association 2026 rate chart. The full pipeline, developmental editing plus line editing plus copyediting plus proofreading, runs about 7,100 to 9,400 dollars for the same book. Those are median market rates for fiction, not a quote, and your book may land above or below them depending on genre, condition, and the editor you choose.",
+          "Editors usually charge per word, which makes it easy to estimate. Multiply your word count by the per word rate and you have the price. A short book costs less than a long one, and a clean manuscript costs less than one that needs heavy work. Always get the quote in writing, with the type of editing and the number of revision passes spelled out, before you pay anything.",
+        ],
+      },
+      {
+        heading: "The four types of editing, and what each costs",
+        paragraphs: [
+          "Developmental editing is the big picture pass. The editor looks at structure, plot, pacing, character arcs, and argument, and tells you what to change. It is the most expensive pass, at 3.0 to 3.5 cents per word for fiction in the 2026 EFA rates, which works out to 2,400 to 2,800 dollars for an 80,000 word novel. Specialists and nonfiction editors often charge more, up to 5.3 cents a word in some published market surveys. This is the pass that fixes a book. Skipping it is the most common mistake first-time authors make.",
+          "Line editing works at the sentence level, improving rhythm, clarity, and voice without changing the story. It runs 2.7 to 3.5 cents a word, or 2,160 to 2,800 dollars for 80,000 words. Copyediting is the technical pass: grammar, punctuation, consistency, and style. It costs 2.0 to 2.7 cents a word, or 1,600 to 2,160 dollars for the same book. Proofreading is the final check for typos and layout errors in the finished pages, at 1.2 to 2.0 cents a word, or 960 to 1,600 dollars. Each pass catches different problems, which is why they are priced differently.",
+          "Not every book needs every pass. A novel that has already been through a writing group and several drafts may only need a copyedit and a proofread. A first draft almost always needs the full pipeline. Ask the editor which passes your manuscript actually needs, and be suspicious of anyone who says you need all four without reading the book first.",
+        ],
+      },
+      {
+        heading: "What changes the price",
+        paragraphs: [
+          "Word count is the biggest factor. Editing is priced per word, so a 120,000 word fantasy novel costs half as much again as an 80,000 word one at the same rate. Genre matters too. Nonfiction costs more than fiction for the same passes, because fact checking and structure take longer. The published 2026 figures show a full edit of an 80,000 word nonfiction book running about 51 percent more than a romance novel of the same length.",
+          "The condition of the manuscript matters as much as its length. A clean, well revised draft takes an editor less time than a rough first draft, and some editors charge more for manuscripts that need heavy work. Turnaround matters too. A rush job with a two week deadline costs more than the same edit with six weeks. Give the editor time and you will pay less and get a better result.",
+        ],
+      },
+      {
+        heading: "How to get a fair quote",
+        paragraphs: [
+          "Start by asking for a sample edit. Most professional editors will edit a few pages for free, or for a small fee, so you can see how they work and they can see what your manuscript needs. A sample edit also gives you an accurate quote, because the editor has seen the actual writing instead of guessing from the word count. Never hire an editor who will not show you a sample of their work.",
+          "Compare at least three quotes, and compare the same thing each time: the same type of edit, the same word count, and the same number of revision rounds. Ask what is included. Some quotes include a second pass after you revise, some do not. Ask about the contract too. It should say what the editor will do, when they will do it, what happens if either side needs to stop, and who owns the edited text. If any of that is vague, keep looking.",
+        ],
+      },
+      {
+        heading: "Do you need every pass?",
+        paragraphs: [
+          "The minimum for a book you plan to sell is a copyedit and a proofread. Readers forgive a slow middle but they do not forgive a book full of typos, and reviews will say so. If the book is your first, add a developmental edit. It costs the most because it does the most, and it is the pass that turns a draft into a book readers finish.",
+          "There are cheaper ways to get part of the way there. A writing group or a few honest beta readers can catch structural problems before you pay an editor. Writing software can catch basic grammar. Neither replaces a professional editor, but both make the professional edit cheaper, because the manuscript arrives in better shape. The cheapest edit is always a manuscript that arrives clean.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "For an 80,000 word novel, budget 1,000 to 2,800 dollars per editing pass at 2026 market rates, or 7,100 to 9,400 dollars for the full pipeline. Developmental editing costs the most and proofreading the least. Get a sample edit, compare three quotes for the same work, and get everything in writing. Editing is the largest cost in self-publishing, and it is also the one that shows most clearly in the finished book.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book editing services", href: "/editing-proofreading" },
+      { label: "Self-publishing services", href: "/services" },
+      { label: "How to self-publish a book on Amazon", href: "/blog/how-to-self-publish-a-book-on-amazon" },
+    ],
+  },
+  {
+    slug: "how-to-publish-an-audiobook",
+    title: "How to Publish an Audiobook: A Guide for Self-Published Authors",
+    keyword: "how to publish an audiobook",
+    description:
+      "Publish your audiobook from manuscript to storefront: narration, recording specs, royalties, and where to sell it.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "You finished the book and it sells in print and ebook, but a growing share of readers never opens a printed page. They listen on the commute, in the gym, and while they cook, and a book that only exists in print and ebook misses all of them. Learning how to publish an audiobook sounds technical, but the process is straightforward once you see it in order. You prepare the manuscript for the ear, you get it narrated, you produce the files to the standard the stores ask for, and you upload them where readers listen. This guide walks through each step in plain order.",
+        ],
+      },
+      {
+        heading: "How to publish an audiobook: the short answer",
+        paragraphs: [
+          "You take your finished manuscript, produce clean narration, either by recording it yourself, hiring a narrator, or sharing royalties with one, split it into one audio file per chapter that meets the distributor's technical specification, and upload those files to a platform like ACX, Spotify for Authors, Kobo Writing Life, or a distributor such as Voices by INaudio. Uploading is free on all of them. That is the whole arc of how to publish an audiobook, and the details are where authors get stuck, so the rest of this guide takes them one at a time.",
+          "The money works like this. ACX, Audible's own platform, pays 50 percent royalties on exclusive titles and 30 percent on non-exclusive ones under its new rates, which replace the old 40 and 25 percent rates at the end of 2026. Spotify for Authors pays 50 percent of the price. Kobo Writing Life pays 45 percent. Voices by INaudio pays 80 percent of what the stores pay it. Going exclusive with ACX rules out the other routes, so that choice matters more than any other decision in the process.",
+        ],
+      },
+      {
+        heading: "Step one: prepare the manuscript for the ear",
+        paragraphs: [
+          "A book written for the eye does not always work for the ear, so start by reading the manuscript out loud. You will find sentences that look fine on the page and fall apart when spoken. Mark every name, place, and foreign term that could trip a narrator, and write a short pronunciation guide. Decide what gets read aloud and what gets left out. Front matter like the copyright page and the table of contents is normally skipped, and footnotes, long appendices, and charts usually need to be rewritten as spoken sentences or dropped. If a chart is essential to the book, describe it in words the listener can follow.",
+          "Prepare a short script for the opening and closing credits, with the title, your name, and the narrator's name exactly as they appear on the cover. Add a spoken chapter announcement at the top of every chapter, such as Chapter One, so listeners always know where they are. These small details are what make an audiobook feel professional instead of improvised.",
+        ],
+      },
+      {
+        heading: "Step two: choose how to narrate it",
+        paragraphs: [
+          "There are three ways to get a book narrated, and each one changes your budget, your schedule, and your store options. The first is to narrate it yourself. You pay for a microphone and spend your own time recording and editing, and you keep the full royalty. It suits nonfiction authors and memoirists, because listeners often want to hear the author's own voice, but it takes far longer than most authors expect. A 90,000 word novel runs to roughly nine or ten finished hours of audio, at about 9,300 words per finished hour, and recording takes several times that long.",
+          "The second way is to hire a narrator and pay per finished hour. You pay up front, the narrator delivers finished files, and you keep the full royalty. Listen to auditions read from your own pages, not from demo reels, and choose the voice that matches your main character's age, tone, and accent. Most candidates will sound professional, so listen for fit, not polish. The third way is royalty share, where a narrator or producer works for no up-front fee and takes half of your royalty instead. On ACX this option requires exclusive distribution, so weigh it against going wide.",
+          "A fourth option, synthetic narration, is cheap and fast, but it is not accepted everywhere. Audible accepts AI narrated audiobooks under its own program with specific rules, while ACX bans unauthorised text to speech narration. Check each store's rules first, or you may produce a book you cannot sell.",
+        ],
+      },
+      {
+        heading: "Step three: record and master the files",
+        paragraphs: [
+          "Whatever route you choose, the files have to meet the technical standard of the store you upload to. Produce one file per chapter, plus a separate opening credits file and a closing credits file. ACX asks for files mastered to an RMS level between minus 23 and minus 18 dB, with peaks under minus 3 dB, a noise floor under minus 60 dB, and 192 kbps constant bit rate MP3 files. Other stores have their own numbers, but they are close to these. If your files fail the check, the store rejects them, so test them before you upload. ACX provides a free checking tool for exactly this.",
+          "You also need a square cover, 3000 by 3000 pixels, with the title and your name readable at the size of a phone screen. The same cover rules apply as in print: genre appropriate, title legible, no clutter.",
+        ],
+      },
+      {
+        heading: "Step four: choose where to sell it",
+        paragraphs: [
+          "ACX is the self-serve route to Audible, the biggest audiobook market by a wide margin, and it also puts your book on Amazon and Apple Books. That reach is why most authors start there. Spotify for Authors lets you upload a finished audiobook straight to Spotify, free and non-exclusive, and it usually goes live within three business days. Kobo Writing Life and Google Play Books cover other readers directly. A distributor such as Voices by INaudio takes your finished audio and sends it to retail, library, and streaming stores, including Audible, Apple, Spotify, Google Play, Hoopla, and Libby, with no exclusivity, and you keep all your rights.",
+          "The real decision is exclusive or wide. Exclusive with ACX pays the higher royalty and puts you in front of the largest audience, but you cannot sell the audiobook anywhere else. Wide means a smaller royalty per sale in some stores, but your book is everywhere, including libraries, where many listeners discover new authors. Most titles go live within days to weeks, though Audible through a distributor can take one to two months, so plan your launch date around that.",
+        ],
+      },
+      {
+        heading: "What it costs",
+        paragraphs: [
+          "Uploading is free, so the cost of an audiobook is almost entirely the narration. Self-narration costs a microphone and editing software, roughly a few hundred dollars, plus your time. A hired narrator charges per finished hour, and the total for a full novel runs into the low thousands of dollars. Royalty share costs nothing up front but gives away half of every sale. A producer or studio that handles recording, editing, and mastering adds to the bill but saves you weeks of work. Get the price in writing before recording starts, with the number of revision rounds spelled out, because fixing a finished recording costs more than recording it right the first time.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Prepare the manuscript for the ear, choose your narrator, record one file per chapter to the store's specification, and upload through ACX for Audible or a distributor for everywhere else. Decide early whether to go exclusive or wide, because that choice shapes everything after it.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Audiobook production services", href: "/audiobook-production" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+    ],
+  },
+  {
+    slug: "how-to-write-a-book-blurb",
+    title: "How to Write a Book Blurb That Sells: A Practical Guide for Authors",
+    keyword: "how to write a book blurb",
+    description:
+      "Write a book blurb that turns browsers into buyers: the four-part formula, fiction and nonfiction, length by platform, and the mistakes to avoid.",
+    date: "2026-12-10",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Your cover earns the click. Your blurb earns the sale. A reader who finds your book on Amazon sees the cover first, then reads the description, and in about twenty seconds decides whether to buy or move on. That description is your blurb, and learning how to write a book blurb that sells is one of the highest leverage skills an author can develop. It is not a summary of your plot, and it is definitely not a synopsis. It is short sales copy that promises a specific reading experience and leaves a question the reader can only answer by opening the book.",
+        ],
+      },
+      {
+        heading: "How to write a book blurb: the four-part formula",
+        paragraphs: [
+          "Most effective fiction blurbs share one shape, and you can write a rough first draft in ten minutes with it. Write in third person and present tense, which is the convention in nearly every genre, even when the book itself is in first person. The shape has four parts: a hook, a setup, stakes, and a close.",
+          "The hook is one bold line that sets the tone and grabs attention, often the core conflict or a striking situation. Something like: the lighthouse has been dark for thirty years, and someone just lit it. The setup introduces the protagonist and what they want, in two or three sentences. Name one main character, or two in a romance, not five. The stakes say what stands in the way and what they lose if they fail. Be specific. Losing everything is weaker than losing the lighthouse and the only family she has left. The close ends on an unresolved question or a turn, never on the answer. Then, if you have room, add one line that tells the reader who the book is for, such as perfect for fans of slow burn romance and found family.",
+          "Write the hook last, not first. Most authors get stuck trying to nail the opening line before anything else exists. Draft the middle first, the conflict and the stakes, and the hook usually writes itself once you can see what the book is really about.",
+        ],
+      },
+      {
+        heading: "Blurb versus synopsis: know the difference",
+        paragraphs: [
+          "A blurb sells the promise of the story. A synopsis reveals how the story resolves. Agents and publishers ask for a synopsis to prove your story works structurally, so it walks through the major plot points in order, including the ending. A blurb does the opposite. It opens a question and refuses to close it, because the only way for the reader to get the answer is to buy the book.",
+          "If your blurb reads like a book report, you have written a synopsis. Rewrite it. Cut every sentence that explains what happens after the middle of the book, and replace it with a sentence that raises the stakes. The test is simple. After reading the blurb, a stranger should know who the book is about, what they want, what stands in the way, and what they stand to lose. They should not know how it ends.",
+        ],
+      },
+      {
+        heading: "The nonfiction blurb works differently",
+        paragraphs: [
+          "Nonfiction blurbs follow a different logic. Readers are not looking for suspense. They are looking for a promise, and your blurb must answer one question: what will I get from reading this? The shape is problem, promise, credibility, and takeaways. Name the reader's pain point first, and be specific. Vague problems attract nobody. Name the exact problem, such as running your first team meeting without losing the room, not the general idea of leadership.",
+          "Then state what the book delivers, the transformation or knowledge the reader walks away with, and why they should believe you. A line about your experience, your research, or the number of people you have helped is enough. Close with three to five specific takeaways, written as plain statements. Bullet points work well here and are standard on Amazon listings. A nonfiction reader buys a result, so sell the result, not the chapters.",
+        ],
+      },
+      {
+        heading: "Length and format by platform",
+        paragraphs: [
+          "One size does not fit all. Different platforms need different lengths. Amazon and other online retailers work best at 150 to 250 words, long enough to hook and to carry a few keywords, short enough to read in under a minute. A back cover on a paperback has less room, about 100 to 150 words, because the cover real estate is limited. Ad copy needs only 20 to 30 words, one sentence of hook and one of stakes. Write the long version first, then cut it down for each platform.",
+          "Mind the rules of the store you publish on. Amazon can flag a listing that makes claims you cannot support, that quotes reviews you did not earn, or that stuffs keywords into the description. Keep the language honest, keep the promises in the book itself, and let the blurb describe what the reader will actually find inside. A blurb that overpromises wins one sale and loses the reader for the next book.",
+        ],
+      },
+      {
+        heading: "Mistakes that kill a blurb",
+        paragraphs: [
+          "The most common mistake is giving away the ending. The second is writing a summary instead of a sales pitch, listing events in order instead of building tension. The third is naming too many characters. One protagonist, one problem, one threat. Every extra name dilutes the hook. The fourth is vague stakes. A blurb that says she must risk everything tells the reader nothing, while a blurb that names the exact loss makes them feel it.",
+          "The fifth mistake is burying the hook. If the interesting thing about your book is in the third paragraph, most readers never reach it. Put the most striking sentence first and earn the rest. And the last mistake is sounding like everyone else. A blurb that could belong to any book in your genre will sell like any book in your genre. Read five blurbs from the top sellers in your category, then write yours in the voice of your book, not theirs.",
+        ],
+      },
+      {
+        heading: "Test the blurb before you publish",
+        paragraphs: [
+          "Before you publish, test the blurb the way a reader will meet it. Read it out loud and time it. If it takes longer than twenty seconds, cut it. Show it to three people who read your genre and have not read your book, and ask them what they think the book is about and whether they would buy it. If they cannot answer, the blurb is not clear enough. If they would not buy it, the stakes are not high enough.",
+          "After launch, the blurb is not fixed. Amazon lets you change the description at any time, so treat it as a living page. If the book is getting clicks but few sales, rewrite the blurb before you spend money on ads. Change one thing at a time, the hook or the close, and watch the sales for a week.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "A good blurb is 100 to 200 words in four parts: a hook, a setup, stakes, and an open close. Fiction sells a question the reader can only answer by buying the book. Nonfiction sells a result. Keep it short, name one character and one threat, never give away the ending, and test it on strangers in your genre before you publish. The blurb is the smallest piece of writing in your book, and it sells more copies than any other page.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+      { label: "Book cover design services", href: "/cover-design-typesetting" },
+      { label: "How to market a self-published book", href: "/blog/how-to-market-a-self-published-book" },
     ],
   },
 ];
