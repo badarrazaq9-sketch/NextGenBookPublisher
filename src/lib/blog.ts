@@ -1014,4 +1014,493 @@ export const posts: BlogPost[] = [
       { label: "How to market a self-published book", href: "/blog/how-to-market-a-self-published-book" },
     ],
   },
+  {
+    slug: "how-to-publish-a-book-on-ingramspark",
+    title: "How to Publish a Book on IngramSpark: A Step-by-Step Guide for Authors",
+    keyword: "how to publish a book on IngramSpark",
+    description:
+      "Get your book into bookshops and libraries with IngramSpark: ISBNs, print specs, wholesale discount, returns, and the step-by-step upload process.",
+    date: "2026-12-11",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Amazon is where most self-published authors start, but it is not where bookshops shop. If you want your book on a shelf in an independent bookshop, you need a different route. That route is IngramSpark, the self-publishing arm of Ingram, the wholesaler that bookshops and libraries order from every day. Learning how to publish a book on IngramSpark takes a little more preparation than Amazon KDP, because the platform asks for your own ISBN and stricter print files, but the payoff is distribution no other self-publishing platform offers. This guide walks through it in order, with the costs and settings as they stand in December 2026.",
+        ],
+      },
+      {
+        heading: "How to publish a book on IngramSpark: the short answer",
+        paragraphs: [
+          "Create a free IngramSpark account, buy an ISBN for each format of your book, add a new title, enter the book details, choose your print specifications, set your list price, wholesale discount and returns policy, then upload print ready PDF files and approve the proof. That is the whole arc of how to publish a book on IngramSpark.",
+          "Two decisions matter more than any others. The wholesale discount decides whether bookshops will stock your book at all, and the returns policy decides whether they will take a chance on an unknown author. Get those two right and the rest is paperwork.",
+        ],
+      },
+      {
+        heading: "What IngramSpark is, and what it is not",
+        paragraphs: [
+          "IngramSpark is not a shop. Readers do not browse it and buy from it. It is a print on demand printer and a distributor. When a bookshop orders a copy, IngramSpark prints it and ships it, and your book appears in Ingram's catalogue, which is where bookshops, libraries and online retailers outside Amazon look when they order stock. That catalogue reaches more than 40,000 retailers, libraries and bookshops around the world.",
+          "It is not a replacement for Amazon KDP, and it is not a marketing service. KDP sells your book to readers on Amazon. IngramSpark sells it to the trade. Most authors who want real distribution use both.",
+        ],
+      },
+      {
+        heading: "Before you start: four things to have ready",
+        paragraphs: [
+          "IngramSpark will not let you save a half finished title and come back to the ISBN later, so gather four things before you open the dashboard. First, your own ISBN for each format. IngramSpark does not provide free ISBNs the way Amazon does. In the USA you buy them from Bowker. One ISBN costs 125 dollars and a block of ten costs 295 dollars. Each format needs its own ISBN, so the paperback and the ebook each get one.",
+          "Second, a finished manuscript, edited and proofread. Third, a print ready interior PDF built to the PDF/X-1a standard, with all fonts embedded, no transparency and no layers. Fourth, a cover PDF built on IngramSpark's own template for your exact trim size, page count and paper type. Decide your print specs first, because the template is generated from those numbers.",
+        ],
+      },
+      {
+        heading: "Step one: create your account and add a title",
+        paragraphs: [
+          "Go to ingramspark.com and create a free account. You will enter your publisher details, your tax information and your bank details so IngramSpark can pay you. Use your own name or your publishing imprint as the publisher name.",
+          "From the dashboard, click Add a New Title and choose print book, ebook, or both. Then enter the title information: title, subtitle, author name exactly as it appears on the cover, description, language, keywords and BISAC categories. Pick at least one BISAC category, and three is better, because categories decide which shelf your book appears on.",
+        ],
+      },
+      {
+        heading: "Step two: choose your print specs",
+        paragraphs: [
+          "Print specs are the physical choices: trim size, binding, paper and ink. The common paperback trim sizes are 5 by 8 inches and 6 by 9 inches, and 6 by 9 is the safer choice because bookshops expect it. Paperback binding is the usual choice for a first book. Hardcover earns more per copy, but bookshops are slower to order one from an unknown author.",
+          "For paper, white paper suits most books, while cream paper suits novels and books readers spend a long time with. Colour ink costs far more to print than black and white, so use it only when the book needs it. Every choice changes the print cost, and IngramSpark shows the cost as you go.",
+        ],
+      },
+      {
+        heading: "Step three: set the price, the discount, and the returns policy",
+        paragraphs: [
+          "The wholesale discount is the share of the list price kept by the distributor and the bookshop. IngramSpark lets you set it between 40 and 55 percent in the USA and Canada. Set it at 55 percent if you want bookshops to stock your book, because that is the discount they expect. A lower discount earns you more per copy, but bookshops will not order a book at 40 percent.",
+          "The returns policy matters just as much. Bookshops order with far more confidence when they can return unsold copies, so allowing returns, with the option to have returned copies destroyed or shipped back to you, makes your book a much easier yes for a buyer. You pay the print cost of returned copies, but a book nobody can return is a book nobody stocks. Set the list price last, and check that the maths leaves you a royalty on every sale.",
+        ],
+      },
+      {
+        heading: "Step four: upload your files and approve the proof",
+        paragraphs: [
+          "Upload the interior PDF and the cover PDF and let IngramSpark check them. Its file review is the strictest of the self-publishing platforms, which is exactly why its print quality is trusted. The interior must be a PDF built to the PDF/X-1a standard, all fonts embedded, no transparency, no layers and no embedded colour profiles. The cover must match the template for your trim size, page count and paper exactly.",
+          "File review takes three to five business days for new print titles. After the files pass, IngramSpark sends you a digital proof to review on screen. Check every page, especially the first and last pages and the spine text, then approve it. Order a printed proof as well. A printed proof catches problems a screen never shows, like paper colour and spine alignment. Once you approve, the title goes live and reaches retailer and library systems within one to two weeks.",
+        ],
+      },
+      {
+        heading: "What it costs in 2026",
+        paragraphs: [
+          "Setting up a title on IngramSpark is free, and file revisions have been free since February 1, 2026, when IngramSpark removed its old setup and revision fees. What you pay now is the print cost of each copy, plus a market access fee of 1.875 percent of the list price on each distributed sale. Your royalty is the list price, minus the wholesale discount, minus the print cost, minus that fee. There is no monthly fee and no minimum print run.",
+        ],
+      },
+      {
+        heading: "IngramSpark and Amazon KDP together",
+        paragraphs: [
+          "Most authors use both platforms, and the combination works well if you set one thing correctly. If you publish the same paperback on KDP and on IngramSpark, turn off KDP's Expanded Distribution, because it puts the same book into Ingram's catalogue through Amazon, and the two listings conflict.",
+          "Use the same ISBN on both platforms for the same format, which you can do because you own the ISBN, and use the same list price on both. Readers on Amazon buy the KDP copy. Bookshops in Ingram's catalogue order the IngramSpark copy. You earn from both.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Buy your own ISBNs, create a free IngramSpark account, add your title, choose print specs that bookshops expect, set a 55 percent wholesale discount and allow returns, upload print ready PDFs, approve the digital proof, then order a printed proof. Turn off KDP Expanded Distribution if you publish the same book on Amazon.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+      { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+    ],
+  },
+  {
+    slug: "how-to-write-a-query-letter-to-a-literary-agent",
+    title: "How to Write a Query Letter to a Literary Agent: A Practical Guide for Authors",
+    keyword: "how to write a query letter to a literary agent",
+    description:
+      "Write a query letter that gets your manuscript read: the hook, the pitch, the housekeeping line, and the mistakes that send letters straight to the no pile.",
+    date: "2026-12-11",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "You finished the manuscript, you edited it, and now you need someone in the publishing world to read it. For most authors aiming at traditional publishing, that someone is a literary agent, and the way in is one page: the query letter. Learning how to write a query letter to a literary agent is worth doing properly, because agents receive hundreds of them every week. A good query does one job: it makes the agent want to read your pages. This guide shows you how to write one, piece by piece.",
+        ],
+      },
+      {
+        heading: "How to write a query letter to a literary agent: the short answer",
+        paragraphs: [
+          "A query letter is a one page email, about 250 to 400 words, with five parts in order: a greeting addressed to the agent by name, one sentence saying why you chose them, a housekeeping line with your title, genre, word count and two comparable titles, two short paragraphs pitching the story, and a brief bio.",
+          "The pitch is the heart of it. It introduces one protagonist, what they want, what stands in the way, and what they lose if they fail, and it ends on the stakes, not on the ending.",
+        ],
+      },
+      {
+        heading: "What a query letter is, and what it is not",
+        paragraphs: [
+          "A query letter is a business pitch, not a summary and not your autobiography. Agents use it to judge two things: whether the book fits what they sell, and whether you can write.",
+          "It is not a synopsis. A synopsis walks through the whole plot in order, including the ending, so an agent can check the story works structurally. A query does the opposite. It opens a question and refuses to close it, because the only way to get the answer is to read the book.",
+        ],
+      },
+      {
+        heading: "Start with the agent, not with your book",
+        paragraphs: [
+          "Before you write a word of the pitch, pick the agent. Check the agency website for the exact submission requirements, and confirm the agent represents your genre and is open to queries.",
+          "Then write one personalised sentence. Reference a book they represented, a title on their manuscript wish list, or something they said in an interview. One sentence is enough, and it does real work: it proves you did your research instead of mass sending the same letter to two hundred agents.",
+        ],
+      },
+      {
+        heading: "The hook: two sentences that earn the next paragraph",
+        paragraphs: [
+          "The first one or two sentences must make the agent want to keep reading. Introduce your protagonist, their situation, and the central conflict. Name a specific person in a specific situation, not a vague one that could describe a thousand books.",
+          "Three openings kill a query fast. The rhetorical question is the most recognised one in the slush pile, and it signals inexperience the moment an agent sees it. The catalogue opening names three protagonists, two timelines and a subplot, and buries the book under its own cast. And the slow opening spends a paragraph on backstory before anything happens, and loses the agent before the story starts.",
+        ],
+      },
+      {
+        heading: "The pitch: character, want, obstacle, stakes",
+        paragraphs: [
+          "The pitch runs two short paragraphs, about 200 to 250 words, and it follows one shape: character, want, obstacle, stakes. Introduce the protagonist and what they want. Show the moment everything changes. Name what stands in their way. Then say what they lose if they fail, and be specific. Write it in present tense and third person, which is the convention in nearly every genre.",
+          "End the pitch on the stakes, not on the resolution. Never reveal the ending in a query. The agent requests your pages because they need to know what happens next, and if the letter already told them, there is nothing left to be curious about. After reading it, a stranger should know who the book is about, what they want, what stands in the way, and what they stand to lose. They should not know how it ends.",
+        ],
+      },
+      {
+        heading: "The housekeeping line and the bio",
+        paragraphs: [
+          "The housekeeping line is one sentence of facts: title, genre, age category, word count, and one or two comparable titles. Write it like this: my title is a 95,000 word upmarket thriller that will appeal to readers of two recent books in the genre. Round the word count to the nearest thousand, and be specific about genre.",
+          "The bio is two to four sentences and only includes what is relevant to why you are the right person to write this book: previous publications, a writing qualification, or direct experience of the world the book is set in. Close with a plain thank you and a note of what is attached or pasted below the letter.",
+        ],
+      },
+      {
+        heading: "Comp titles: pick recent books, not famous ones",
+        paragraphs: [
+          "Comp titles, the comparable books in your housekeeping line, tell the agent where your manuscript fits on the shelf and which audience already exists for it. They are not a claim about quality. They say: here is the shelf this belongs on, and here is roughly how many copies that audience buys. Pick books published in the last two to three years, not older titles.",
+          "Pick books that match your tone and audience, not just your plot, and that the agent will know. Never compare yourself to a classic or a blockbuster as your only comp.",
+        ],
+      },
+      {
+        heading: "Mistakes that get a query rejected fast",
+        paragraphs: [
+          "The fastest rejections come from basic errors. Sending a query for an unfinished manuscript is the first, because agents only take finished books. Querying an agent who does not represent your genre is the second. Ignoring the submission guidelines is the third, because it shows you did not read the instructions.",
+          "Then there are the writing mistakes. Naming too many characters, so the agent cannot tell who the book is about. Writing a summary that walks through the plot in order instead of building tension. Burying the hook in the third paragraph, where most readers never reach it. And sounding like everyone else: a pitch that could belong to any book in your genre will sell like any book in your genre.",
+        ],
+      },
+      {
+        heading: "Before you send: a final check",
+        paragraphs: [
+          "Before you send, read the letter out loud and time it. If it takes longer than a minute to read, cut it. Check the agent's name is spelled right and the personalisation sentence matches that agent. Then send it to one agent at a time, or in small batches of five to eight, and wait for replies before you send the next batch.",
+          "Agents reject good books every day because the book does not fit their list, or because they just signed something similar. If every agent rejects the same letter without asking for pages, the letter is the problem, and rewriting it is cheaper than writing a new book.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "A query letter is one page and about 250 to 400 words: a greeting with the agent's name, one personalised sentence, a housekeeping line with title, genre, word count and recent comp titles, two paragraphs pitching one protagonist against one obstacle with real stakes, and a short bio. Never reveal the ending, never open with a rhetorical question, and research each agent before you send. The letter earns the read. The manuscript earns the offer.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book editing and proofreading services", href: "/editing-proofreading" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "How to write a book blurb", href: "/blog/how-to-write-a-book-blurb" },
+    ],
+  },
+  {
+    slug: "how-to-get-book-reviews-as-a-new-author",
+    title: "How to Get Book Reviews as a New Author: Honest Ways That Work",
+    keyword: "how to get book reviews as a new author",
+    description: "Practical, honest ways for a first time author to earn early book reviews on Amazon and Goodreads without breaking the rules.",
+    date: "2026-12-11",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Every new author hits the same wall. Readers will not buy a book with no reviews, and reviews only come from readers. It feels like a trap, but it is a solvable one. Learning how to get book reviews as a new author is mostly about timing and manners: start before launch day, put the book in front of people who already read your genre, ask plainly for an honest opinion, and never try to buy or swap your way there. This guide walks through what actually works for a first book, and the lines you must not cross.",
+        ],
+      },
+      {
+        heading: "How to get book reviews as a new author: the short answer",
+        paragraphs: [
+          "Build a small advance reader team six to eight weeks before launch, send them a free copy with a clear date and a polite request for an honest review, and make the same request inside the back of your book so ordinary buyers can act on it. Add a handful of genre book bloggers and reader communities, follow up once, then stop chasing. That simple system, done early and honestly, beats every shortcut.",
+          "Notice what is not on that list. Paying for reviews, swapping reviews with other authors, and asking family to post five star ratings are all against Amazon rules and can get reviews removed or your account in trouble. Honest reviews take longer, but they stay up and they persuade real readers.",
+        ],
+      },
+      {
+        heading: "Why early reviews matter so much",
+        paragraphs: [
+          "A review is proof that a stranger read the book and had something to say about it. When a reader lands on your page and sees no reviews at all, they have nothing to go on except your cover and blurb, and most will move on to a book that looks lived in. Even a handful of thoughtful reviews changes that first impression.",
+          "Reviews also help the stores. Amazon and Goodreads use reader activity as one signal when deciding which books to show similar readers. You do not need hundreds. A steady trickle of genuine reviews in the first few weeks is a strong start.",
+        ],
+      },
+      {
+        heading: "Start before launch: build an advance reader team",
+        paragraphs: [
+          "An advance reader copy, often shortened to ARC, is a free copy of your book given out before or around launch so readers can finish it in time to review near release day. Reading takes time, so this work starts six to eight weeks before you publish, not the week of.",
+          "Your team does not need to be big. Ten to thirty readers who genuinely enjoy your genre will do more than two hundred random names. Good places to find them include your email list if you have one, beta readers who gave you useful feedback, reader groups you already take part in, and readers of similar authors who volunteer for advance copies. Ask, do not assume, and make it easy to say no.",
+          "When you send the copy, include a short note. Thank them, give the launch date, say where a review would help most, and state clearly that you want their honest opinion and that a mixed review will not upset you. Send the file in a format that is easy to open, with a clean cover and a working table of contents. A messy file quietly costs you reviews.",
+        ],
+      },
+      {
+        heading: "Ask inside the book, where readers finish it",
+        paragraphs: [
+          "The simplest review request is the one inside your own book. Add a short note after the final chapter, before the author bio, thanking the reader and asking them to leave a brief honest review where they bought the book. Keep it to two or three sentences and make it warm rather than needy.",
+          "Timing is why this works. The reader has just finished, the story is fresh, and the ask takes them seconds to act on. Many authors skip this page and then wonder why happy readers never say anything. Happy readers are busy. A gentle prompt at the exact moment they close the book is the difference between silence and a review.",
+        ],
+      },
+      {
+        heading: "Book bloggers and reader communities",
+        paragraphs: [
+          "Book bloggers are readers who review in public, usually within one or two genres. Small and mid sized bloggers with a loyal audience are often more reachable, and more useful, than the famous ones. Find bloggers who cover your genre, read their review policy, and follow it exactly. Most policies state what formats they accept, how far ahead to pitch, and whether they are open to requests at all.",
+          "Pitch briefly: who you are, title, genre, length, blurb, and an offer of a free copy in their preferred format. Do not attach files they did not ask for, and do not chase more than once.",
+          "Reader communities work the same way. Goodreads groups, genre forums and social media reading groups often have threads where authors may offer review copies. Use those threads, and only those threads. Dropping promotional posts where they are not welcome annoys exactly the readers you hope will review you. Take part as a reader first. People review books by authors they recognise as part of the community.",
+        ],
+      },
+      {
+        heading: "Know the rules before you ask anyone",
+        paragraphs: [
+          "Amazon is strict, and its rules protect you as much as they limit you. You may give a free copy in exchange for an honest review. You may not pay for a review in money, gifts or bonuses beyond the copy itself. You may not swap reviews with another author, organise a ring of authors reviewing each other, or ask family members and close friends to review your book. You also may not ask for a positive review, suggest wording, or ask a reader to hide that they received a free copy where a platform asks them to disclose it.",
+          "Goodreads is a reader community first, so reviews there tend to be franker and more discussion driven. That is normal and healthy. A blunt three star review that explains who the book suits can sell more copies than a vague five star one, because the next reader trusts it.",
+        ],
+      },
+      {
+        heading: "Follow up once, then let go",
+        paragraphs: [
+          "One gentle reminder near launch, and at most one more after it, is enough for your advance readers. Thank everyone who reviews, whatever they said. Do not argue with a critical review in public, and do not message a reviewer to defend the book. Other readers are watching how you behave, and grace under criticism sells the next book.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Start six to eight weeks before launch with a small advance reader team who love your genre, send a clean free copy with a clear and honest request, and put the same request in the back of the book. Pitch a handful of genre bloggers properly, take part in reader communities as a reader, and follow up once. Never pay, swap or script reviews. Do that, and your first book will not launch into silence.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+    ],
+  },
+  {
+    slug: "book-launch-checklist-for-authors",
+    title: "Book Launch Checklist for Authors: From Three Months Out to Launch Week",
+    keyword: "book launch checklist for authors",
+    description: "A week by week book launch checklist for authors, covering editing, cover, pre orders, advance readers, launch week and the month after.",
+    date: "2026-12-11",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "A book launch rarely fails because of one big mistake. It fails because ten small things were left until the last week, and the last week ran out. A book launch checklist for authors fixes that by putting every job in the right order, months before release day, so launch week itself is calm. This checklist works backwards from your publication date, whether you are self publishing or working with a publisher, and it covers the month after launch too, because that is where many good books quietly stall.",
+        ],
+      },
+      {
+        heading: "Book launch checklist for authors: the short answer",
+        paragraphs: [
+          "Three months out, lock the edited manuscript, the cover and the launch date, and start your email list and advance reader team. One month out, finish the print and ebook files, order a printed proof, set up your store listings and pre order, and send advance copies. In launch week, check every listing, email your list, post where your readers are, and ask for honest reviews. In the month after, keep promoting, share the reviews you earn, and start the next book while this one finds its readers.",
+          "The goal is not one dramatic day. It is a strong first few weeks, when early sales and reviews help stores show your book to more of the right readers.",
+        ],
+      },
+      {
+        heading: "Three months out: lock the foundations",
+        paragraphs: [
+          "Choose a launch date you can actually meet, and work backwards from it. The most common reason launches slip is a date announced before the book was finished. Your manuscript should be edited and proofread, or firmly booked with an editor who has given you dates, before you commit to a day.",
+          "Finalise the cover early, because everything else depends on it. Your store page, your social posts, your advance copies and any adverts all use that cover, and a late redesign throws the whole plan off. The cover must read clearly at thumbnail size and look at home beside other books in your genre.",
+          "Write your book description now, while you have time to improve it, and research your categories, keywords and comparable prices so pricing is a decision rather than a guess.",
+          "Start or revive your author platform. A simple website with a clear sign up form, and an email list you actually write to, is worth more than a large social following you do not control. Offer new subscribers something useful, such as a bonus chapter or a short story, and mention it in the front and back of the book.",
+        ],
+      },
+      {
+        heading: "Six to four weeks out: files, listings and pre orders",
+        paragraphs: [
+          "Finish production in this window. Format the ebook and the print interior, check the table of contents and chapter breaks, and order a printed proof. Read the proof on paper, slowly. Screens hide problems that paper shows, from widowed lines to a spine that sits slightly wrong.",
+          "Sort your ISBNs, one for each format, and double check your metadata: title, subtitle, author name, description, categories and keywords, spelled the same way everywhere. Small inconsistencies here cause listing problems that are tedious to fix after launch.",
+          "Set up your listings on the platforms you have chosen, and decide whether to offer a pre order. A pre order gives you a working link to share before release, and early orders count towards your launch. Windows and file deadlines differ by store and change over time, so read each store help page rather than relying on old advice. Upload final files well before any deadline, never on the last day.",
+        ],
+      },
+      {
+        heading: "One month out: advance readers and anticipation",
+        paragraphs: [
+          "Send advance copies to your reader team with clear instructions: the release date, where an honest review would help, and a plain note that you want their real opinion, not praise. Give them enough time to finish. A rushed reader either skips the review or writes a vague one.",
+          "Reveal the cover to your email list first, then in public. Share a short extract or the story behind the book. Schedule your launch emails and social posts now, while you are calm, rather than writing them in launch week when everything feels urgent. Book any interviews, podcast spots, newsletter swaps or local events in this window too, because other people calendars fill up.",
+        ],
+      },
+      {
+        heading: "Launch week: check, announce, thank",
+        paragraphs: [
+          "On release day, check every listing yourself. Click the links, look at the cover, read the description, confirm the price and formats are right, and buy or download a copy if you can, to be sure the file readers receive is the final one. Fix anything wrong immediately, before you announce widely.",
+          "Then announce, in this order: your email list first, because those readers asked to hear from you, then your social channels, then any groups where self promotion is welcome. Tell people plainly that the book is out, who it is for, and where to get it. Ask early readers for honest reviews, and thank your advance team by name where you can.",
+        ],
+      },
+      {
+        heading: "The month after: where launches are really won",
+        paragraphs: [
+          "Many authors stop promoting after launch week, just as reviews begin to arrive. Keep going for at least a month. Share genuine review quotes with permission, write a guest post or two in your genre, pitch a few more bloggers now that the book is live, and consider a modest price promotion once you have reviews to support it.",
+          "Watch your numbers without obsessing. Note which posts and emails led to sales and what reviewers praise or criticise. That shapes your next launch more than general advice.",
+          "Finally, start writing the next book, or at least planning it. Nothing markets a first book like a second one coming, and readers who enjoyed this book are the warmest audience you will ever have. Put a note in the back of the book telling them how to hear about it.",
+        ],
+      },
+      {
+        heading: "Common checklist mistakes to avoid",
+        paragraphs: [
+          "Announcing a date before the edit is done, finalising the cover in launch week, uploading files at the last possible moment, and asking for reviews only after release are the four mistakes that cause most launch stress. Every one of them is avoided by starting three months out and working the list in order.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Three months out, lock the book, the cover, the date and your list. One month out, finish files, proof on paper, set up listings and send advance copies. Launch week, check everything, email your list, announce in public and ask for honest reviews. Then keep promoting for a month and start the next book. Work the checklist in order and launch week becomes the easy part.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+    ],
+  },
+  {
+    slug: "how-to-choose-a-book-title",
+    title: "How to Choose a Book Title That Sells: A Practical Guide for Authors",
+    keyword: "how to choose a book title",
+    description: "Learn how to choose a book title readers can remember, search for and click, with simple tests for genre, promise, clarity and Amazon KDP rules.",
+    date: "2026-12-11",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Your title is often the first thing a reader sees, sometimes before the cover art has even loaded properly. It should hint at the genre, promise something worth reading, and stay in the mind long enough for someone to search for it later. Learning how to choose a book title is not about waiting for a flash of inspiration. It is a practical process, and the best titles usually survive a series of simple tests. This guide walks through those tests so you can judge your shortlist with clear eyes.",
+        ],
+      },
+      {
+        heading: "How to choose a book title: the short answer",
+        paragraphs: [
+          "Start with the reader, not with your favourite line from chapter nine. Write down who the book is for, what feeling or result it promises, and which shelf it would sit on in a bookshop. Then brainstorm widely, at least twenty or thirty options, before you judge any of them. Shortlist five, then put each one through the same checks. Does it signal the genre? Does it make a clear emotional promise? Can a person say it, spell it and type it into a search box after hearing it once? Does it still read well at thumbnail size? Is another well known book already using it?",
+          "The title that passes most of those checks, and still sounds like your book, is usually the right one. Cleverness comes last. Clarity, fit and memorability come first.",
+        ],
+      },
+      {
+        heading: "Signal the genre before you try to be clever",
+        paragraphs: [
+          "Readers browse quickly and they use titles as signposts. A romance title tends to promise love, tension or a relationship. A thriller title suggests danger, secrets or a ticking clock. A business book title names a problem or an outcome. When your title sends the wrong signal, two things go wrong at once. The readers who would love your book scroll past, and the readers who do click feel misled, which shows up later in disappointed reviews.",
+          "Look at the current bestsellers in your exact category and study their titles as a group. Note the length, the words that repeat, and the tone. You are learning the language your readers already understand.",
+        ],
+      },
+      {
+        heading: "Make an emotional promise, not just a label",
+        paragraphs: [
+          "A strong title promises an experience. For fiction that might be dread, wonder, comfort or the pleasure of a puzzle being solved. For nonfiction it is usually a result, a transformation or relief from a nagging problem. A flat label tells the reader what the book contains. A promise tells them why they should care.",
+          "Try finishing this sentence for each option on your shortlist. A reader who picks this up expects to feel, learn or solve the following. If you cannot finish it clearly, the title is probably too vague. If the promise is bigger than the book can honestly deliver, scale it back.",
+        ],
+      },
+      {
+        heading: "Keep it sayable, spellable and searchable",
+        paragraphs: [
+          "Word of mouth still sells books, and word of mouth needs a title people can repeat. Say each option out loud as if you were recommending it to a friend. Then imagine that friend typing it into Amazon or Google from memory. Unusual spellings, invented words with no clue to pronunciation, and very long titles all create friction at exactly the moment interest is highest.",
+          "Search each shortlisted title before you commit. Check Amazon, Goodreads and a general web search. Titles cannot usually be protected in the same way as a brand name, but sharing a title with a famous book in your genre will bury yours in search results and confuse readers. A near duplicate is almost as bad. If your search brings up pages of someone else, choose a different title.",
+        ],
+      },
+      {
+        heading: "Run the thumbnail test with your cover",
+        paragraphs: [
+          "Most readers first meet your book as a small image in a row of other small images. Put your title on a rough cover mock up, shrink it to the size it will appear on a phone, and look at it beside real books in your genre. Can you read every word at a glance? Does it stand out without looking like it belongs to a different shelf?",
+          "This test often settles arguments. A long poetic title may look beautiful on a full size cover and turn into grey mush at thumbnail size. Shorter titles with strong, concrete words usually survive shrinking best. If you love a longer phrase, consider moving part of it into the subtitle, especially for nonfiction.",
+        ],
+      },
+      {
+        heading: "Use the subtitle well, especially for nonfiction",
+        paragraphs: [
+          "Nonfiction gives you a useful division of labour. The main title can carry the memorable idea, while the subtitle explains who the book is for and what it helps them do. A short, striking title followed by a plain, specific subtitle often beats one long title trying to do both jobs. Fiction can use a subtitle too, mainly to signal a series, a genre or a hook, but keep it honest and brief.",
+          " Keep the title and subtitle consistent everywhere, on the cover, title page, listing and metadata.",
+        ],
+      },
+      {
+        heading: "Respect the Amazon KDP title rules",
+        paragraphs: [
+          "If you publish through Amazon KDP, the title field has rules and they are enforced. The title must match the cover and the manuscript. It must not be stuffed with extra keywords, promotional claims or repeated phrases added only to game search. Claims such as bestselling, number one or award winning do not belong in the title, and neither do references to other authors or famous books. Misleading titles can lead to the listing being blocked or the book being removed until you fix it.",
+          "The safe approach is simple. Put the real title in the title field, the real subtitle in the subtitle field, and use the separate keyword and category fields for discovery. That is what those fields are for, and using them properly protects your account and your launch.",
+        ],
+      },
+      {
+        heading: "Test with real readers before you lock it in",
+        paragraphs: [
+          "Once you have two or three finalists, test them with people who read your genre. Show the titles without explaining the book and ask what they think each book is about, who it is for, and which one they would click. Then show the cover mock ups and ask again. Listen for confusion as much as praise. If several readers guess the wrong genre, believe them.",
+          " A small test will catch blind spots you cannot see after months inside the manuscript. Combine what readers tell you with the other checks, then decide and move on.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Brainstorm widely, then judge your shortlist as a reader would. Signal the genre, promise a feeling or a result, keep it easy to say and search, check for duplicates, and test it at thumbnail size on a real cover mock up. Use the subtitle to add clarity, follow the KDP rules without keyword stuffing or sales claims, and let a few genre readers sense check the finalists. Do that, and your title will help the right readers find the book you actually wrote.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+    ],
+  },
+  {
+    slug: "booktok-marketing-for-authors",
+    title: "BookTok Marketing for Authors: How to Sell Books on TikTok in 2026",
+    keyword: "BookTok marketing for authors",
+    description: "A realistic guide to BookTok marketing for authors in 2026, covering genres that work, profile setup, content that sells and honest expectations.",
+    date: "2026-12-11",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "BookTok, the book corner of TikTok, has changed how many readers discover their next read. A thirty second video of someone reacting to a plot twist can send a backlist title up the charts, and unknown authors can find their first real audience there. BookTok marketing for authors works best when you treat it as a community to join rather than a billboard to shout from. This guide explains which books suit the platform, how to set up your profile, what to post, and what to honestly expect.",
+        ],
+      },
+      {
+        heading: "BookTok marketing for authors: the short answer",
+        paragraphs: [
+          "Set up a clear author profile that names your genre and your book. Post short, specific videos built around tropes, hooks and reader feelings rather than general promotion. Show the book, talk like a reader, and give people a reason to comment. Post consistently for months, engage with other readers and creators, and send interested viewers to a tidy link page where buying takes one tap.",
+          "The hard part is patience. Most authors who do well posted many ordinary videos before one travelled. Plan for a steady rhythm you can keep.",
+        ],
+      },
+      {
+        heading: "Which genres work best on BookTok",
+        paragraphs: [
+          "Some genres have a natural advantage because their readers are already there in large numbers. Romance and romantasy lead the way, followed closely by fantasy, thriller and mystery, and young adult fiction. Horror, science fiction, contemporary fiction and memoir can also do well when the hook is strong. Readers in these communities share recommendations constantly, build reading lists together, and love talking about tropes, couples and endings.",
+          " Business, academic and technical books rarely find the same ready made audience. Whatever your genre, search your comparable titles on TikTok first. If readers are posting about books like yours, there is a conversation to join. If nobody is, your time may be better spent elsewhere.",
+        ],
+      },
+      {
+        heading: "Set up a profile that turns viewers into buyers",
+        paragraphs: [
+          "When a video does well, people visit your profile to decide whether you are worth following and whether your book is for them. Make that decision easy. Use a clear photo or your book cover, state your genre and the kind of stories you write in the bio, and pin your best videos at the top. One pinned video should introduce you and your book in under a minute. Another should answer the questions readers always ask, such as whether the book is a standalone or part of a series.",
+          "Use the link in your bio wisely. Send people to one clean page with your book, your other titles and a way to join your email list. Every extra step between watching and buying loses readers, so keep the path short and check that every link works on a phone.",
+        ],
+      },
+      {
+        heading: "Content that actually sells books",
+        paragraphs: [
+          "The videos that sell books usually lead with a hook in the first two seconds. That might be a trope reveal, a dilemma from the story, a line that captures the tension, or a direct promise to a specific kind of reader. Viewers decide almost instantly whether to keep watching, so do not waste the opening on a slow introduction. Start with the interesting part, then explain.",
+          "Trope based content works because readers shop by taste. Naming the ingredients of your story, such as enemies to lovers, a found family, a haunted house or an unreliable narrator, helps the right readers recognise their book. Pair that with honest emotion. Show the book in your hand, talk about the scene you loved writing, read a short extract, or react to a reader comment. Polished adverts tend to underperform on TikTok. A real person who clearly loves books tends to do better.",
+          " Rotate formats so you do not run dry: trope reveals, behind the scenes moments, cover reveals, genre recommendations and reader questions. Recommending other authors builds goodwill and tells the platform which readers should see you.",
+        ],
+      },
+      {
+        heading: "Posting rhythm and staying consistent",
+        paragraphs: [
+          "Consistency matters more than perfection. A rhythm many authors can sustain is three to five videos a week, filmed in one batching session, with captions added so the videos work without sound. Use a small set of relevant hashtags that readers in your genre actually use, and write a plain caption that invites a reply. Asking a genuine question gives people something to comment on, and comments help a video reach more readers.",
+          "Study your own numbers without obsessing over them. Note which hooks kept people watching, which topics brought comments, and which videos sent people to your profile. Make more of what works and quietly drop what does not. Growth on TikTok is rarely a straight line. Flat weeks followed by a sudden jump is normal, which is why quitting after ten videos tells you nothing.",
+        ],
+      },
+      {
+        heading: "Creator partnerships and paid promotion",
+        paragraphs: [
+          "Working with BookTok creators is the other main route. Some creators accept free copies and post honest reactions if they enjoy the book. Others charge for sponsored posts, and prices vary widely with audience size and engagement, so always agree the deliverable, timing and disclosure in writing before you send anything. A smaller creator whose followers read exactly your genre is often worth more than a large account with a general audience.",
+          "Be careful with expectations and with rules. Paid posts should be disclosed as advertising where the platform requires it, and no honest creator can guarantee sales. Judge a partnership by whether it put your book in front of the right readers and started real conversations, not by whether it produced an instant chart position. Many authors do best by combining steady organic posting with a handful of thoughtful creator relationships built over time.",
+        ],
+      },
+      {
+        heading: "Honest expectations before you start",
+        paragraphs: [
+          "BookTok can sell books, sometimes a great many, but it is not a vending machine. Most videos reach a modest number of people. A few reach further. Very occasionally one breaks out, and even then the sales depend on the book being easy to buy, well presented and right for the readers who saw it. A strong cover, a clear blurb and early reviews matter just as much when attention arrives.",
+          " Think of BookTok as community building that sometimes produces sales spikes. The reader relationships you build have value beyond any single video, especially when you publish your next book. Authors who genuinely take part tend to last. Authors who only appear to promote tend to be ignored.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Check that your genre has an active readership on TikTok, set up a profile that makes buying easy, and post short videos led by hooks and tropes that help the right readers recognise your book. Keep a rhythm you can sustain for months, join the community as a reader, and consider creator partnerships with clear agreements and modest expectations. BookTok marketing for authors rewards patience and authenticity far more than polish. Start small, learn from your numbers, and let the community grow around the books.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+    ],
+  },
 ];
