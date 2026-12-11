@@ -1503,4 +1503,126 @@ export const posts: BlogPost[] = [
       { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
     ],
   },
+  {
+    slug: "how-to-get-an-isbn-for-your-book",
+    title: "How to Get an ISBN for Your Book: Costs, Free Options and Steps",
+    keyword: "how to get an ISBN for your book",
+    description: "A plain guide to how to get an ISBN for your book in the US and UK, what Bowker and Nielsen charge, when a free platform ISBN is fine, and the steps to assign one.",
+    date: "2026-12-11",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Learning how to get an ISBN for your book sounds like dull admin, and honestly it is. It quietly affects where your book can be sold, whose name appears as publisher, and how easily bookshops can order it. The process itself takes less than an hour once you know which route fits your plans. This guide covers what an ISBN does, where to buy one in the US and UK, what it costs, when a free platform ISBN is fine, and the mistakes first time authors make.",
+        ],
+      },
+      {
+        heading: "What an ISBN is and why your book needs one",
+        paragraphs: [
+          "An ISBN, short for International Standard Book Number, is a thirteen digit identifier for one specific edition of a book. Bookshops, libraries, wholesalers and online retailers all order and track books by ISBN. If two books share a title, and plenty do, the ISBN tells their systems apart.",
+          "Each format gets its own number. Your paperback needs one, your hardcover needs a different one, and your ebook and audiobook each need their own if you assign ISBNs to them. A new edition with major changes also gets a fresh number, while a simple reprint of the same edition keeps the old one. Kindle ebooks are the main exception, since Amazon assigns its own ASIN and does not require an ISBN, although many authors still assign one so the ebook edition is recorded consistently everywhere else.",
+        ],
+      },
+      {
+        heading: "How to get an ISBN for your book, step by step",
+        paragraphs: [
+          "Start by counting your formats. List every edition you genuinely plan to publish in the next year or two, because that decides whether a single number or a block makes sense. Then choose your publisher name, sometimes called your imprint. This is the name that will appear as publisher of record wherever the book is listed. It can simply be your own name or a small business name you trade under. Pick something you are happy to keep, and use it consistently on every platform.",
+          "Next, buy from the official agency for the country where you, the publisher, are based. This is the part people get wrong. It does not matter where your readers live or where the book will be sold. In the United States the agency is Bowker, and you buy through its MyIdentifiers site. In the UK and Ireland the agency is Nielsen. In Canada, ISBNs are free to eligible publishers through the national agency, which is worth knowing before a Canadian author pays a US company by mistake.",
+          "Once you have your numbers, assign one to each format inside your agency account. You enter the title, author name, format, publication date and price details against that number, and that record is what feeds into the trade databases. Then put the ISBN on the copyright page of each edition, enter it when you upload your files to your printer or distributor, and make sure the title, author and imprint details match exactly everywhere. Small mismatches between your agency record and your upload are a common reason a platform blocks a book at the final step.",
+        ],
+      },
+      {
+        heading: "What an ISBN costs in the US and UK",
+        paragraphs: [
+          "In the US, Bowker currently charges 125 dollars for a single ISBN, 295 dollars for a block of ten, 575 dollars for a block of one hundred, and 1,500 dollars for a block of one thousand. The maths pushes most authors towards the block of ten. Three singles would cost 375 dollars, which is more than the ten pack, and unused ISBNs never expire. If you plan a paperback, a hardcover and an ebook for one book, and there is any chance of a second book, the block of ten is usually the sensible buy.",
+          "In the UK, Nielsen charges 93 pounds for one ISBN, 174 pounds for ten, and 387 pounds for one hundred, with prices including VAT. Again the block of ten works out far cheaper per number than buying singles. Print books also need a barcode on the back cover, which is simply the ISBN rendered as scannable bars. Bowker sells a single ISBN with a barcode for 150 dollars, but many print on demand platforms generate the barcode for you free of charge when they lay out the cover, so check before you pay extra for one.",
+        ],
+      },
+      {
+        heading: "Free ISBNs from KDP and IngramSpark: the honest trade off",
+        paragraphs: [
+          "Amazon KDP will give you a free ISBN for a paperback or hardcover, and IngramSpark offers a free option too. For plenty of authors this is genuinely fine. If you only ever plan to sell that print edition through Amazon, taking the free number saves real money and nothing bad happens.",
+          "The trade off is control. A free KDP ISBN lists the publisher as Independently published, it only works on KDP, and it cannot move with you to another platform. If you later want the same paperback distributed through IngramSpark so bookshops can order it, you will need your own ISBN and effectively a new edition listing, which can split your reviews and sales history across two listings. IngramSpark only accepts ISBNs where you are the publisher of record, so a cheap resold number registered to someone else will not work there either. Buying your own ISBN from the official agency is what keeps every door open.",
+          "A useful rule of thumb: if this book is a one off, Amazon only, and budget is tight, take the free ISBN and spend the money on editing and a cover instead. If you are building a series, an author brand, or any plan that involves bookshops, libraries or multiple distributors, buy your own block early. It is much cheaper than untangling listings later.",
+        ],
+      },
+      {
+        heading: "Common ISBN mistakes to avoid",
+        paragraphs: [
+          "The first is buying from a reseller website that looks official. Plenty of sites sell single ISBNs at tempting prices, but those numbers are registered to the reseller, not to you, so their company appears as your publisher and the number may not be accepted by distributors who require you to be publisher of record. The second mistake is reusing one ISBN across formats to save money. A paperback and an ebook sharing a number creates chaos in ordering systems and can get listings merged or rejected.",
+          "The third is leaving it until upload day. Agency accounts are quick to set up, but you want the number assigned and printed on your copyright page before your files are final, not after. Sort the ISBN when you commission the cover, since the barcode area on the back cover depends on it, and the whole publication process runs more smoothly.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Count your formats, choose your imprint name, and buy from the official agency in your country, Bowker in the US and Nielsen in the UK. A block of ten is usually the best value, a free platform ISBN is fine for an Amazon only book, and every format needs its own number. If you would rather hand the whole publishing setup to a team, our publishing and distribution service covers ISBN assignment, formatting, cover design and getting your book listed properly from day one.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "Self-publishing services", href: "/services" },
+    ],
+  },
+  {
+    slug: "how-to-price-your-ebook-on-amazon-kdp",
+    title: "How to Price Your Ebook on Amazon KDP: Royalty Bands Explained",
+    keyword: "how to price your ebook on Amazon KDP",
+    description: "A practical guide to how to price your ebook on Amazon KDP, covering the 70 percent royalty band, delivery fees, genre price points and simple tests that find your best price.",
+    date: "2026-12-11",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Working out how to price your ebook on Amazon KDP looks like a five minute job at the end of the upload process, which is exactly why so many authors get it wrong. The price you pick decides which royalty rate Amazon pays you, how your book looks next to competing titles, and whether a promotion later is even possible. Price too high and you can earn less per sale than a cheaper book. Price too low and you need five times the readers just to stand still. This guide explains the royalty bands in plain numbers, what readers in each genre expect to pay, and a simple way to test your way to the right price.",
+        ],
+      },
+      {
+        heading: "The royalty bands that decide everything",
+        paragraphs: [
+          "KDP offers two royalty options for ebooks. The 35 percent option works at almost any list price, from 99 cents upwards, with no extra fees. The 70 percent option pays double the rate, but only when your ebook is priced inside a set band. For years that band on Amazon.com ran from 2.99 to 9.99 dollars. In July 2026 Amazon raised the ceiling, so the 70 percent band now runs from 2.99 to 12.99 dollars. A lot of pricing advice online still quotes the old ceiling, so check the date on anything you read.",
+          "The cliff edge matters. An ebook priced at 12.99 dollars on the 70 percent option earns roughly 8.90 dollars a copy before the small delivery fee. Push the price to 14.99 dollars and you fall onto the 35 percent option, earning about 5.25 dollars a copy. You charged the reader more and kept less. At the bottom end, a 99 cent ebook earns 35 cents a copy, while a 2.99 dollar ebook on the 70 percent option earns around 1.90 dollars. The 99 cent book has to sell more than five copies to match one sale at 2.99 dollars, which is why 99 cents works as a short promotion and rarely as a permanent price.",
+        ],
+      },
+      {
+        heading: "The delivery fee most authors forget",
+        paragraphs: [
+          "The 70 percent option is not quite 70 percent. Amazon deducts a delivery cost based on your file size before working out your share, currently 15 cents per megabyte on Amazon.com. For a normal novel with a file around one or two megabytes, that is a few cents and barely worth worrying about. For a picture book, cookbook or illustrated guide with a file of twenty megabytes, the delivery fee reaches three dollars a sale, which can wipe out most of the royalty on a mid priced ebook.",
+          "The fix is simple and happens before pricing. Compress your images properly when you build the ebook file, keep them at the size readers actually need, and check the file size KDP reports on the pricing page. A lean file earns more at every price point, and it downloads faster for readers too.",
+        ],
+      },
+      {
+        heading: "How to price your ebook on Amazon KDP by genre",
+        paragraphs: [
+          "Once you are safely inside the 70 percent band, the right price depends on what readers in your genre are used to paying. Most genre fiction sits between 2.99 and 5.99 dollars, with series authors often pricing the first book lower to pull readers in and later books a little higher. Literary fiction and serious nonfiction commonly sit between 6.99 and 9.99 dollars, and business or professional titles can now use the space up to 12.99 dollars while keeping the 70 percent rate, which was not possible before the band changed.",
+          "Do not guess in a vacuum. Search Amazon for the ten books most similar to yours in genre, length and author profile, and note their ebook prices. Readers compare your book against that shelf, not against the whole store. Sitting inside the range they expect signals that your book belongs there. Sitting far below it can signal low quality, and sitting far above it needs a reason, such as an established name or a specialist topic with few alternatives.",
+        ],
+      },
+      {
+        heading: "Set the ebook and print prices together",
+        paragraphs: [
+          "The 70 percent option also requires your ebook list price to be at least 20 percent below the list price of any print edition of the same book on Amazon. So a 12.99 dollar ebook needs a paperback priced at roughly 16.24 dollars or more. Authors who price the ebook first and the paperback second sometimes find one price quietly forcing the other to change. Decide both numbers in the same sitting, with the print edition priced to cover its printing cost and still leave a margin.",
+          "If you publish wide on Apple Books, Kobo or Barnes and Noble as well, keep the ebook price consistent across stores. Amazon price matches, and if it finds your ebook cheaper elsewhere it may lower your Amazon price for you, which can drop you out of the 70 percent band without you noticing.",
+        ],
+      },
+      {
+        heading: "Promotions, countdown deals and price testing",
+        paragraphs: [
+          "If your ebook is enrolled in KDP Select, a Kindle Countdown Deal lets you drop the price for up to seven days while keeping the 70 percent royalty, so a 99 cent deal pays about 69 cents a copy instead of 35 cents. Your regular price needs to have been steady for the thirty days before the deal, which is another reason to choose a sensible everyday price rather than changing it every week.",
+          "Treat your first price as a starting point, not a life sentence. Ebook prices can be changed in minutes, so run a simple test. Hold a price for at least two to four weeks, note your sales and royalty income, then try one step up or down and compare the income, not just the units. A price that sells slightly fewer copies can easily earn more money. Change one thing at a time, avoid testing during a launch spike or a promotion, and give each price enough days to produce numbers you can trust.",
+        ],
+      },
+      {
+        heading: "The short version",
+        paragraphs: [
+          "Price inside the 2.99 to 12.99 dollar band to keep the 70 percent royalty, watch your file size so delivery fees stay small, sit where your genre expects, and set the print price alongside the ebook price. Then test in small steps and follow the income. If you would like help with pricing, formatting and launching your ebook properly, our publishing team can handle the setup with you.",
+        ],
+      },
+    ],
+    serviceLinks: [
+      { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+    ],
+  },
 ];
