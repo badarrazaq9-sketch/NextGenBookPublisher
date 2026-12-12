@@ -16,6 +16,7 @@ const inter = Inter({
 
 import { orgSchema, localSchema, siteName, siteUrl, ogImage } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
+import Script from "next/script";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.nextgenbookpublishers.com"),
@@ -87,7 +88,21 @@ export default function RootLayout({
       <body className="font-sans">
         <JsonLd data={[orgSchema, localSchema]} />
 
-        {children}</body>
+        {children}
+        {/* Google Analytics 4 */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-8K29YJKPN1"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-8K29YJKPN1');
+          `}
+        </Script>
+      </body>
     </html>
   );
 }
