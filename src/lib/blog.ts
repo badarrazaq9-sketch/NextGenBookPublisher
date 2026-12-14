@@ -1625,4 +1625,523 @@ export const posts: BlogPost[] = [
       { label: "Book marketing and PR services", href: "/book-marketing-pr" },
     ],
   },
+  {
+    "slug": "selling-film-rights-to-your-book",
+    "title": "You Deserve Each Other and the Hard Lesson in Selling Film Rights to Your Book",
+    "keyword": "selling film rights to your book",
+    "description": "What the December 2026 row over the You Deserve Each Other film teaches authors about selling film rights to your book, from options and creative consultation to reversion clauses.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Selling film rights to your book sounds like the dream ending. A producer calls, a streaming service wants your story, and suddenly the novel you wrote at the kitchen table might reach millions of people. The row that broke out in December 2026 over the film version of You Deserve Each Other is a useful reminder that the dream comes with fine print. Author Sarah Hogle told readers she was heartbroken by how much of her 2020 romantic comedy had been changed for the screen, and she called selling the rights a naive leap of trust. NextGen Book Publishers has no association with that book or that film. We are using the story only because it shows, in public, the questions every author should ask before signing anything.",
+          "None of this means refuse a film offer. A good adaptation can bring new readers and lift your whole backlist. It means understanding what you are selling, what control you keep, and what happens if the project stalls, before you talk to an agent or a publishing lawyer."
+        ]
+      },
+      {
+        "heading": "What selling film rights to your book actually means",
+        "paragraphs": [
+          "Film and television rights are often called dramatic rights or adaptation rights. They are separate from the right to publish your book. When you grant them, you are giving a producer or studio permission to turn your story into a film, a series, or another screen version. You normally keep your book, your publishing income, and the right to keep selling copies. What changes hands is the screen version of the story, and that can be a much wider bundle than authors expect.",
+          "Read the list of rights slowly. A deal might cover film only, or it might also cover television, streaming, sequels, remakes, spin offs, and sometimes stage or audio versions. Each extra right you hand over is one you cannot sell again later. If a producer only needs a film, there is little reason to give away every possible screen format forever. The same care applies to territory and time. Worldwide rights for decades are worth more than a narrow licence, and the price and protections should reflect that."
+        ]
+      },
+      {
+        "heading": "Options come first, purchases come later",
+        "paragraphs": [
+          "Most book to screen deals start with an option, not an outright sale. The producer pays an option fee for the exclusive right to develop your book for a set period, commonly twelve to twenty four months, sometimes with a paid renewal. During that time they hire a screenwriter, attach actors or a director, and try to raise finance. Nobody else can shop your book for the screen while the option runs, which is why the fee and the clock both matter.",
+          "If the project gets the green light, the producer exercises the option and pays the purchase price agreed in the contract. That price is often linked to the production budget, with a floor so you are not left with a tiny sum on a small budget, and sometimes a ceiling as well. If the option expires without a film being made, the rights should come back to you so another producer can try. An option is not a promise that a film will happen. Plenty of optioned books never reach a camera, so treat the option fee as real money for real exclusivity, not as a down payment on fame.",
+          "Fees vary enormously. Guides for independent authors often mention option fees from a few hundred dollars to several thousand, with far larger sums for bestsellers. Judge the whole package, not the headline. A modest fee with a short option and your other rights protected can beat a flashy fee that ties the book up for years."
+        ]
+      },
+      {
+        "heading": "Creative control is the part authors feel most",
+        "paragraphs": [
+          "This is where the You Deserve Each Other story stings. Hogle said the trailer showed characters who felt like strangers to her, even though the title and basic premise remained. Whether readers end up loving the film is a separate question. The lesson for authors is simpler. Unless your contract gives you a say, the screen version can change plot, characters, setting, tone, and ending, and you may only learn the details when the public does.",
+          "Full creative control is rare, especially for a first deal, and studios will push back hard against an author veto over casting or the script. Consultation rights are more realistic. That might mean you are shown the screenplay, consulted on major changes, or invited to comment on casting, without the final decision resting with you. Some authors negotiate approval over a small number of sensitive points, such as how a real person is portrayed in a memoir adaptation. Whatever you agree, get the exact wording in the contract. A warm promise in a meeting is not a right.",
+          "Settle your credit and public role too. Authors usually want a clear based on the book credit, and you should know whether you must promote the film, and whether a publicity clause limits what you can say if you dislike the result. That is far easier to raise before money changes hands."
+        ]
+      },
+      {
+        "heading": "Check who owns the rights before you pitch",
+        "paragraphs": [
+          "Self published authors usually start with an advantage, because they kept their rights when they published. If you signed with a traditional or hybrid publisher, check your agreement for subsidiary rights, dramatic rights, and motion picture clauses. Some contracts reserve film rights to the author, some share the income, and some give the publisher the right to handle the sale. A literary agent may also have a claim under your agency agreement. Pitching a book you do not control wastes everyone time and can create a legal mess.",
+          "Keep a simple rights record for every title, noting who controls each right and when any option expires. That one page saves confusion years later. If the contract language is unclear, a short review by a publishing lawyer is money well spent before you negotiate."
+        ]
+      },
+      {
+        "heading": "Questions to ask before you sign",
+        "paragraphs": [
+          "Ask who is really buying. Is it a studio, a streamer, an established producer, or a new company with no track record? Ask what they loved about the book and what they plan to change, and listen for whether they talk about your story or only about a market trend. Ask how long the option runs, what a renewal costs, what triggers the purchase price, and when rights revert if nothing is produced. Ask about sequels and remakes, because a throwaway clause there can follow you for decades.",
+          "Then ask about the money in full. When is each payment due, and are there bonuses tied to release? Film profit definitions are famously slippery, so a clear fixed payment is usually worth more than a vague share of profits. These are the normal questions a good agent asks on every deal.",
+          "If you are still at the publishing stage, protect your future options now. Keep your rights where you can, publish a polished book with a strong cover and clean metadata, and build the reader base that makes producers notice. Our publishing and distribution team can help you launch the book properly, and our marketing team can help more readers find it. A loved book is your best calling card."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Book publishing and distribution",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Book marketing and PR services",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-write-a-memoir",
+    "title": "How to Write a Memoir: Pick One Slice of Life and Tell It Well",
+    "keyword": "how to write a memoir",
+    "description": "A practical guide to how to write a memoir, from choosing one slice of life and listing scenes to handling real people fairly and revising for readers.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to write a memoir starts with a small act of honesty. Your whole life will not fit in one book, and it does not need to. A memoir is one slice of a life, told as a story, in service of one idea. That is what separates it from an autobiography, which tries to record everything. Readers do not come to a memoir for a complete timeline. They come because one part of your experience speaks to a question they are carrying in their own life.",
+          "That is good news. You do not need to be famous. You need a clear thread, scenes you remember in detail, and the willingness to look at what they meant."
+        ]
+      },
+      {
+        "heading": "Find the one question your memoir answers",
+        "paragraphs": [
+          "Start by writing one sentence that holds the book together. It might be about rebuilding after a business failed, caring for a parent, leaving a faith, surviving an illness, or learning a trade late in life. Notice that each of those is a stretch of life with a beginning, a pressure, and a change. If your sentence tries to cover childhood, career, marriage, and retirement all at once, it is still a life summary rather than a memoir.",
+          "Three questions help narrow it down. What did I go through? What did I figure out that nobody told me at the time? What would I say to someone standing where I stood at the start? The overlap between those answers is usually your book. Keep that sentence somewhere visible while you draft. Every scene you include should push the question forward, complicate it, or show its cost. Scenes that do none of those things may be true and still belong in a different book."
+        ]
+      },
+      {
+        "heading": "List scenes, not just memories",
+        "paragraphs": [
+          "Once you know the slice, spend a week listing scenes rather than writing chapters. A scene has a place, people, and something happening. The hospital corridor where you got the news is a scene. A general feeling that those years were hard is not. Aim for fifteen to twenty five scenes that carry the story, each noted in a line or two with one detail you can still see or hear. That list, roughly ordered, is the skeleton of your book.",
+          "Gather evidence as you go. Photos, letters, journals, and old calendars pin down dates memory blurs, and people who were there may remember things differently. Small verified details make the writing feel solid.",
+          "Most published memoirs land somewhere between fifty thousand and ninety thousand words. That sounds huge until you break it down. Five hundred words a day, five days a week, gives you a first draft in roughly seven months. One scene at a time is a pace real people with jobs and families can actually keep."
+        ]
+      },
+      {
+        "heading": "How to write a memoir with a structure that holds",
+        "paragraphs": [
+          "Chronological order is the default for a reason. It is the easiest structure to write and the easiest for readers to follow. Start where the slice of life starts, move through the pressure and the turning points, and end where the change becomes clear. If your story has a natural build, do not complicate it.",
+          "A frame structure opens at the decisive moment, then loops back to show how you got there. This buys instant tension, but you must return to that moment with new understanding. A braided structure alternates two timelines, such as the journey and the earlier loss behind it. It is powerful, but readers must always know which strand they are in.",
+          "Whichever shape you choose, open inside a moment rather than with a summary of your background. Put the reader in a place, with a person, facing something. Background can arrive later, in small pieces, when the reader actually needs it. The first page makes a promise. The rest of the book keeps it."
+        ]
+      },
+      {
+        "heading": "Write scenes, then add the reflection",
+        "paragraphs": [
+          "Memoir lives in the gap between what happened and what you understand now. Good pages move between the two. First, write the scene as the younger you lived it, with dialogue, action, and sensory detail. Then step back, briefly, and let the older you say what it meant. Too much scene with no reflection reads like a diary. Too much reflection with no scene reads like an essay about a life the reader never gets to see.",
+          "Dialogue in a memoir is reconstructed, and readers understand that. Nobody carries a transcript of a conversation from twenty years ago. Rebuild it faithfully, in the way that person actually spoke, and keep it true to the substance of what was said. Do not invent events, merge people into one character without saying so, or sharpen a quote to make someone look worse. If you change names or compress timelines, say so in a short author note. That small honesty builds trust for everything else in the book."
+        ]
+      },
+      {
+        "heading": "Handle real people with care",
+        "paragraphs": [
+          "Real people did not volunteer to be in your book, including the ones you love. Decide early how you will treat each person. Changing names and identifying details protects people who play a small part, and it is standard practice. Write about what people did rather than diagnosing what they are. The first is your story to tell. The second invites argument and, in the worst cases, legal trouble.",
+          "Truth is your best protection, but it is not the only consideration. Laws on defamation and privacy differ between the US and the UK, and this guide is not legal advice. If your memoir makes serious claims about a living, identifiable person, have a publishing lawyer read the manuscript before it goes out. A few difficult conversations with family before publication are also far better than a shocked phone call after it."
+        ]
+      },
+      {
+        "heading": "Revise like a reader, then get professional eyes",
+        "paragraphs": [
+          "Finish the draft before you judge it. Then put it away for a few weeks and read it as a stranger would. Mark where you get bored, where you explain the same lesson twice, and where a scene earns its place or does not. Cut bravely. The scenes you love most are sometimes the ones serving your memory rather than your reader.",
+          "After your own revision, professional editing works in layers. A developmental edit looks at structure, pacing, and whether the thread holds. Copy editing and proofreading clean up sentences, consistency, and typos. Memoir needs the first layer more than most genres, because the author is too close to the material to see the shape clearly. If writing it alone feels too much, a ghostwriter can interview you and draft in your voice, which is how many busy founders and professionals get their story told. Our ghostwriting team and our editing and proofreading team both work with memoir authors at exactly this stage.",
+          "Your life does not need to be remarkable for your memoir to matter. It needs one honest question, scenes told in detail, and care for the people inside it. Pick the slice, list the scenes, and write the first one this week. The book grows from there, one true page at a time."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Ghostwriting services",
+        "href": "/ghostwriting"
+      },
+      {
+        "label": "Editing and proofreading services",
+        "href": "/editing-proofreading"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-copyright-a-book",
+    "title": "How to Copyright a Book: What Authors Own and What Registration Adds",
+    "keyword": "how to copyright a book",
+    "description": "A plain guide to how to copyright a book, covering automatic protection, US registration, the copyright page, and the mistakes that weaken your claim.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "If you are searching for how to copyright a book, here is the reassuring short answer. In the United States, the United Kingdom, and most other countries, you already own the copyright the moment your words are saved in a file or written on paper. There is no form to complete and no fee to pay for that basic protection to exist. What you can choose to do, and what many authors mean by the question, is register the copyright. Registration is optional, but in the US it gives you practical legal advantages if someone copies your work. This guide explains the difference in plain language, so you can protect your book without paying for myths. It is general information, not legal advice."
+        ]
+      },
+      {
+        "heading": "How to copyright a book starts automatically",
+        "paragraphs": [
+          "Under the Berne Convention, which the US, the UK, the EU, Canada, and Australia all belong to, copyright arises automatically when an original work is fixed in a tangible form. A saved manuscript counts. So does a printed draft. You do not need to publish first, and you do not need a symbol on the page for the right to exist, although putting a notice in the book is still standard practice and costs nothing.",
+          "In the US and the UK, protection generally lasts for the life of the author plus seventy years, though the details differ for joint works and works made for hire. The author is normally the first owner. That matters if you hire help. A ghostwriter, illustrator, or photographer may own their contribution unless your written agreement says otherwise, so settle ownership in writing before work begins, not after the book is selling. Our ghostwriting team works on that basis, with rights agreed up front.",
+          "Keep simple evidence of your authorship as you go. Dated drafts, notes, and version history in your writing software all help show the work is yours."
+        ]
+      },
+      {
+        "heading": "Why US authors still register",
+        "paragraphs": [
+          "If protection is automatic, why register at all? In the US, registration with the Copyright Office creates a public record of your claim and is generally required before you can bring a copyright infringement lawsuit over a US work. Registering promptly, ideally before publication or within three months of it, can also preserve your ability to seek statutory damages and legal fees if you ever have to enforce your rights. Without timely registration, recovering money from an infringer can be much harder, even when you are clearly in the right.",
+          "In the UK there is no official copyright registration system, and you should be wary of anyone selling you one. UK authors rely on automatic protection, dated records of drafts, and, where needed, a solicitor. The same caution applies in the US. Only the Copyright Office registers US copyrights. Services that charge large fees to file a simple form on your behalf are rarely necessary for a single book."
+        ]
+      },
+      {
+        "heading": "Registering step by step",
+        "paragraphs": [
+          "First, finish the version you intend to publish. Registering a rough draft and then changing half the book creates a messy record. Most authors register shortly before launch or soon after publication, once the text is final. Decide what you are registering too. The text is one thing. Cover art and illustrations are separate contributions, and if someone else created them, your agreement with that person should say who owns what.",
+          "Next, apply online through the US Copyright Office at copyright.gov, using its electronic registration system. A book is filed as a literary work. You will enter the title, the author, the copyright claimant, and whether the work is published or unpublished, then pay the fee and upload a copy of the book as your deposit. At the time of writing, the online fee is 45 dollars for a qualifying single author, single work application and 65 dollars for the standard application, but fees change, so confirm the current figure on the Copyright Office website before you file.",
+          "Choose the application honestly. The single application suits one author who also owns the work and did not create it as a work made for hire. Co authors, hired contributors, and business claimants usually belong on the standard application. Small inaccuracies can be corrected, but deliberate shortcuts cause trouble later, so take the extra ten minutes. Processing takes months, not days. Your effective date of registration is the day the office receives your complete application, fee, and deposit copy, which is why filing promptly matters more than waiting for the certificate."
+        ]
+      },
+      {
+        "heading": "The copyright page and Amazon",
+        "paragraphs": [
+          "Every published book should carry a copyright page, usually on the back of the title page. A typical page shows the copyright symbol, the year of first publication, and the name of the owner, followed by a short statement that no part of the book may be reproduced without permission, and any permissions contact. It is not what creates your copyright. It tells readers, retailers, and potential copiers exactly who owns the work.",
+          "Amazon KDP does not register your copyright, and you cannot register it through KDP. When you publish there, you confirm that you hold the necessary publishing rights, and you keep ownership of your book. If you want US registration, you apply separately to the Copyright Office. The same applies to other retailers and distributors. Publishing a book and registering its copyright are two different jobs, and only one of them happens on a retailer dashboard."
+        ]
+      },
+      {
+        "heading": "If someone copies your book",
+        "paragraphs": [
+          "Piracy and plagiarism are different problems. Piracy is unauthorised copying and distribution, often of the whole ebook. Plagiarism is passing off your words as the work of someone else. In both cases, gather evidence first. Save links, screenshots, and dates before you contact anyone, because pages disappear quickly once a complaint lands.",
+          "For material hosted online, a takedown notice to the hosting platform or retailer is usually the first step, and the major platforms have standard forms for it. A clear, factual notice that identifies your work and the infringing copy works better than an angry essay. If the copying is commercial, repeated, or causing real harm, speak to a lawyer. This is where timely US registration earns its keep, because it strengthens your position before any court is involved.",
+          "Protecting your book is mostly housekeeping. Keep your drafts, agree ownership in writing with anyone you hire, put a proper copyright page in the book, and register in the US if the book matters commercially. Then get back to the part only you can do. If you would like help publishing the finished book properly, with clean files and distribution handled for you, our publishing and distribution team can take it from manuscript to market while you keep your rights."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Book publishing and distribution",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Ghostwriting services",
+        "href": "/ghostwriting"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-sell-books-on-your-own-website",
+    "title": "How to Sell Books on Your Own Website Without Losing Your Mind",
+    "keyword": "how to sell books on your own website",
+    "description": "A practical guide to how to sell books on your own website, from checking exclusivity and choosing a platform to delivery, tax, and bringing readers to your store.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to sell books on your own website is one of the most useful moves an author can make, and it is simpler than it used to be. Selling direct means the reader pays you through a checkout on your site, or a store linked from it, instead of paying a retailer who later sends you a royalty. You keep more of each sale, you set your own offers and bundles, and, just as valuable, you learn who your readers are. A retailer rarely shares a buyer email address. Your own store can, with the readers permission, and that list is how you launch the next book without starting from zero.",
+          "Direct sales will not replace Amazon for most authors, and they do not need to. Think of your website as the shop you own, sitting alongside the big retailers. Readers who already love your work buy from you. Everyone else discovers you where they already shop. This guide walks through the setup in order."
+        ]
+      },
+      {
+        "heading": "First check you are allowed to sell it",
+        "paragraphs": [
+          "Before you build anything, check exclusivity. If your ebook is enrolled in Amazon KDP Select, the digital edition must be exclusive to Amazon while it is enrolled, and that includes your own website. You cannot sell it or give it away elsewhere during that period. Print editions are not affected by KDP Select exclusivity. Your options are simple. If the book is not enrolled, you can sell direct alongside every store. If it is enrolled and you want direct sales, turn off auto renewal and wait for the current term to end. If you want to stay enrolled, sell something else direct, such as the paperback, a companion guide, or a different title."
+        ]
+      },
+      {
+        "heading": "How to sell books on your own website, platform by platform",
+        "paragraphs": [
+          "You need three things working together. A finished book file, a checkout that takes payment and delivers the book automatically, and a book page where readers land and buy. Never email files by hand after each sale. It feels personal for the first five orders and becomes a burden by the fiftieth, and readers expect instant delivery at midnight, not when you wake up.",
+          "For ebooks, creator storefronts such as Payhip and Gumroad are the fastest route. You upload your file, set a price, and the service hosts the checkout and emails the download link. They charge a percentage of each sale, and some act as the seller for tax purposes on digital goods, which removes a real headache. For print plus ebooks plus merchandise, a full store such as Shopify or WooCommerce gives you more control, and print on demand services can print and post paperbacks when an order arrives, so you hold no stock. The trade off is setup time and responsibility. With your own store, tax settings, customer support, and fulfilment rules are yours to manage."
+        ]
+      },
+      {
+        "heading": "Prepare files readers will thank you for",
+        "paragraphs": [
+          "Your ebook file should be a clean, validated EPUB, which opens in Apple Books, Kobo, Google Play Books, and most reading apps. Kindle owners can send an EPUB to their Kindle library using the Send to Kindle service from Amazon, so one good EPUB covers nearly everyone. A PDF is a useful extra for workbooks and illustrated books, but it is a poor main format for a novel, because it does not adapt to screen size.",
+          "Add a short page at the back of the book that links to your website rather than to a retailer. Invite the reader to join your mailing list, read the next book in the series, or pick up a bonus chapter. That back matter is prime space, because the reader has just finished your book and is at their warmest. For print, you need a print ready interior PDF and a full cover file with spine and back cover, prepared to your printer specification. Order a proof copy before you launch and check it like a reader, page by page. Our cover design and typesetting team prepares both ebook and print files to retailer and printer standards, which saves a lot of trial and error at this stage."
+        ]
+      },
+      {
+        "heading": "Price, tax, and the boring parts that matter",
+        "paragraphs": [
+          "Price your direct edition with your retailer prices in mind. Many authors match the retailer price and compete on value instead, offering a signed bookplate, a bonus chapter, or a series bundle that retailers cannot match. Bundles are where direct sales shine. Three ebooks sold together can earn you more than three separate retailer sales, and readers love a complete series in one click.",
+          "Tax is the part authors put off, so decide it early. Digital goods attract VAT or sales tax in many places, and the rules depend on where the buyer lives. This is a strong reason to use a platform that handles tax on digital sales for you, at least at first. If you run your own store, use its tax tools and take proper advice for your country. Keep clean records of every sale from day one. Your future self, doing accounts, will be grateful.",
+          "Test the whole journey before you announce anything. Buy your own book, on your phone, with a real card. Check that the payment works, the download arrives, the file opens, and the receipt looks professional. Then ask a friend in another country to do the same. Small problems found in testing are free. The same problems found by readers cost reviews."
+        ]
+      },
+      {
+        "heading": "Bring readers to your store",
+        "paragraphs": [
+          "A store with no visitors sells nothing, so plan the traffic. Your mailing list is the strongest channel, because those readers asked to hear from you. Announce new releases and direct only offers there first. Your social profiles, podcast interviews, and the back matter of every book should point to your site as well as to retailers. Give readers a reason to choose you, whether that is a bundle, early access, signed copies, or simply the honest message that buying direct supports the author more.",
+          "Keep the book page itself simple. Cover, a hook led description, a sample chapter, clear format and price, and one obvious buy button. Every extra distraction costs sales. If marketing is the part you would rather hand over, our book marketing and PR team helps authors build the audience that makes direct sales worthwhile.",
+          "Selling from your own website is not an all or nothing decision. Start with one ebook, one checkout, and one page. Learn what your readers do. Then add print, bundles, and offers as the list grows. The retailers will still be there. The difference is that now, part of your business belongs to you."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Book marketing and PR services",
+        "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      }
+    ]
+  },
+  {
+    "slug": "book-cover-design-trends-2027",
+    "title": "Book Cover Design Trends 2027: What Authors Should Follow and Skip",
+    "keyword": "book cover design trends 2027",
+    "description": "The book cover design trends 2027 shaping shelves and screens, from bold type and illustrated covers to texture, and how to use them without dating your book.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Every December, authors ask the same question in a new form. What will book covers look like next year, and should mine follow? The book cover design trends 2027 conversation is already loud, with designers, booksellers, and readers all pointing at a similar set of shifts. Big confident typography. Illustrated covers spreading well beyond romance. Rich saturated colour. Texture you can almost feel through a screen. Series branding a reader recognises at a glance.",
+          "Trends are useful, but they are not instructions. A cover has one job before any other. It must tell the right reader, in about two seconds, that this book is for them. Follow a trend where it helps that job. Skip it where it fights your genre, your title, or your readers. This guide walks through what is actually changing, what to borrow, and what to leave alone."
+        ]
+      },
+      {
+        "heading": "The book cover design trends 2027 worth knowing",
+        "paragraphs": [
+          "Start with type. Titles are getting bigger, bolder, and more confident, often carrying the whole cover with little or no imagery behind them. That suits a world where most readers first meet your book as a thumbnail on a phone. Small elegant type that looked refined in a bookshop window simply vanishes at thumbnail size. If a stranger cannot read your title at the size of a postage stamp, the cover is not finished.",
+          "Illustrated covers are the second big shift. They began in romance and cosy fantasy, where they signalled warmth and a lighter tone, and they have since spread into fantasy, literary fiction, and even some thrillers. Illustration lets a designer show a scene, a mood, or a cast of characters without the cost and stiffness of a photo shoot. It also ages more gracefully than a stock photograph everyone has seen before.",
+          "Colour is getting richer. Muted, washed out palettes are giving way to saturated jewel tones, deep greens, oxblood reds, and warm golds. On a crowded online shelf, a confident colour block stops the scroll in a way tasteful beige rarely does. The trick is contrast. Rich colour behind pale type, or pale colour behind dark type, so the title still punches through."
+        ]
+      },
+      {
+        "heading": "Texture, handmade feel, and the reaction against smooth",
+        "paragraphs": [
+          "The most interesting trend is texture. Covers that look printed, painted, or handmade, with visible grain, brush strokes, linocut edges, or risograph style colour, are winning attention. Readers spend their days looking at smooth generated imagery, and a cover with a human hand in it feels like a relief. Matte finishes, uncoated paper, and embossed details on print editions push the same idea further. The book becomes an object worth picking up, photographing, and keeping.",
+          "This connects to a caution worth stating plainly. Readers are getting good at spotting obvious generated artwork, the glossy skin, the odd hands, the background details that melt on inspection. In reader communities, a cover that looks machine made can become the story, and not in a good way. Tools can help a designer explore ideas, but the finished cover should look deliberate, crafted, and unmistakably yours. If your budget is tight, strong typography over a simple textured background often beats ambitious imagery done cheaply."
+        ]
+      },
+      {
+        "heading": "Minimal, symbolic, and built for a series",
+        "paragraphs": [
+          "At the other end of the shelf, minimal symbolic covers keep their ground, especially in literary fiction, memoir, and business books. One strong object, one colour field, generous empty space, and the title doing the talking. Minimal does not mean empty or lazy. It means every element earns its place, and the one image chosen carries the whole idea of the book. When it works, it looks timeless. When it fails, it looks like a placeholder.",
+          "Whatever style you choose, think in series from day one, even if you have only written one book. Consistent type placement, a repeatable colour system, and a recognisable layout mean book two and three sit beside book one like a family. Readers binge series, and a shelf or screen that reads as a set quietly sells the next volume. Changing your whole look with every release throws that advantage away.",
+          "Print finishes deserve a mention too. Foil, sprayed edges, and decorated hardcover cases under the dust jacket have become collector signals, driven by readers who share their shelves online. You do not need them to sell a book. But if your readers are collectors, a special edition later can reward your most loyal fans. Design the standard cover first, and keep the fancy version as a treat, not a crutch."
+        ]
+      },
+      {
+        "heading": "How to use a trend without dating your book",
+        "paragraphs": [
+          "Here is a simple test. Look at the twenty best selling books in your exact genre right now, not books in general. Your cover should sit comfortably among them while still being distinguishable. That is the whole game. Belonging tells the reader what kind of pleasure is on offer. Distinctiveness gives them a reason to pick yours. A trend that pulls you away from your genre shelf is a trend to skip, however fashionable it looks elsewhere.",
+          "Brief your designer with readers, not adjectives. Who is this for, what else do they read, where will they see it first, and what should they feel in two seconds? Share covers you admire and say why. Then judge the concepts at thumbnail size, in greyscale, and printed at real size if print matters to you. Check the spine too. In a bookshop, and in many reader photos, the spine is all anyone sees.",
+          "Finally, remember that trends move in cycles. Hand lettered type, photographic covers, and flat illustration have each been declared dead and then returned. A cover built on clear type, honest genre signals, and one memorable idea will outlast several fashion cycles. If you would like a second pair of eyes, our cover design and typesetting team designs covers for ebook, paperback, and hardcover as one family, so your book looks right at every size. Pick the trend that serves your reader, and let the rest pass by."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book publishing and distribution",
+        "href": "/publishing-distribution"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-get-your-book-into-bookstores",
+    "title": "How to Get Your Book Into Bookstores as a Self Published Author",
+    "keyword": "how to get your book into bookstores",
+    "description": "A realistic guide to how to get your book into bookstores, covering wholesale discounts, returns, Ingram distribution, sell sheets, and pitching local shops.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Seeing your book on a bookshop shelf is a milestone most authors quietly dream about, and learning how to get your book into bookstores is where the dream meets the trade. The honest news first. It is possible for self published authors, and independent bookshops stock local and niche titles every week. The equally honest news is that bookshops run on terms, not favours, and most copies still arrive through wholesalers rather than through an author walking in with a box.",
+          "That is not a reason to give up. It is a reason to prepare properly. A professional book, sensible trade terms, and a short respectful pitch will put you ahead of most authors who try. This guide explains how bookshops actually buy, what they expect from you, and the order to do things in."
+        ]
+      },
+      {
+        "heading": "How bookstores actually buy books",
+        "paragraphs": [
+          "Most bookshops order most of their stock from wholesalers. A buyer browses catalogues, places orders, and returns unsold copies under agreed terms. For a self published author, the practical route into that system is a distributor that lists your print edition in the main wholesale catalogues. IngramSpark is the name you will hear most, because Ingram is the largest book wholesaler and its catalogue is what many bookshops and libraries order from in the US and the UK.",
+          "Two settings decide whether a shop will consider your book at all. The first is the wholesale discount. Bookshops do not pay your list price. They buy at a discount and keep the difference as their margin. Through a wholesaler, stores commonly expect a discount in the region of 50 to 55 percent, because the wholesaler takes a share too. Offer much less and many shops simply will not order, however much they like you.",
+          "The second setting is returns. Bookshops are used to returning unsold stock for credit, and a non returnable book is often ordered only when a customer asks for it by name. Allowing returns opens the door to shelf space, but you carry the cost of copies that come back. Neither setting is a judgement on your book. They are how the trade manages risk on thousands of titles, most of which sell modestly."
+        ]
+      },
+      {
+        "heading": "Get the book itself trade ready",
+        "paragraphs": [
+          "Before terms, there is the object itself. A bookseller will judge your book in seconds, and it needs to look at home beside traditionally published titles in your genre. That means a professional cover, clean typesetting with proper margins, no obvious typos, and a standard trim size for your category. A book that looks homemade tells the buyer it will be hard to sell, fairly or not.",
+          "You also need the trade basics in place. An ISBN the shop can order by, a barcode on the back cover with the price encoded, and a list price that leaves room for the wholesale discount after printing costs. Do that maths before you set the price, not after. A price that works for online sales can leave you losing money on every bookshop copy once a 55 percent discount and print cost come out. Our publishing and distribution team sets up print editions with exactly these trade requirements in mind.",
+          "Order a proof copy and inspect it like a bookseller. Check the spine text, the barcode placement, the paper, and the binding. If you would hesitate to put it on a shelf, fix it now, while fixing is cheap."
+        ]
+      },
+      {
+        "heading": "Pitch independent bookshops first",
+        "paragraphs": [
+          "Independent bookshops are your best starting point. They choose their own stock, value local authors, and can say yes on the spot. Chains buy centrally, and a single store manager usually cannot add your book even if they want to. Start local, where you can offer something a distant publisher cannot, namely yourself.",
+          "Prepare a one page sell sheet the owner can keep or pass to a buyer. Cover image, title, author, ISBN, format, page count, list price, wholesale availability, discount, and returns policy, plus one short paragraph on why their customers would care. Add any genuine reviews, local connections, or events you can offer. Keep it scannable. A busy bookseller should grasp the offer in half a minute.",
+          "Then approach the shop like a professional. Visit as a customer first and learn what it stocks and where your book would sit. Ask for the buyer or owner, and pick a quiet moment rather than a busy Saturday. Make a short pitch, who you are, what the book is, and why it fits their shelves. Offer a reading, signing, or workshop if you can. An event gives the shop a reason to order copies and a date to sell them by. If they say not now, thank them, leave the sell sheet, and stay a customer. Shelves change, and goodwill lasts."
+        ]
+      },
+      {
+        "heading": "Consignment, direct supply, and doing the sums",
+        "paragraphs": [
+          "Some shops, especially with local authors, offer consignment instead. You supply copies, the shop displays them, and you are paid an agreed share when they sell. Consignment can work well locally because it bypasses wholesale terms, but agree the details in writing first. How many copies, what share, how often you are paid, and what happens to unsold stock. A simple one page agreement protects both sides and keeps the relationship friendly.",
+          "Selling direct to a shop is also an option, and many small independents like dealing with local authors that way. A wholesale discount around 40 percent is a common starting point for direct supply, since no wholesaler is taking a cut. Whatever route you choose, run your numbers honestly. Bookshop sales rarely beat online sales on margin. Their value is discovery, credibility, local press, events, and readers who would never have found you through a search box.",
+          "One last duty falls to you. Tell your readers where the book is stocked, and send them there. A shop that sells through its copies orders more, and a shop that watches your book gather dust does not. If you want help preparing a trade ready edition and a launch that supports it, our book marketing and PR team works with authors on exactly this stage. Start with one local shop, prepared properly, and build from there."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Book publishing and distribution",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Book marketing and PR services",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
+  {
+    "slug": "book-marketing-plan-for-authors",
+    "title": "Book Marketing Plan for Authors: A 90 Day Plan That Starts Before Launch",
+    "keyword": "book marketing plan",
+    "description": "A practical book marketing plan for authors, built in four phases from foundation and pre-launch to launch week and the 60 days after, with an email list and advance reviews at its centre.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Most authors start thinking about marketing far too late. The book is finished, the launch date is set, and suddenly there are three weeks left to find readers who have never heard of them. A good book marketing plan works the other way round. It starts while the book is still being written, builds a small audience first, and then gives that audience clear reasons to buy, review, and recommend the book when it appears.",
+          "This guide sets out a practical 90 day plan in four phases: foundation, pre-launch, launch, and the weeks after. It will not promise bestseller lists, because no honest plan can. What it can do is stop you relying on luck, and put the activities that genuinely move books into an order you can follow."
+        ]
+      },
+      {
+        "heading": "What a book marketing plan actually needs to do",
+        "paragraphs": [
+          "Strip away the jargon and a marketing plan has three jobs. It helps the right readers discover the book. It gives them enough confidence to buy it. And it turns early readers into reviewers and recommenders, because word of mouth still sells more books than any single advert. Every task in your plan should serve at least one of those jobs. If it serves none of them, cut it, however fashionable it looks on social media.",
+          "The other principle worth settling early is the difference between owned assets and rented reach. An email list, your own website, and a direct relationship with readers belong to you. Followers on a social platform are rented. The platform can change its rules, cut your reach, or disappear, and your audience goes with it. Social channels are useful for discovery, but the plan should always move interested readers towards something you own, above all an email list you can write to whenever you have news."
+        ]
+      },
+      {
+        "heading": "Phase one: build the foundation before the book is finished",
+        "paragraphs": [
+          "The foundation phase runs while you are still writing or editing, ideally 60 to 90 days before launch. Start by getting specific about your reader. Not everyone who likes fiction, but the person who will love this book. What else do they read, where do they spend time online, and what problem or pleasure does your book offer them? That clarity makes every later decision easier, from cover brief to podcast pitches.",
+          "Next, set up the basics and keep them simple. A clean author website with a page for the book, a short biography, and a way to join your email list. An email provider account, even if the list starts with twelve people. One or two social profiles where your readers actually are, rather than six you cannot maintain. Offer a small reason to subscribe, such as a sample chapter or a useful checklist, and write to the list regularly so launch week is not the first time subscribers hear from you.",
+          "This is also the moment to make sure the book itself is marketable. A professional cover that signals its genre at thumbnail size, a blurb that promises a clear experience, and categories and keywords chosen with care will do more quiet selling than any launch day stunt. If you want help with that side, our book marketing and PR team works with authors on positioning as well as promotion, so the two pull in the same direction."
+        ]
+      },
+      {
+        "heading": "Phase two: pre-launch, about 30 days out",
+        "paragraphs": [
+          "Pre-launch is where advance readers earn their keep. Send advance review copies, often called ARCs, to a small team of readers who agree to read early and leave an honest review around publication. Recruit them from your email list, reader groups in your genre, and people who reviewed similar books. Be clear about the deadline, make the file easy to open, and thank people properly. Honest reviews matter here. Never pay for reviews or ask for five stars. Ask for an honest opinion, and accept what comes.",
+          "Use the same month to prepare launch assets in one sitting: cover reveal graphics, sample chapter posts, and emails drafted in advance. Line up appearances that suit your book, such as a guest post, podcast interview, or library talk. Pitch early, and make the pitch about their audience, not your launch date.",
+          "Finally, decide your launch offer and say it plainly. That might be a modest introductory ebook price for the first week, a signed bookplate for early buyers, or a bonus chapter for email subscribers. Whatever you choose, keep it simple enough to explain in one sentence. Confusing offers do not get shared."
+        ]
+      },
+      {
+        "heading": "Phase three: launch week without burning out",
+        "paragraphs": [
+          "Launch week is a short burst, not a marathon. Email your list on publication day with a clear subject line, a short personal note about why you wrote the book, and one obvious link to buy. Post on your chosen social channels, share early reviews as they arrive, and thank people publicly when they share the book. If you have a launch event, online or in person, keep it warm and brief, and make buying effortless for anyone who attends.",
+          "Resist refreshing your sales dashboard every hour. It tells you little and costs energy you need for follow up. Instead, answer messages, visit the groups and podcasts you lined up, and note which messages readers respond to. If distribution is holding you back at this stage, our publishing and distribution service can help get print and ebook editions properly listed so readers can buy wherever they prefer."
+        ]
+      },
+      {
+        "heading": "Phase four: the 60 days after launch",
+        "paragraphs": [
+          "Many books sell steadily long after launch week, but only if the author keeps going. The post-launch phase is about rhythm rather than intensity. One useful email to your list every two to four weeks. One piece of content a week that helps or entertains your kind of reader. A monthly look at your book page to check the blurb, reviews, and also bought titles still make sense. Small, regular, and sustainable beats a frantic fortnight followed by silence.",
+          "Keep asking happy readers for reviews, politely and without pressure. A steady trickle looks healthier than a sudden spike. Test one thing at a time, such as a new blurb opening, and give each test long enough to judge. And keep writing. For most authors, the next book is the single best marketing tool for the last one, because every new reader has somewhere else to go.",
+          "That is the whole plan. Audience before the book is finished, owned assets before rented reach, advance reviews before launch day, and a calm rhythm afterwards. Do those things in order and you will have given your book a fair chance, which is all any honest marketing can promise."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Book marketing and PR services",
+        "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Book publishing and distribution",
+        "href": "/publishing-distribution"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-outline-a-novel",
+    "title": "How to Outline a Novel: A Simple Method and Template for New Writers",
+    "keyword": "how to outline a novel",
+    "description": "Learn how to outline a novel with a one sentence premise, a clear want and need for your main character, the big turning points, and a scene list template you can copy.",
+    "date": "2026-12-14",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Plenty of novels die in the middle. The opening chapters fly, the idea feels alive, and then somewhere around chapter ten the story wanders, the characters stop wanting anything in particular, and the draft quietly stalls. Learning how to outline a novel is the simplest protection against that stall. An outline is not a cage for your imagination. It is a map you draw before the journey, so that when you get lost, and you will, you can find the road again.",
+          "You do not need a 60 page planning document. A good outline can fit on two or three pages: a premise in one sentence, a character who wants something and needs something different, a handful of turning points, and a scene list joining them up."
+        ]
+      },
+      {
+        "heading": "How to outline a novel starts with one sentence",
+        "paragraphs": [
+          "Before scenes, before chapters, write your premise in a single sentence. Who is the main character, what do they want, what stands in their way, and what happens if they fail? A retired detective must prove her estranged son innocent of a murder before the trial begins, or watch him go to prison for a crime she believes someone else committed. That sentence already contains a person, a goal, an obstacle, and stakes. If your premise needs three sentences and a footnote, the idea may still be fuzzy, and it is far cheaper to sharpen it now than at page 200.",
+          "Keep that sentence visible while you draft. It is your compass. When a subplot starts eating the book, the premise tells you whether the detour serves the story or replaces it."
+        ]
+      },
+      {
+        "heading": "Know what your character wants and what they need",
+        "paragraphs": [
+          "Stories run on the gap between what a character wants and what they actually need. The want is external and visible. Win the case, save the family business, get the girl, escape the island. The need is internal and usually uncomfortable. Learn to trust people, forgive a parent, accept that control is not the same as love. The plot chases the want. The emotional arc delivers the need, often by forcing the character to give up the want, or to achieve it in a way that changes them.",
+          "Write both down in plain language, along with the flaw or fear keeping your character from the need. Do the same, briefly, for your opposing force, who should want something that directly blocks your hero. When wants collide, scenes write themselves."
+        ]
+      },
+      {
+        "heading": "Mark the big turning points",
+        "paragraphs": [
+          "With premise and character in place, plot the handful of moments the whole book hangs on. Most novels, whatever their genre, share a similar skeleton. The inciting incident disturbs the ordinary world and sets the story moving. The first turning point commits your character to the journey, with no easy way back. The midpoint raises the stakes or reveals information that changes what the goal means. The crisis is the darkest moment, where the plan fails and the flaw costs your character dearly. The climax forces a final choice that answers the premise, and the resolution shows the new normal that choice creates.",
+          "Each turning point should leave your character in a different position, with higher stakes or fewer options. If it changes nothing, it is decoration, and the outline is the cheapest place to discover that. Bend the skeleton to your genre. The shape is a tool, not a law."
+        ]
+      },
+      {
+        "heading": "Turn turning points into a scene list",
+        "paragraphs": [
+          "Now bridge the gaps between turning points with scenes. A scene is a unit of story where something changes: a decision is made, a secret comes out, a relationship shifts, a plan succeeds or collapses. For each scene in your list, note four things in a line or two. Who is in it and what do they want in this moment. What conflict or obstacle they meet. How the scene ends, better or worse than it began. And what question it leaves pulling the reader into the next scene.",
+          "Aim for 30 to 60 scenes for a typical novel. Read down the list and check the rhythm: alternate pressure and breathing space, action and reflection. If a scene changes nothing, merge it with a neighbour or cut it before you spend a week writing it. A developmental editor can help here, since spotting a sagging middle in an outline takes an hour, while fixing it in a finished draft takes months. Our editing and proofreading team reads for structure as well as sentences."
+        ]
+      },
+      {
+        "heading": "A simple novel outline template you can copy",
+        "paragraphs": [
+          "Here is the whole method as a plain template. Copy it into a notebook or document and fill in each line in your own words. Short answers are better than polished ones at this stage.",
+          "Premise in one sentence: who, wants what, blocked by what, at what cost if they fail.",
+          "Main character want: the external goal they chase through the plot.",
+          "Main character need: the internal change they resist until the end.",
+          "Flaw or fear: the habit that keeps them from the need.",
+          "Opposing force: who or what blocks the want, and what they want instead.",
+          "Inciting incident: the event that disturbs ordinary life and starts the story.",
+          "First turning point: the choice or event that commits the character, with no easy way back.",
+          "Midpoint: the revelation or setback that raises the stakes and changes the goal.",
+          "Crisis: the darkest moment, where the old way of coping fails completely.",
+          "Climax: the final confrontation or choice that answers the premise.",
+          "Resolution: the new normal, showing how the character has changed.",
+          "Scene list: one line per scene, noting who wants what, the conflict, how it ends, and the question it leaves open.",
+          "Fill that in and you have a working outline. It will have gaps. Mark them, write towards them, and let the draft teach you what belongs there."
+        ]
+      },
+      {
+        "heading": "Hold the outline lightly",
+        "paragraphs": [
+          "An outline is a map, not a contract. Characters will say things you did not plan, and a minor scene may open a door you never noticed. When the draft discovers something better than the plan, follow it, then update the outline to match. Do not abandon structure at the first surprise, or cling to a plan the story has outgrown.",
+          "If you would rather develop the story with help, whether that means shaping an idea into an outline or turning your outline into a finished manuscript, our ghostwriting team works with authors at exactly that stage. Either way, start with one sentence, a want, a need, and five turning points. The novel that felt too big to hold becomes a series of scenes you can actually write, one at a time."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Editing and proofreading services",
+        "href": "/editing-proofreading"
+      },
+      {
+        "label": "Ghostwriting services",
+        "href": "/ghostwriting"
+      }
+    ]
+  },
 ];
