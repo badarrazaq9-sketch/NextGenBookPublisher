@@ -2144,4 +2144,145 @@ export const posts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "kdp-royalties-explained-2026",
+    "title": "KDP Royalties Explained: What Authors Actually Earn in 2026",
+    "keyword": "kdp royalties explained",
+    "description": "KDP royalties explained in plain English, with current ebook and paperback rates, delivery and printing costs, worked examples and payment timing.",
+    "date": "2026-12-15",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "If you want KDP royalties explained without the jargon, start with one simple idea. Amazon does not pay a fixed amount per book. What you earn depends on format, list price, marketplace and, for print, the cost of making each copy. Get the price wrong by a small amount and you can lose a surprising share of every sale.",
+          "This guide uses rates reported in December 2026 from Amazon KDP help pages, including the wider ebook price band that took effect on 7 July 2026. Rates can change and vary by marketplace, so confirm your own book in the KDP royalty calculator before you publish or change a price."
+        ]
+      },
+      {
+        "heading": "KDP royalties explained for ebooks",
+        "paragraphs": [
+          "For ebooks sold on Amazon.com, the headline rate is 70 percent when your list price is between $2.99 and $12.99. That upper limit matters. Until 7 July 2026 the top of the 70 percent band was $9.99, so authors often kept longer or more valuable books below ten dollars. The band now runs to $12.99, giving more room for box sets and premium editions.",
+          "Price outside that band and the rate falls to 35 percent, both below $2.99 and above $12.99. A very low price can suit a short lead magnet or first book in a series, but choose it knowingly. At 35 percent, a $0.99 ebook earns roughly 35 cents, while a $2.99 ebook at 70 percent earns a little over $2 before delivery costs. The jump at $2.99 is one of the biggest pricing cliffs in self-publishing.",
+          "At the 70 percent rate there is also a delivery fee based on file size, at $0.15 per megabyte on Amazon.com. For an image heavy book it can add up, so compress images sensibly and check the file size in KDP. The fee is taken into account before your 70 percent is worked out.",
+          "Here is a worked example. Your ebook is priced at $4.99 and the file is about 1 megabyte, so delivery is $0.15. That leaves $4.84, and 70 percent of $4.84 is about $3.39 per sale. Price the same book at $1.99 and it falls into the 35 percent band, earning about $0.70. You would need to sell nearly five copies at the lower price to match one sale at $4.99.",
+          "Higher is not always better, though. Price affects how many readers buy and whether a series reader carries on to book two. Our guide to how to price your ebook on Amazon KDP looks at that balance in more detail."
+        ]
+      },
+      {
+        "heading": "Paperback royalties and printing costs",
+        "paragraphs": [
+          "Paperbacks work differently because every copy has to be printed. On Amazon.com, the standard paperback royalty is 60 percent of list price when the book is priced at $9.99 or more. Below $9.99 the rate is 50 percent. Amazon then deducts the printing cost, and what remains is your royalty.",
+          "Printing cost depends on page count, trim size, ink and marketplace. For black ink books, a useful rule from current KDP guidance is a flat $2.30 for books up to about 110 pages. Above that, printing is $1.00 plus $0.012 per page. Colour printing and larger trim sizes cost more, so check the exact figure KDP shows for your book.",
+          "Take a 250 page black ink paperback priced at $14.99. Printing is $1.00 plus 250 times $0.012, which is $4.00. Sixty percent of $14.99 is about $8.99. Take away printing and your royalty is about $4.99 per copy sold through Amazon.",
+          "Now price that same book at $8.99. Below $9.99 the rate drops to 50 percent, so half of $8.99 is about $4.50, minus the same $4.00 printing, leaving roughly $0.50. That is the paperback cliff. A friendlier looking price can leave you with almost nothing on a longer book, which is why many authors price a standard paperback at $12.99 or $14.99 even when the ebook is $4.99. The formats have completely different costs behind them."
+        ]
+      },
+      {
+        "heading": "Expanded distribution",
+        "paragraphs": [
+          "Expanded distribution makes your paperback available to bookshops, libraries and other retailers beyond Amazon. The royalty is 40 percent of list price minus printing cost. On the 250 page example at $14.99, 40 percent is about $6.00, minus $4.00 printing, leaving about $2.00 per copy.",
+          "That is lower than an Amazon sale because the retailer takes a share. Many authors still switch it on, since a book shops and libraries can order is easier to sell at events. Price with that 40 percent in mind."
+        ]
+      },
+      {
+        "heading": "When you get paid",
+        "paragraphs": [
+          "Royalties are paid about 60 days after the end of the month in which the sale was made, so January sales are paid around the end of March. Payment goes to your bank account by electronic transfer where available, with timing and any minimum thresholds depending on your country and payment method. Keep tax and bank details up to date in KDP. The dashboard shows estimates as sales arrive, while the monthly report is the record to trust, since refunds, returns and marketplace differences can change the final figure."
+        ]
+      },
+      {
+        "heading": "Marketplace differences for UK authors",
+        "paragraphs": [
+          "The figures above are for Amazon.com in US dollars. Other marketplaces, including Amazon.co.uk, use their own price bands, delivery fees and printing costs in local currency. A price neatly inside the 70 percent band in dollars may land differently in pounds, and paperback printing costs vary by printing location. Set prices marketplace by marketplace rather than accepting every automatic conversion, and check the royalty KDP shows beside similar books in your category."
+        ]
+      },
+      {
+        "heading": "Pricing with royalties in mind",
+        "paragraphs": [
+          "Start with the royalty you need per copy, then work backwards. For an ebook, stay inside the $2.99 to $12.99 band unless you have a clear reason not to. For a paperback, check printing cost first, keep the US price at or above $9.99 where the book allows it, and leave margin for expanded distribution. Then sense check against similar books.",
+          "Royalties are only one side of the picture. Editing, cover design, formatting and marketing must be paid for before a book turns a profit, and our breakdown of how much it costs to self publish a book helps you plan that side honestly.",
+          "KDP is transparent once you know where to look. Enter page count, trim size and price into the KDP calculator, read the royalty for each marketplace, and adjust before you publish. A ten minute check there can be worth more than months of extra sales at the wrong price. If you would like help with pricing, formatting or your publishing plan, the NextGen Book Publishers team is happy to work through the numbers with you."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Book marketing and PR services",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
+  {
+    "slug": "amazon-kdp-vs-ingramspark-2026",
+    "title": "Amazon KDP vs IngramSpark: Which Should Authors Choose in 2026?",
+    "keyword": "amazon kdp vs ingramspark",
+    "description": "Amazon KDP vs IngramSpark compared for 2026: royalties, bookstore access, hardcovers, ISBN rules and when using both platforms makes sense for authors.",
+    "date": "2026-12-15",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Amazon KDP vs IngramSpark decision confuses many authors because the two services look similar and do different jobs. Both print books on demand, both are free to set up in 2026, and both can sell your paperback online. The difference is where the sale happens and how much of the price you keep. December 2026 comparisons from Self Publishing Agency, Revise and Bookbird, all working from KDP help pages and the IngramSpark 2026 rate card, reach the same conclusion. KDP pays more per copy on Amazon. IngramSpark reaches bookstores and libraries. Many authors use both, carefully."
+        ]
+      },
+      {
+        "heading": "The short answer on Amazon KDP vs IngramSpark",
+        "paragraphs": [
+          "Choose KDP only if most of your sales will come from Amazon and you want the simplest setup with the highest royalty per copy. That describes many first books, series fiction and authors who market mainly online.",
+          "Add IngramSpark if you plan signings, library events or local bookstore placement, or if you want a hardcover with a dust jacket. Bookstores order through Ingram, so being in that catalogue matters when a shop or library wants your book.",
+          "Use both if you want Amazon royalties and wider reach. That setup works only if you own your ISBN and leave KDP Expanded Distribution switched off, so the two systems do not clash over the same edition."
+        ]
+      },
+      {
+        "heading": "How royalties compare",
+        "paragraphs": [
+          "KDP pays 60 percent of list price for paperbacks priced at 9.99 dollars and above on Amazon.com, minus printing cost. Below that price the rate is 50 percent. IngramSpark pays list price minus the wholesale discount you set, which ranges from 40 to 55 percent in the US, minus printing cost and a small distribution fee.",
+          "A worked example shows the gap. On a 300 page paperback listed at 14.99 dollars, recent comparisons put the KDP royalty at roughly 4.39 to 4.99 dollars per Amazon sale, depending on trim and paper. The same book through IngramSpark earns about 3.00 dollars at a 40 percent discount and well under 1.50 dollars at the 55 percent discount bookstores expect. Exact figures move with page count, trim size and printing location, so run your own book through both calculators before you set a price.",
+          "The lesson is not that IngramSpark is poor value. The bookstore discount is how shops make their margin. You earn less per copy in exchange for access to shelves and library catalogues that Amazon alone does not reach."
+        ]
+      },
+      {
+        "heading": "Distribution, returns and hardcovers",
+        "paragraphs": [
+          "KDP Expanded Distribution can place a paperback beyond Amazon at a 40 percent royalty, with no control over discount or returns. It is simple, and for some authors it is enough. IngramSpark gives you control. You choose the discount, decide whether returns are allowed, and appear in a network the company describes as more than 45,000 retailers, libraries, universities and educators.",
+          "Returns deserve honest thought. Bookstore friendly settings, usually a 55 percent discount with returns allowed, earn the least per copy and carry the risk of returned stock being charged back. Many independent authors start with a lower discount and no returns, then adjust if a real bookstore opportunity appears.",
+          "Format is the other clear difference. KDP hardcovers are case laminate, with artwork printed onto the board. IngramSpark offers dust jacket and cloth hardcovers, which matter for gift books, illustrated titles and authors who want a premium edition for events."
+        ]
+      },
+      {
+        "heading": "ISBN rules and setup costs",
+        "paragraphs": [
+          "Setup is free on both platforms in 2026. IngramSpark removed its setup and revision fees, with free setup confirmed in its 2026 rate card. That removes an old argument against using it.",
+          "The ISBN rule is the one to get right. If you use a free KDP ISBN, that edition belongs to KDP and cannot simply move elsewhere. To publish the same edition through both KDP and IngramSpark, buy and own your ISBN, use it on both platforms, and keep KDP Expanded Distribution off. Our guide to getting an ISBN for your book explains ownership in plain terms.",
+          "Ebooks are a separate decision. KDP pays 70 percent on ebooks priced from 2.99 to 12.99 dollars, minus a delivery fee, and KDP Select adds exclusivity terms that some authors love and others avoid. Decide the ebook route on its own merits rather than bundling it with print."
+        ]
+      },
+      {
+        "heading": "Payment timing and pricing strategy",
+        "paragraphs": [
+          "KDP pays monthly, about 60 days after the end of the month in which the sale was reported. IngramSpark pays about 90 days after the end of the month in which the book shipped. Neither is fast, so plan launch cash flow around that gap.",
+          "Price with the thinnest channel in mind. If a bookstore sale at a 55 percent discount leaves you almost nothing, your list price is too low for that channel, however healthy the Amazon royalty looks. Check printing cost first, then set a price that survives every route you plan to use. Our breakdown of KDP royalties explained walks through the Amazon side step by step.",
+          "There is no single winner in the Amazon KDP vs IngramSpark choice, only the right setup for how you will actually sell. Start where your readers are, add wider distribution when you have a plan to use it, and keep your ISBN and pricing decisions in your own hands. If you would like help choosing, formatting or publishing across both platforms, the NextGen Book Publishers team is happy to work through the numbers with you."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "How to get an ISBN for your book",
+        "href": "/blog/how-to-get-an-isbn-for-your-book"
+      },
+      {
+        "label": "KDP royalties explained",
+        "href": "/blog/kdp-royalties-explained-2026"
+      }
+    ]
+  },
 ];
