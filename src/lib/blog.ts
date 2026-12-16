@@ -2285,4 +2285,114 @@ export const posts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "how-much-does-it-cost-to-publish-a-childrens-book",
+    "title": "How Much Does It Cost to Publish a Children's Book in 2026?",
+    "keyword": "how much does it cost to publish a children's book",
+    "description": "A clear 2026 breakdown of illustration, editing, layout, ISBN and printing costs for picture books, board books and early readers in the USA and UK.",
+    "date": "2026-12-16",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "If you are asking how much does it cost to publish a children's book, the honest answer is that the story is rarely the expensive part. The pictures are. A short picture book may have only a few hundred words, yet it still needs a cover, a full set of illustrations, careful layout, editing, an ISBN if you want one, proof copies and some marketing. That is why two authors with similar manuscripts can receive very different quotes.",
+          "Recent 2026 guidance gives a useful range. Scholars.direct, checked in November 2026, put a professional picture book at about $3,500 to $12,000 all in, with illustration commonly $2,000 to $5,000 or more and a single ISBN at $125 or $295 for a block of 10 in the United States. Spines, in early December 2026, gave $2,500 to $14,000 for a self-published 32 page picture book, again noting illustration makes up most of the spend, while traditional publishing normally costs the author $0 upfront. Xpress Publisher put a picture book at $4,000 to $10,000 in total."
+        ]
+      },
+      {
+        "heading": "How much does it cost to publish a children's book, step by step",
+        "paragraphs": [
+          "Illustration is usually the largest line. A 32 page picture book often needs around 12 to 16 full spreads, plus a cover and spot art. A new illustrator in a simple style may cost far less than an experienced illustrator with a detailed approach. Character consistency matters. Young readers notice when a character changes face or clothing from page to page, and parents notice even faster. Before you book anyone, agree the number of illustrations, size, file format, revision rounds, deadlines and who owns or licenses the final art.",
+          "Editing is not just spell checking. A good children's editor looks at age fit, read aloud rhythm, repetition, page turns and whether each spread earns its place. Picture book text must leave room for the pictures to tell part of the story. Editing may look modest beside illustration, but it can save you paying to illustrate scenes that later need to be cut.",
+          "Layout and cover design turn story and art into a printable book. The designer sets trim size, margins, bleed, text placement and page order, then prepares print ready files. Text too close to the spine, images without enough bleed, or low resolution art can cause printing problems or a homemade look. A strong cover must also read clearly as a small thumbnail online and feel warm in a parent's hand.",
+          "An ISBN identifies your edition in bookshops, libraries and online stores. In the United States, many authors buy a block if they plan a series, because paperback, hardcover and ebook editions may each need their own ISBN. In the UK, check current UK ISBN agency pricing before budgeting. Some platforms supply a free ISBN, but it may list that platform as publisher and limit use elsewhere. For a series, owning your ISBNs usually gives cleaner control.",
+          "Proof copies are risky to skip. Order a physical proof and check colour, margins, page order and readability under normal light. Screens flatter colours, while print can look darker and muddy if files are not prepared well. Budget for one or two proof rounds, plus postage.",
+          "Marketing is the cost many authors leave too late. You need a clear description, good categories and keywords, review copies, a simple author page and a plan for schools, libraries or parent groups. Paid adverts help only once cover, price and reviews are strong."
+        ]
+      },
+      {
+        "heading": "Board books, picture books and early readers cost differently",
+        "paragraphs": [
+          "A board book is short and sturdy, made for babies and toddlers. Thick pages and rounded corners can make printing more specialised, and print on demand options are often more limited than for paperbacks, so check availability early.",
+          "A picture book is the classic 32 page format for ages roughly three to eight. It carries the highest illustration cost per word because almost every spread is visual. Hardcover editions look lovely as gifts, but they cost more to print and ship, so your price and royalty need care.",
+          "An early reader for ages six to nine usually has more words and fewer illustrations. Black and white spot art keeps costs lower than full colour spreads, while editing matters more because sentence length and vocabulary must suit new readers. Early readers are often cheaper to produce than picture books, despite longer manuscripts.",
+          "Printing route also changes the maths. With Amazon KDP there is no upfront publishing fee, and printing costs are deducted when a copy sells. For KDP paperbacks, the royalty context is commonly described as 60 percent of list price minus printing costs, so your trim size, page count and colour choice directly affect what you earn per copy. Full colour picture books have higher printing costs than black and white interiors, which is why pricing needs to be tested before you publish, not after."
+        ]
+      },
+      {
+        "heading": "Where not to cut corners",
+        "paragraphs": [
+          "Do not cut corners on illustration consistency, editing or print files. Those three decide whether the book feels professional. You can save money in smarter ways. Choose a simpler art style that suits the story, limit the number of locations and characters, write tight text that needs fewer spreads, and plan a series look from the start so later books are faster to produce. You can also stage your spending. Get the manuscript edited before illustration, approve rough sketches before final colour, and proof before ordering a large print run.",
+          "If you are comparing routes, our guide on how to publish a children's book at /blog/how-to-publish-a-childrens-book walks through the process in order, and /blog/kdp-royalties-explained-2026 explains how royalties and printing costs affect what you keep from each sale.",
+          "A realistic plan starts with your format, page count and art style, then builds the budget around them. If you would like help shaping that plan, contact NextGen Book Publishers through the website or visit the pricing page to see the current publishing options and talk through which route fits your book, your timeline and your budget."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "How to publish a children's book",
+        "href": "/blog/how-to-publish-a-childrens-book"
+      },
+      {
+        "label": "KDP royalties explained",
+        "href": "/blog/kdp-royalties-explained-2026"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-publish-a-cookbook",
+    "title": "How to Publish a Cookbook in 2026: A Practical Guide for Home Cooks and Chefs",
+    "keyword": "how to publish a cookbook",
+    "description": "Learn how to publish a cookbook in 2026, from concept and recipe testing to photography, design, KDP and IngramSpark, pricing and marketing in the USA and UK.",
+    "date": "2026-12-16",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "If you are researching how to publish a cookbook, you have probably already got the hardest asset in hand: recipes people actually ask you for. Turning those recipes into a book that sells is a different job. A cookbook has to work in a busy kitchen, look appetising on a phone screen, print cleanly in colour, and still leave you a sensible margin after printing costs. That balance is where many first cookbooks struggle, and it is also where a clear plan helps most.",
+          "Budgets vary widely. Chapter.pub, in 2026 guidance, put total cost at under $100 to $5,000 or more, with most authors spending $500 to $2,000, and 50 to 80 recipes as a typical first book. Margo Moments gave tiers of $300 to $1,500 for do it yourself, $3,000 to $10,000 mid range, and $15,000 or more premium. Photography, design, editing, and how much you do yourself explain most of the gap."
+        ]
+      },
+      {
+        "heading": "How to publish a cookbook, step by step",
+        "paragraphs": [
+          "Start with a sharp concept. A book for everyone often appeals to no one. A book for busy parents needing 30 minute dinners, for sourdough bakers, or for cooks who love one region has a clear reader and promise. Write that promise in one sentence and test every recipe against it.",
+          "Next, decide the shape. How many recipes, how will chapters run, and will each recipe have a photo? Fewer, well tested recipes will outsell a larger collection that feels rushed.",
+          "Recipe testing is the stage readers never see but always feel. Test each recipe exactly as written, ideally more than once, and ask another cook to follow it without help. Check quantities, pan sizes, temperatures, timings, servings, and method order. Decide early on metric, imperial, or both for USA and UK readers. Small errors damage trust fast, because readers find them while dinner is on the stove.",
+          "Editing matters too. An editor checks consistency in ingredient names and style, and whether headnotes add warmth without slowing the cook. Personal notes help sell the book, but methods should stay clear and scannable.",
+          "Photography often decides whether someone picks the book up. Natural light, simple props, and food that looks like the finished dish beat over styled images no home cook could repeat. You do not need a photo for every recipe, but the cover and hero recipes must look strong as online thumbnails. If you hire a photographer, agree the shot list, image count, file sizes, usage rights, and whether styling and ingredients are included.",
+          "Design pulls it together. Cookbook layout is demanding because each spread balances title, headnote, ingredients, method, timing, servings, and often a photo. Chapter.pub put a layout designer at $1,500 to $4,000, reflecting that complexity. A good designer sets trim, margins, bleed, readable type, and a system for tips and substitutions. BookSpace has highlighted colour print on demand and the 8.5 x 11 inch trim as a practical cookbook example, giving recipes room while printing one copy at a time. Always order a physical proof and check colour, margins, and spine clearance."
+        ]
+      },
+      {
+        "heading": "KDP, IngramSpark, pricing and marketing",
+        "paragraphs": [
+          "For distribution, many authors compare Amazon KDP with IngramSpark. KDP suits selling on Amazon, with no upfront publishing fee and printing costs deducted per sale. IngramSpark suits authors wanting wider bookshop and library reach through Ingram, who accept its setup, file rules, and wholesale discount choices. Some authors use both, carefully avoiding duplicate listings.",
+          "An ISBN identifies your edition for bookshops and libraries. Margo Moments listed $125 for a single ISBN or $295 for ten in the United States. Each format may need its own, so a block can suit a series. In the UK, check current agency pricing. Free platform ISBNs may list the platform as publisher and limit where the edition can be sold.",
+          "Pricing needs honest maths. Colour, larger trim, and more pages all raise printing cost. Work backwards from a realistic retail price, subtract printing, retailer discount, and platform share, and check what remains per copy. If margin is tiny, adjust trim, pages, photos, or price before launch. Hardcover suits gift buyers, paperback suits daily kitchen use.",
+          "Marketing should start during testing. Share the process, ask followers which dishes they want, build an email list, and line up early readers to cook and review honestly. Food bloggers, local shops, cookery teachers, and niche podcasts can reach the right readers more cheaply than broad adverts. Match your description, categories, and keywords to the exact promise of the book.",
+          "If you want the wider process in order, read our guide on how to self publish a book on Amazon, and for budgeting, see how much does it cost to self publish a book before you commit to photography or design.",
+          "A cookbook succeeds when the concept is clear, recipes work first time, photos make people hungry, and the printed book feels worth its price. If you would like help, contact NextGen Book Publishers through the website to talk through your recipes, timeline, and route."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "How to self publish a book on Amazon",
+        "href": "/blog/how-to-self-publish-a-book-on-amazon"
+      },
+      {
+        "label": "How much does it cost to self publish a book",
+        "href": "/blog/how-much-does-it-cost-to-self-publish-a-book"
+      }
+    ]
+  },
 ];
