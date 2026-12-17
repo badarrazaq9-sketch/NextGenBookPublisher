@@ -6,10 +6,16 @@ import {
   insertLeadWithSource,
   resolveSourceInfo,
 } from "@/lib/source-tracking";
+import { guardPublicApi, honeypotResponse } from "@/lib/security";
 
 export async function POST(request: Request) {
+  const guard = guardPublicApi(request, "contact", 5);
+  if (guard) return guard;
   try {
     const body = await request.json();
+
+    const trap = honeypotResponse(body, "contact", request);
+    if (trap) return trap;
     const { name, email, phone, service, message } = body;
 
     if (!name || !email || !message) {
