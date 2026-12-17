@@ -33,6 +33,7 @@ const TYPE_LABELS: Record<string, string> = {
   Questionnaire: "Questionnaire",
   Booking: "Booking",
   Popup: "Popup",
+  Security: "Security alert",
 };
 
 // Time in the user's local clock (Pakistan) — the phone ping reads e.g. 21:05.
@@ -60,7 +61,10 @@ export async function sendLeadNotification(
 
   try {
     const typeLabel = TYPE_LABELS[lead.type] ?? lead.type;
-    const title = `New lead — ${lead.brand}`;
+    const title =
+      lead.type === "Security"
+        ? `Security alert — ${lead.brand}`
+        : `New lead — ${lead.brand}`;
     const body = `${typeLabel} — ${pkTime()}`;
 
     const controller = new AbortController();
