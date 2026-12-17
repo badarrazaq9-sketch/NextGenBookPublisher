@@ -2395,4 +2395,157 @@ export const posts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "how-to-publish-a-poetry-book",
+    "title": "How to Publish a Poetry Book: A Practical Guide for First Collections",
+    "keyword": "how to publish a poetry book",
+    "description": "Learn how to publish a poetry book, from ordering your collection and protecting line breaks to ISBN choices, KDP pricing, proofs and launch.",
+    "date": "2026-12-17",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "If you are working out how to publish a poetry book, the good news is that poetry suits self publishing rather well. Collections are usually shorter than novels, print costs can stay modest, and readers often find poets through readings, journals and word of mouth. The challenge is making a slim book feel deliberate, not rushed into print, through careful ordering, editing, typesetting and a sensible choice between KDP, IngramSpark, or both."
+        ]
+      },
+      {
+        "heading": "Start with how to publish a poetry book that reads as a collection",
+        "paragraphs": [
+          "Before platforms, decide what the book is. A pile of good poems is not quite the same as a collection. Look for threads that connect them, whether place, family, grief, humour, faith, work or a season of life. Then arrange the poems so the reader feels movement. Strong opening and closing poems matter, but so does the middle, where energy can dip if similar pieces sit together.",
+          "Columbia Publication, in guidance from October 2026, suggests many collections contain 48 to 80 poems, run to roughly 48 to 96 pages, and divide into three or four sections. Treat that as a useful shape, not a rule. A tight pamphlet can be exactly right, while a longer book must earn its length. Read the sequence aloud and move poems around. Notice repeated images, clashing titles, and pieces that only worked in a journal because of the company they kept there.",
+          "Check rights for poems published before. Journals, anthologies, competitions and websites may set terms on republication, credit lines or waiting periods. Keep a spreadsheet with poem title, first publication, date and any acknowledgement wording required. It is far easier to sort early than after design."
+        ]
+      },
+      {
+        "heading": "Edit for the page, not only for the ear",
+        "paragraphs": [
+          "Poetry editing is delicate because voice matters as much as correctness. Still, a fresh editor can spot unclear references, accidental repetition, punctuation that fights the rhythm, and line breaks that confuse rather than deepen. Ask whether each poem earns its place in this book, in this order. Cutting a favourite can hurt, yet a leaner collection often feels braver.",
+          "Mind titles, dedications and notes. Explain a reference only when the poem truly needs it. A short acknowledgements page can credit journals, mentors and early readers warmly. If your poems use dialect, another language or unusual spacing, tell your editor and designer at the start so those choices are protected rather than corrected away."
+        ]
+      },
+      {
+        "heading": "Typesetting and cover design need a poet's eye",
+        "paragraphs": [
+          "Typesetting is where many poetry books quietly succeed or fail. Columbia Publication notes that typesetting must preserve line breaks, which sounds obvious until a long line wraps awkwardly or a stanza splits across pages without care. Check contents pages, page numbers and whether each poem starts where you intended. One poem per page or poems flowing on can both work, if the choice feels intentional.",
+          "Poetry covers are often typographic. Strong type, good spacing and one memorable image can suit the work better than a busy illustration. Poeta, updated on 5 November 2026, puts professional cover design broadly at $100 to $500 or more. Test the cover at thumbnail size, since many readers first see it small on a phone. Title and name should stay readable. Global Publishers House, in November 2026, notes a KDP paperback needs at least 24 pages, and 79 pages for spine text, so a slim collection may have a plain spine and the front cover must do its job well."
+        ]
+      },
+      {
+        "heading": "ISBN, KDP and IngramSpark choices",
+        "paragraphs": [
+          "An ISBN identifies a specific edition. Poeta notes KDP can provide a free ISBN, while buying your own costs about $125 for one or $295 for ten in the United States. A free ISBN suits many poets, but ties that edition to Amazon as publisher of record and cannot be reused elsewhere. Your own ISBN gives more control across editions or a small press identity. In the UK, check current Nielsen ISBN options rather than assuming United States pricing applies.",
+          "KDP is the simplest route to Amazon and print on demand. IngramSpark can help bookshops and libraries order through wholesale channels, though listing does not guarantee shelf space. Columbia Publication suggests KDP plus IngramSpark for bookstores and libraries, a balanced approach if you expect readings, local shop interest or library events. Keep trim size, page count, barcode and metadata consistent, and order proofs before announcing a date.",
+          "Copyright registration is optional, as copyright exists on creation, but some writers like the record. Poeta gives a United States range of $45 to $65."
+        ]
+      },
+      {
+        "heading": "Price the book with real print costs",
+        "paragraphs": [
+          "Poetry readers understand a short book still costs money to make. Price too low and you earn almost nothing. Too high and a first collection feels hard to risk. Poeta explains a black ink paperback up to 110 pages has a print cost of $2.30 in the United States, with KDP royalties at 60 percent at $9.99 or more and 50 percent below that, minus printing. Their example helps: a 64 page collection at $9.99 earns $3.69 per copy.",
+          "Do that maths before pricing. Consider page count, trim, paper, colour inside, and selling copies yourself at readings. Direct sales keep more margin, but you handle stock and payments. A price that works on Amazon, in a local bookshop and at a reading table is usually the sweet spot."
+        ]
+      },
+      {
+        "heading": "Proof carefully, then launch where poetry lives",
+        "paragraphs": [
+          "Always order a physical proof. Screens hide problems. Hold the book, check margins, feel the paper, view cover colour in daylight, and read every page with a pen nearby. Ask a trusted reader to check contents, acknowledgements, page numbers and journal credits. Small errors feel larger in poetry because the page holds so much white space.",
+          "Choose categories and keywords real readers might search, such as contemporary poetry, love poems, grief poetry or nature poetry, but stay accurate. Misleading categories bring the wrong readers and disappointed reviews.",
+          "For launch, go where poetry already happens: readings, libraries, bookshops, festivals, podcasts and newsletters. Share one poem well rather than posting the cover again and again. Read a short piece on video and invite readers onto your mailing list. Poetry often sells slowly and steadily, so keep showing up after launch week.",
+          "If you would like support with editing, design, formatting or publishing itself, NextGen Book Publishers can help turn your manuscript into a book you are proud to hand to a reader. Respect the white space, check the proof, and give your work its deserved finish."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "How much does it cost to self publish a book",
+        "href": "/blog/how-much-does-it-cost-to-self-publish-a-book"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-self-publish-a-romance-novel",
+    "title": "How to Self Publish a Romance Novel That Readers Finish and Review",
+    "keyword": "how to self publish a romance novel",
+    "description": "Learn how to self publish a romance novel, from editing and cover design to KDP pricing, Kindle Unlimited decisions, series planning and launch.",
+    "date": "2026-12-17",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to self publish a romance novel means learning a genre with its own economics. Romance readers read fast, buy in series, and forgive a great deal except a book that breaks its promises. A slow release schedule, a cover that signals the wrong subgenre, or a price that fights the market can sink a good story. The good news is that the route is well mapped, and authors who plan for series readers from the start give themselves a real advantage."
+        ]
+      },
+      {
+        "heading": "Start with how to self publish a romance novel as a series",
+        "paragraphs": [
+          "Before platforms and pricing, decide what kind of romance you are writing and who it is for. Contemporary, historical, paranormal, romantic suspense and dark romance each have readers with clear expectations about tone, heat level, tropes and endings. Read the current bestsellers in your corner of the genre and note the covers, blurbs, lengths and prices. You are not copying anyone. You are learning the language your readers shop in.",
+          "Series thinking matters more in romance than almost anywhere else. Finxter, analysing indie romance data checked on 2 November 2026, reports that around 76 to 77 percent of Top 100 romance titles sit inside a series, and that a Book 1 reader can be worth several times the first purchase across five books. Even if you publish one novel first, write it so a second book has somewhere to go, and end with a reason to continue."
+        ]
+      },
+      {
+        "heading": "Edit for pace, promise and payoff",
+        "paragraphs": [
+          "Romance editing is about more than clean sentences. The central relationship needs a believable arc, the turning points need to land, and the ending must pay off what the blurb promised. A developmental editor looks at structure, pacing and character arcs. A copy editor handles sentences, grammar and consistency. A proofread catches what remains.",
+          "Margo Moments, in a guide updated in November 2026, puts typical costs for a 70,000 word romance at about $1,000 to $3,500 for a developmental edit, $700 to $2,000 for copy editing, and $300 to $800 for proofreading. Not every author needs all three on every book. Many use beta readers who know the subgenre, then pay for the edit their manuscript needs most. What you cannot skip is fresh eyes that understand romance readers."
+        ]
+      },
+      {
+        "heading": "Your cover is your shop window",
+        "paragraphs": [
+          "Romance covers are genre signals first and art second. Typography, imagery and colour tell a browsing reader in one second whether your book is sweet small town, steamy billionaire, or dark and dangerous. If the signal is wrong, the right readers scroll past and the wrong readers leave disappointed reviews.",
+          "Margo Moments puts premade covers at about $50 to $250 and custom covers at $300 to $1,000 or more, depending on the designer and whether illustration is involved. Whatever you spend, test the cover at thumbnail size. Title and author name should stay readable on a phone, and the mood should match the books yours will sit beside."
+        ]
+      },
+      {
+        "heading": "KDP, Kindle Unlimited, or wide",
+        "paragraphs": [
+          "Amazon KDP is where most self published romance sells, and publishing there costs nothing upfront. You upload a formatted ebook, paperback or hardcover, set your price and categories, and the book can be live within days.",
+          "The big decision is Kindle Unlimited, through KDP Select. Enrolling means your ebook is exclusive to Amazon for each 90 day term, and in return subscribers can read it as part of their subscription while you earn from pages read. Margo Moments notes that Kindle Unlimited is strong for romance, especially for debut authors and series released quickly, because subscribers binge. Finxter reports Kindle share varying sharply by subgenre in October 2026, from around 71 percent in dark romance to roughly 38 to 39 percent in historical and romantasy, which is why the right answer depends on your corner of the genre.",
+          "Publishing wide means selling on Kobo, Apple Books, Barnes and Noble and Google Play as well, and keeping control of your own store. Wide suits authors with readers on those platforms or a long game in libraries. Paperbacks can be sold anywhere either way. Decide per series, review after a term, and do not drift into exclusivity by accident."
+        ]
+      },
+      {
+        "heading": "Pricing that fits the genre",
+        "paragraphs": [
+          "Price is a signal as much as a number. Margo Moments puts common self published romance ebook prices at $0.99 to $2.99 for novellas and $2.99 to $4.99 for full length debut novels, with paperbacks often landing between $12.99 and $17.99 depending on length and trim size.",
+          "Royalty bands matter here. LitMemo, checking KDP terms in December 2026, reports the 70 percent ebook royalty option applying to list prices from $2.99 to $12.99 on Amazon.com since 7 July 2026, with 35 percent outside that band, and paperback royalties of 50 percent up to $9.98 and 60 percent from $9.99, minus printing costs. Many romance authors price Book 1 low or free to pull readers into a series, then price later books at full value. That only works if the later books exist, which brings us back to series planning."
+        ]
+      },
+      {
+        "heading": "Launch with readers, not hope",
+        "paragraphs": [
+          "Advance review copies, a small launch team, a newsletter you actually write to, and a back matter page that points to the next book all matter more than one launch day post. Romance readers discover through recommendations, series pages and also bought lists. Give them a clean path from the last page of Book 1 to the first page of Book 2, and keep release dates you can meet.",
+          "Budget honestly. Margo Moments puts a careful self publishing budget for a romance novel at roughly $500 to $3,000, covering a copy edit, a premade or modest custom cover, formatting tools and a small launch budget. Spend where readers notice: editing, cover and a blurb that sells the tropes clearly."
+        ]
+      },
+      {
+        "heading": "Publishing your romance novel with NextGen",
+        "paragraphs": [
+          "NextGen Book Publishers helps romance authors across the USA and UK with editing, cover design, typesetting, publishing and distribution, so your series reaches readers looking its best. If you are planning a first novel or relaunching a backlist, talk to us about the route that fits your subgenre, your budget and your release pace. No invented promises, just honest help from manuscript to market."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book marketing and PR",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
 ];
