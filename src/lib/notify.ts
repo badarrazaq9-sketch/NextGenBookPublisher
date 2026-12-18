@@ -2,8 +2,10 @@
 //
 // Uses NTFY_TOPIC from env (a secret topic the user subscribes to in the
 // free ntfy app on their phone). No account, no server, no webhook setup.
-// When the var is not set, notifications are skipped silently — the form
-// flow never depends on ntfy. This helper NEVER throws: every failure is
+// When the var is not set or is invalid, notifications are skipped with a
+// console.warn (never logging the value) so a missing topic is visible in
+// server logs instead of failing silently — the form flow never depends on
+// ntfy. This helper NEVER throws: every failure is
 // logged and swallowed, so an ntfy outage can never break a lead submission.
 //
 // PRIVACY RULE (user, Dec 9): the ntfy message carries ONLY the brand,
@@ -51,11 +53,18 @@ export async function sendLeadNotification(
 ): Promise<void> {
   const topic = process.env.NTFY_TOPIC;
 
-  // Not configured yet — skip silently.
+  // Not configured yet — warn (without logging any value) so the missing
+  // topic shows up in server logs instead of skipping silently.
   if (!topic) {
+    console.warn(
+      "ntfy notification skipped: NTFY_TOPIC is not set in the environment"
+    );
     return;
   }
   if (!/^[A-Za-z0-9_-]+$/.test(topic)) {
+    console.warn(
+      "ntfy notification skipped: NTFY_TOPIC is set but invalid (allowed characters: letters, digits, underscore, hyphen)"
+    );
     return;
   }
 
