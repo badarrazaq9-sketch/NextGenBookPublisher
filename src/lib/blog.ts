@@ -2631,4 +2631,146 @@ export const posts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "how-to-publish-a-self-help-book",
+    "title": "How to Publish a Self-Help Book: Routes, Real Costs and a January Launch Plan",
+    "keyword": "how to publish a self-help book",
+    "description": "How to publish a self-help book explained, from structure and editing to cover, ISBN, distribution costs and timing a launch readers actually notice.",
+    "date": "2026-12-19",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to publish a self-help book starts with a promise. Readers buy self-help to change something specific, their habits, their money, their health, their relationships, their focus at work. A book that promises a clear transformation and delivers a practical plan can sell for years, especially around January when resolutions send readers looking for exactly that help. A loose collection of tips, however warm, usually disappears.",
+          "You have two broad routes. Traditional publishing means a publisher funds production, controls the title, cover and date, and pays you a small share of each sale. Self-publishing means you fund production, keep control, and keep a far larger share. This guide walks through structure, editing, design, distribution and real costs so you can choose with your eyes open."
+        ]
+      },
+      {
+        "heading": "Start with the problem, the promise and the plan",
+        "paragraphs": [
+          "Strong self-help books follow a shape readers recognise. Name the problem honestly, explain where it comes from, offer one clear insight that reframes it, then give a step by step plan with exercises, examples and a way to track progress. Chapters that end with a small action beat chapters that end with inspiration alone, because readers recommend books that changed their behaviour, not books that merely made them feel understood.",
+          "Define your reader before you write another chapter. A book for new managers who dread difficult conversations is a different book from one for founders who cannot switch off. Narrow sounds risky and is usually the opposite. Narrow books get clearer covers, sharper subtitles, better reviews and stronger word of mouth in the exact community that needs them.",
+          "Your title and subtitle carry much of the selling. The title can be memorable, but the subtitle should state the transformation and the reader plainly, because that is what a stranger sees in a search result or a thumbnail listing."
+        ]
+      },
+      {
+        "heading": "Editing is where self-help books earn trust",
+        "paragraphs": [
+          "Self-help readers forgive a plain cover faster than sloppy thinking. Edit in stages. Self-edit first for structure and repetition. Then hire a developmental editor to test whether the argument holds, whether chapters earn their place, and whether exercises actually work. Then a copyeditor for grammar, consistency and clarity, and finally a proofread once the book is formatted.",
+          "Published 2026 guides put real numbers on this. One self-help publishing guide, drawing on the Editorial Freelancers Association rate chart, budgets roughly four to five cents per word for developmental editing and three to four cents per word for copyediting. For an eighty thousand word book, that is real money, and it is usually the largest line in the budget. Shorter, tighter self-help books cost less to edit and often read better, which is another reason to cut ruthlessly.",
+          "Be careful with health, money and relationship claims. Advice that touches medical conditions, mental health or personal finance needs responsible wording, clear limits and, where appropriate, a disclaimer. Honest claims protect readers and protect you."
+        ]
+      },
+      {
+        "heading": "What it really costs to publish",
+        "paragraphs": [
+          "Uploading a book is free on the major platforms. Getting it ready is where money goes. The same self-help guide, citing the Reedsy 2026 cost guide, puts total self-publishing costs typically between $2,940 and $5,660 for a professional package, with editing for an eighty thousand word book at $2,160 to $5,040, cover design at $630 to $1,200, interior formatting at $475 to $1,275, and a single ISBN at about $125 through Bowker in the United States. A bare bones do it yourself route can cost $500 to $1,000, and a high end launch with premium design and publicity can pass $8,000.",
+          "A second 2026 guide, updated in October 2026 and also drawing on Reedsy quote data and the Editorial Freelancers Association, puts a professionally prepared book at about $3,500 to $5,400 once cover, editing, proofreading and your own ISBNs are included, with a free tools route under $150. The lesson is consistent. The platform is not the cost. The preparation is the cost, and preparation is what separates a book that looks published from a book that looks uploaded.",
+          "Plan for proof copies too. Order a printed proof, read it on paper, check the cover spine, margins, page numbers and exercise layouts, and fix what you find before launch. Skipping the proof is the most common avoidable embarrassment in self-publishing."
+        ]
+      },
+      {
+        "heading": "Cover, interior and metadata that sell the transformation",
+        "paragraphs": [
+          "Self-help covers need bold, readable type and one clear idea that survives being shrunk to a thumbnail. Readers should grasp the topic and the promise in two seconds. Interior design matters more than authors expect, because exercises, checklists, tables and chapter summaries are part of the product. Clean layouts with breathing room make a plan feel doable.",
+          "Metadata is your quiet salesperson. Lock your title, subtitle, description, categories and keywords before launch, and write the description around the reader problem and the outcome, not around your biography. Buy your own ISBNs if you want your imprint named as publisher and the freedom to move printers later. A free platform ISBN is fine for a first test, but it ties that edition to that platform."
+        ]
+      },
+      {
+        "heading": "Distribution and timing",
+        "paragraphs": [
+          "Most self-help authors launch ebook and paperback through Amazon KDP for reach, then add IngramSpark or a similar distributor for bookshops, libraries and wider retail. Ebook pricing commonly sits where the seventy percent royalty band applies, while paperback pricing must leave room for printing costs and retailer discounts. Run the numbers for each format before you set a price, not after.",
+          "Timing is a genuine advantage in this genre. January is resolution season, and September brings a second wave of fresh start energy. Publishing a few weeks before those moments, with reviews gathered from advance readers and a simple launch plan, gives your book its best chance to be found while demand is warm. A workbook, journal or course companion can follow once readers ask for one, rather than launching everything at once.",
+          "Marketing for self-help is mostly trust building. Advance readers in your niche, honest reviews, podcast and newsletter appearances, and useful free material that demonstrates the method all work better than shouting. One clear transformation, proven in public, sells the next copy."
+        ]
+      },
+      {
+        "heading": "The bottom line",
+        "paragraphs": [
+          "How to publish a self-help book well comes down to four decisions. Promise one clear transformation to one clear reader. Edit in stages and budget honestly, usually a few thousand dollars for a professional result. Design a cover and interior that make the plan feel doable, and set metadata that states the outcome plainly. Then distribute widely and time the launch for the moments readers are actively looking to change. Do that, and your book stands a real chance of helping readers long after resolution season ends."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book marketing and PR",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-publish-a-business-book",
+    "title": "How to Publish a Business Book: Routes, Real Costs and Keeping Your Rights",
+    "keyword": "how to publish a business book",
+    "description": "How to publish a business book explained, from positioning and editing to cover, ISBN, distribution, real costs and the rights that matter.",
+    "date": "2026-12-19",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to publish a business book starts with a decision most authors skip: what is the book for? A business book can win speaking invitations, support consulting fees, open doors with clients, or simply sell copies. Each goal changes the title, the cover, the price, and the route to market. A book written to impress a boardroom looks different from a book written to top an Amazon category, and both can work when the goal is clear from the start.",
+          "You have three broad routes. Traditional publishing means a publisher funds production, controls the title, cover, price and date, and pays you a share of each sale. Self-publishing means you fund production, keep control, and keep a far larger share. Full-service publishing support sits between them, where a team handles editing, design and distribution while you keep your rights. This guide walks through positioning, editing, design, distribution and real costs so you can choose with your eyes open."
+        ]
+      },
+      {
+        "heading": "Position the book before you polish it",
+        "paragraphs": [
+          "Business readers buy outcomes. Your subtitle should state who the book helps and what changes for them, in plain words a busy manager understands in three seconds. Clever titles are fine when the subtitle does the explaining. Vague titles with vague subtitles are how good manuscripts become invisible books.",
+          "Define the reader narrowly. A book for owners of service firms who want to stop doing every sales call themselves will find its people faster than a book for everyone in business. Narrow positioning sharpens the cover, the Amazon categories, the reviews and the word of mouth, and it makes speaking and podcast pitches far easier.",
+          "Length matters too. Many effective business books run between 40,000 and 60,000 words. Long enough to carry a real framework, short enough for a busy reader to finish and recommend. Padding a thin idea to look substantial usually hurts more than it helps."
+        ]
+      },
+      {
+        "heading": "Editing is where business books earn credibility",
+        "paragraphs": [
+          "Your readers judge your competence by your book. A developmental edit checks the structure, the order of ideas and whether each chapter earns its place. A copyedit fixes grammar, consistency and clarity line by line. A proofread catches the last errors before print. Skipping these stages to save money is the most common reason a business book undermines the authority it was meant to build.",
+          "Published 2026 cost guides give a sense of scale. AVELaunch puts a professional book at $2,800 to $7,600 on a do-it-yourself path where you hire and manage freelancers yourself, and $9,300 to $36,500 when working with freelancers more fully, with the spread driven by editing depth, design, distribution and launch support. The same guide cites Reedsy analysis putting comprehensive self-publishing setups at $2,940 to $5,660. Those are market figures from other firms, not a quote, and your manuscript length and condition move the number a lot."
+        ]
+      },
+      {
+        "heading": "Cover, interior and the details readers notice",
+        "paragraphs": [
+          "Business book covers are judged at thumbnail size. Strong type, a clear title hierarchy and one confident visual idea beat busy artwork every time. The back cover should carry the outcome, a short author line with real credentials, and praise only if it is genuine. Never invent endorsements. In business circles, one fabricated quote can end the credibility the book was built to create.",
+          "Inside, a clean 6 by 9 inch print interior is the common business standard, with a matching ebook edition. Diagrams and frameworks should be redrawn properly rather than pasted from slides, because readers photograph good frameworks and share them. That sharing is free marketing, and it only happens when the page looks sharp.",
+          "Register your own ISBNs if you want full control of the publisher record, and keep retailer accounts in your own name wherever possible. These details sound dull and decide who controls your book for years."
+        ]
+      },
+      {
+        "heading": "Distribution and the rights business authors care about",
+        "paragraphs": [
+          "Amazon KDP reaches most online buyers and is usually the first channel. IngramSpark adds bookshop and library ordering, which matters if speaking venues, companies or bulk buyers order through normal trade channels. Audio can follow once the print and ebook editions are stable, especially if your audience listens while travelling.",
+          "Rights deserve a hard look before signing anything. Business authors often want to sell bulk copies to companies directly, reuse chapters in courses and talks, and set their own price for events. Traditional contracts can restrict all three and usually need the publisher agreement for bulk deals. Columbia Publication, in its October 2026 business book guide, notes traditional timelines of two to four years overall and print royalties around 7.5 to 15 percent, against full-service self-publishing in four to nine weeks with rights kept by the author. Read any contract for bulk sales, chapter reuse and pricing control before you sign, not after."
+        ]
+      },
+      {
+        "heading": "Launch like a business asset, not a lottery ticket",
+        "paragraphs": [
+          "A business book launch is a campaign, not a date. Line up podcast and newsletter appearances, give early readers a reason to review honestly, and make the book easy to buy in bulk for teams. Price with your goal in mind. A book meant to win consulting work can price for credibility, while a book meant to spread widely may price for volume.",
+          "Finally, keep the asset alive. Update examples, refresh the cover when it dates, and point every talk, profile and proposal at the book. Published well, a business book keeps introducing you to rooms you have not entered yet. If you want help with editing, design, distribution or launch, talk to our team and we will map the route that fits your goal and budget."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book marketing and PR",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
 ];
