@@ -2910,4 +2910,142 @@ export const posts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "how-to-publish-a-coloring-book",
+    "title": "How to Publish a Coloring Book on Amazon KDP in 2026",
+    "keyword": "how to publish a coloring book",
+    "description": "How to publish a coloring book on Amazon KDP, from niche and page count to print costs, pricing, proof copies and the mistakes that delay approval.",
+    "date": "2026-12-21",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to publish a coloring book is one of the gentler ways into self publishing, because the product is simple and print on demand removes the stock risk. Amazon prints a copy when a reader orders, deducts the print cost from your royalty, and you never hold boxes of books in a spare room. The catch is that simple does not mean careless. Coloring books live or die on niche choice, clean line art, correct file setup and a price that leaves a sensible royalty. Get those four things right and a small book can sell steadily to parents, teachers and adults who color to unwind.",
+          "January is a kind month for this category. Families look for screen free activities after the holidays, and adults start calm evening routines. A focused book that matches a clear search has a fair chance of being found."
+        ]
+      },
+      {
+        "heading": "Pick one buyer and one theme",
+        "paragraphs": [
+          "Start with the search a buyer would type. Coloring books for ages four to eight, bold and easy designs for adults, dinosaurs, flowers, animals or seasonal pictures each serve a different reader. A book that tries to please everyone usually pleases no one, because the cover and title cannot speak clearly to any of them.",
+          "Check the niche on Amazon before you draw a page. Look for several paperbacks with strong sales rank, including recent books from small publishers. That tells you demand exists and the door is not closed. Then match the page count and style buyers already expect, and make your book a little better rather than a little stranger."
+        ]
+      },
+      {
+        "heading": "How many pictures and what size",
+        "paragraphs": [
+          "Most coloring books use a large trim such as 8.5 by 11 inches, which gives pictures room and matches the size families expect. Thirty to fifty pictures is a practical first book. Print one picture per page with a blank back behind it, so markers do not bleed through and ruin the next design. Readers notice this detail and mention it in reviews.",
+          "File quality matters. Line art should be crisp at 300 DPI, with bold closed lines that are easy to color inside. Faint grey lines, broken outlines and muddy scanned art are the fastest route to poor reviews. If any image was made with AI tools, Amazon KDP asks you to disclose that when you publish, and you should answer honestly. You also need the rights to every picture, whether you drew it, commissioned it or licensed it for commercial use."
+        ]
+      },
+      {
+        "heading": "What it costs to publish",
+        "paragraphs": [
+          "Publishing on KDP itself is free. There is no fee to open an account, upload files or list a paperback, and Amazon can supply a free ISBN for the paperback edition. Your real costs are the art, cover design and any layout help you hire, plus proof copies you order to check the physical book.",
+          "Print cost is taken from each sale. Guides checked in late 2026 put a black ink large trim book of up to 110 pages at a flat $2.84 to print on Amazon.com. A fifty picture book printed one sided comes to about 104 pages, so it stays inside that flat band. At a $9.99 list price, the royalty works out at about $3.15 a copy, because KDP pays sixty percent at $9.99 and above on the United States store, and fifty percent at $9.98 or less. That one cent step is worth knowing before you price. A much thicker book costs more to print, so a hundred pictures one sided needs a higher price to earn the same royalty."
+        ]
+      },
+      {
+        "heading": "Build the files in the right order",
+        "paragraphs": [
+          "Settle trim size, margins and page count before final art, because changing size later means redoing every page. Build the interior as a single PDF at exact trim size, with title and copyright pages at the front and each design placed with safe margins. Build the cover as one wrap file covering back, spine and front, sized from the final page count. Spine text is only allowed once a book is thick enough, so a slim book should keep the spine plain.",
+          "Upload the interior and cover, then walk through the KDP previewer page by page. It flags images too close to the edge and other file problems. Fixing those warnings in the previewer is free. Fixing them after readers complain is not."
+        ]
+      },
+      {
+        "heading": "Order a proof and color a page",
+        "paragraphs": [
+          "Always order a physical proof before you promote the book. Check that lines are dark, pages are in order, the cover is centred and the paper feels right. Color one page with the markers or pencils your buyer will use. If ink bleeds through onto a design, your layout is wrong, however good it looked on screen.",
+          "Allow time for review as well. KDP review often takes a few days, and activity books can take longer. Build that wait into any launch date you announce, especially for seasonal books where missing the season means waiting a year."
+        ]
+      },
+      {
+        "heading": "Sell the book after it goes live",
+        "paragraphs": [
+          "Your title and subtitle should carry the words buyers search for, including the theme and the age or audience. Choose categories that match the book honestly and use the keyword fields for phrases your title does not already cover. A clear cover that reads at thumbnail size will outsell a busy cover every time.",
+          "If you would like help with art direction, layout, cover design or a full publishing route, contact NextGen Book Publishers through the website and tell us about your theme and timeline. We can help you turn a folder of designs into a book that prints cleanly and earns its place on the shelf."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book marketing and PR",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-publish-a-planner",
+    "title": "How to Publish a Planner on Amazon KDP Without Wasting Money",
+    "keyword": "how to publish a planner",
+    "description": "How to publish a planner on Amazon KDP, with low content rules, trim sizes, printing costs and royalty maths explained in plain language for new authors.",
+    "date": "2026-12-21",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to publish a planner is one of the simplest ways to put a first book on Amazon, and one of the easiest ways to waste money on the wrong size, colour and price. A planner is a low content book, which means Amazon applies special rules to it. Get those rules right and publishing is free, with each copy printed when a reader orders it. Get them wrong and the book can be rejected, or priced so low that every sale earns almost nothing.",
+          "January is planner season. Readers buy fresh planners, journals and trackers for the new year, and coaches, teachers and small business owners often want a planner that matches the system they already teach. A focused planner for one clear audience stands a far better chance than a generic diary for everyone."
+        ]
+      },
+      {
+        "heading": "Start with one planner for one kind of user",
+        "paragraphs": [
+          "Pick the person and the job before you design a single page. A weekly planner for night shift nurses, a lesson planner for home school parents and a content planner for small business owners are three different products. Write down who it serves, how often they will open it and what they need to see at a glance. That one decision guides your page layout, your title and your keywords later.",
+          "Decide early whether the planner is dated or undated. A dated planner suits a new year launch but ages quickly. An undated planner can sell all year and suits readers who start mid year. Neither is better in general. The right choice is the one your audience will actually finish."
+        ]
+      },
+      {
+        "heading": "Size, pages and interior layout",
+        "paragraphs": [
+          "Greenlit Pages, in its 2026 planner guide, suggests 6 by 9 inches for a planner that fits in a bag, or 8.5 by 11 inches for a desk planner with more writing room. Every paperback needs at least 24 pages, and Amazon rounds odd page counts up to an even number. Inkario, writing in December 2026, notes the same pattern, with 6 by 9 as the journal standard and 8.5 by 11 as the planner standard, and warns that large trim sizes raise the per page printing cost.",
+          "Design the interior as a print ready PDF with safe margins, room for handwriting and page numbers where they help. Test the layout by printing a few pages at home and writing in them. If the boxes feel cramped on paper, they will feel cramped to your reader too. Keep the design clean and consistent, and make sure any text you use is your own or properly licensed."
+        ]
+      },
+      {
+        "heading": "The low content rules you must follow",
+        "paragraphs": [
+          "Planners, journals and log books count as low content books on Amazon KDP. Greenlit Pages and Sidecrafts, both checked in December 2026, agree on the key points. You must tick the low content box during setup or the book can be rejected. Low content books cannot use the free KDP ISBN, so you either publish without an ISBN or bring your own, and that choice cannot be changed after publishing. They are print only, with no Expanded Distribution and no series page.",
+          "None of this makes a planner a bad product. It simply means you should plan the ISBN choice and the listing before you upload, rather than discovering the limits afterwards."
+        ]
+      },
+      {
+        "heading": "Pricing and royalty maths in plain language",
+        "paragraphs": [
+          "Publishing on KDP is free. Amazon prints each copy on order and pays you a royalty. On Amazon.com, a paperback priced at $9.99 or more earns 60 percent of the list price minus printing cost, while a paperback below that earns 50 percent minus printing cost. For black ink on regular trim sizes, printing is a flat $2.30 up to 110 pages, then $1.00 plus 1.2 cents a page above that, based on KDP help pages read in December 2026.",
+          "Sidecrafts gives a clear example. A 120 page black ink journal at $9.99 costs $2.44 to print and earns about $3.55 a copy. The same book at $12.99 earns about $5.35 a copy. Colour interiors cost more to print, so a colour planner needs a higher price to earn the same royalty. Price from the printing cost upward, and check the royalty preview before you publish rather than guessing."
+        ]
+      },
+      {
+        "heading": "Cover, listing and launch checks",
+        "paragraphs": [
+          "Your cover is a full wrap file covering front, spine and back, with the barcode area left clear. The title on the cover must match the title in your listing, and it should say who the planner is for. Choose three categories and up to seven keywords that match how your reader actually searches, and answer the AI content questions honestly during setup.",
+          "Order a proof copy before you announce the book. Check margins, binding, paper feel and whether a pen writes comfortably on the page. Fixing a layout problem after readers complain costs far more in reviews than a proof copy costs in money. Then share the planner with the audience it was built for, showing real interior pages so buyers know exactly what they are getting.",
+          "If you want help turning a planner idea into a finished book, talk to NextGen Book Publishers about your audience, your page design and your launch timing. We can help with formatting, cover design and publishing, so your planner reaches readers looking like the product you imagined."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book marketing and PR",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
 ];
