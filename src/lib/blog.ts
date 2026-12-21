@@ -2773,4 +2773,141 @@ export const posts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "how-to-publish-a-graphic-novel",
+    "title": "How to Publish a Graphic Novel: Routes, Page Rates and Real Production Costs",
+    "keyword": "how to publish a graphic novel",
+    "description": "How to publish a graphic novel explained, from script and page rates to lettering, print formats, distribution and the budget a finished book really needs.",
+    "date": "2026-12-20",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to publish a graphic novel means accepting one fact early: the art is the budget. A prose novel can be edited, designed and printed for a few thousand dollars. A graphic novel asks an artist to draw every page, and that labour, page by page, decides what the finished book costs and how long it takes. Authors who plan around that reality publish books that look professional. Authors who discover it halfway often stall.",
+          "You have three broad routes. Traditional publishers fund production and control the schedule, but they choose very few projects. Self-publishing gives you control and a larger share of each sale, and you fund the art. Serialising online first, chapter by chapter, builds an audience while the book is made, and many successful graphic novels now start that way before a collected print edition."
+        ]
+      },
+      {
+        "heading": "Start with the script and the page count",
+        "paragraphs": [
+          "A graphic novel script is a set of instructions for an artist. Each page is broken into panels, with dialogue, captions and visual direction kept tight enough that the page can actually be drawn. Page count is money, so decide it before anyone draws. A tight 120 page story that is finished beats a sprawling 300 page plan that runs out of budget at page 90.",
+          "Test the story in thumbnail form first. Rough page sketches, even stick figures, reveal pacing problems while they are still cheap to fix. Redrawing finished coloured pages because a scene does not flow is the most expensive mistake in the format."
+        ]
+      },
+      {
+        "heading": "What the art really costs",
+        "paragraphs": [
+          "Published 2026 guides are blunt about the numbers. Novvel, summarising indie page rates, puts line art, colour and lettering at roughly $130 to $350 per finished page, which works out at about $17,100 to $46,000 for a 130 page book before printing. YourBookPress, in its 2026 self-publishing cost guide, puts a single creator comic drawn by the author at $500 to $1,500 all in, while a fully produced graphic novel with separate penciller, inker, colourist and letterer can run $15,000 or more, with freelance art alone at $2,000 to $10,000 or more depending on length and style.",
+          "Those ranges are wide because style and speed vary enormously. Black and white art costs less than full colour, because colour is a separate pass on every page. A single artist who pencils, inks and colours in a consistent style is usually simpler to manage than a four person team, and consistency is what readers notice.",
+          "Whatever the arrangement, use a written contract. Agree the page rate, the schedule, how many revision rounds are included, who owns the artwork and characters, how the artist is credited, and what happens if either side stops. Friendships have ended over unwritten graphic novel agreements. Paper prevents that."
+        ]
+      },
+      {
+        "heading": "Lettering, editing and design are not optional extras",
+        "paragraphs": [
+          "Lettering is a craft of its own. Balloon placement guides the eye across the page, and amateur lettering makes professional art look amateur. Budget for a letterer, or learn the tools properly and allow the time.",
+          "Editing matters too. A graphic novel editor checks story clarity, page turns, dialogue length and whether a reader who cannot see inside your head can follow every scene. Cover design follows the same rules as any book cover, with one extra job: it must promise the art style inside, honestly, at thumbnail size."
+        ]
+      },
+      {
+        "heading": "Print, digital and distribution choices",
+        "paragraphs": [
+          "Print on demand suits most self-published graphic novels. Amazon KDP supports fixed layout graphic novels and reaches the largest storefront. IngramSpark offers wider bookstore and library distribution and hardcover options. Direct sales through your own website keep more margin and build a reader list you own.",
+          "Colour printing costs more per copy than black and white, so price the book from the print cost outward, not from hope inward. Order a physical proof and check colour, margins, page order and whether dark panels print as mud. Screens lie about print. Proofs do not.",
+          "Digital editions and serialisation deserve a place in the plan. Publishing chapters online as they are finished builds an audience that is ready to buy the collected edition, and reader feedback arrives while later chapters can still improve. Treat the online run as marketing you control, not as giving the book away."
+        ]
+      },
+      {
+        "heading": "A realistic budget and timeline",
+        "paragraphs": [
+          "A solo creator who writes and draws can publish for the cost of editing, design, ISBN and proofs, paid mostly in time. Hiring the art for a full length colour book means a five figure production budget in most cases, and a schedule measured in many months, because good pages take days, not hours.",
+          "Build the budget in this order: page count, art rate, lettering, editing, cover and design, ISBN and setup, proofs, then marketing. Keep a contingency, because one redrawn chapter or one delayed artist will test any plan without one.",
+          "Graphic novels reward patience and punish shortcuts visibly, on every page. Plan the page count, contract the art properly, letter and edit with care, and proof in print. Do that, and the finished book can sit on a shelf beside traditionally published work and hold its own."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book marketing and PR",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
+  {
+    "slug": "how-much-does-it-cost-to-print-a-book",
+    "title": "How Much Does It Cost to Print a Book? Per Copy Prices for 2026",
+    "keyword": "how much does it cost to print a book",
+    "description": "How much does it cost to print a book in 2026, from print on demand paperbacks to offset runs, colour interiors, hardcovers and the costs authors forget.",
+    "date": "2026-12-20",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Authors asking how much does it cost to print a book usually want one number, and the honest answer is that print is priced per copy, per page and per decision. Page count, trim size, colour or black ink, paperback or hardcover, and how many copies you order at once move the figure more than the printer you choose. The good news for 2026 is that the main routes publish their maths, so you can work out your own number before you commit to anything.",
+          "There are three routes. Print on demand makes one copy when a reader orders, with no stock and no upfront bill. Digital short runs print tens or hundreds of copies for you to hold. Offset printing makes hundreds or thousands at the lowest cost per copy, paid upfront, stored by you. Each suits a different kind of book and a different appetite for risk."
+        ]
+      },
+      {
+        "heading": "Print on demand prices in 2026",
+        "paragraphs": [
+          "Print on demand is where most self published authors start, and the formula is public. MT Print USA, checking published prices in November 2026, worked the same example across printers: a 6 by 9 inch black and white paperback of 200 pages costs about $3.40 a copy on Amazon KDP, about $4.25 on IngramSpark for small quantities, and about $5.54 on Lulu, before shipping and tax. BookSpace, comparing published rates in September 2026, found a 250 page black and white paperback at $3.95 to $8.24 a copy depending on the printer, with Amazon KDP at $4.00.",
+          "Colour changes everything. The same 200 page book in standard colour on KDP comes to about $6.10 a copy, and premium colour to about $14.00, because colour ink and heavier paper cost several times more per page than black ink. A black ink hardcover of 200 pages sits near $8.05 a copy on KDP, and a premium colour hardcover near $18.65.",
+          "Those figures are print cost only. They are taken from your royalty when a reader buys, or charged to you when you order author copies for events, press or direct sales."
+        ]
+      },
+      {
+        "heading": "Short runs and offset printing",
+        "paragraphs": [
+          "Holding stock buys a lower cost per copy and a new set of bills. Book Publishing Cost, in its 2026 printing guide, puts a standard black and white paperback at roughly $2.50 to $8 a copy on offset at 500 copies or more, digital short runs of 50 to 500 copies at $5 to $15 a copy, and print on demand at $8 to $20 or more for the larger formats and finishes. Their quantity table puts 500 paperbacks of 200 pages at about $1,800 to $3,500 in total, and 1,000 copies at about $2,500 to $6,000, with hardcovers well above that.",
+          "The trap is total cost, not unit cost. An offset run adds freight to your door, storage, packaging, postage on every copy you sell yourself, and the risk of unsold boxes. Authors with a speaking diary, a course, a shop or a loyal mailing list can move stock and keep the margin. Authors without a route to readers often print cheaper copies that cost more in the end.",
+          "Split runs deserve a warning too. Offset plates are paid for on each run, so printing 500 now and 500 later usually costs more overall than one run of 1,000."
+        ]
+      },
+      {
+        "heading": "What moves your price most",
+        "paragraphs": [
+          "Page count is the first lever, because most printers charge per page. Trim size is the second: larger pages cost more per page, so an 8 by 11 inch book is dearer than the same text at 6 by 9. Colour is the third and largest, which is why illustrated books, cookbooks and children's books need their print maths done before the design is fixed, not after.",
+          "Paper, binding and finish come next. Heavier stock, a hardcover case, foil, embossing and sprayed edges all add cost, and each should earn its place by helping the book sell at its price. A beautiful object that loses money on every copy is a hobby, not a publishing plan.",
+          "Price the book from the print cost outward. Work out what one copy costs landed in your hands or deducted from a sale, add the retailer discount where shops are involved, and only then set the cover price. Authors who price from hope inward discover the margin problem after the boxes arrive."
+        ]
+      },
+      {
+        "heading": "The costs authors forget",
+        "paragraphs": [
+          "Proof copies come first, and more than one round is normal. Freight on author copies and bulk orders is real money, especially across borders. Storage, packaging materials, postage, payment fees on direct sales and returns all sit between the print price and your profit.",
+          "File preparation belongs in the budget too. A print ready interior and cover, set up to the printer specification with the right bleed, margins and spine width, prevent the most common and most avoidable reprint. Order a physical proof and check it in daylight: screens lie about colour, margins and paper, and a proof never does."
+        ]
+      },
+      {
+        "heading": "Choosing your route",
+        "paragraphs": [
+          "Choose print on demand if you are testing demand, selling mainly online, or publishing a long list where stock would tie up cash. Choose a short digital run if you sell at events and talks and want signed copies in hand. Choose offset when you have proven demand in the hundreds, a place to store books, and a plan to move them.",
+          "Many authors combine routes: print on demand for online sales, a modest stock for events, and offset only when a title earns it. That order keeps cash free for editing, cover design and marketing, the spending that actually decides whether the book sells.",
+          "Before you print anything, run your exact page count, trim and colour through the calculators of the printers you are considering, and compare landed cost per copy, not headline price. Printing is the most predictable bill in publishing. With the 2026 figures in the open, there is no reason for it to surprise you."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book marketing and PR",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
 ];
