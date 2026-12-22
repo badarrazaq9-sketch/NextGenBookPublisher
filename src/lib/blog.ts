@@ -3048,4 +3048,75 @@ export const posts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "how-to-publish-a-workbook",
+    "title": "How to Publish a Workbook That Readers Actually Write In",
+    "keyword": "how to publish a workbook",
+    "description": "How to publish a workbook on Amazon KDP, with page size, writing space, paper choice, proofing and royalty maths explained in plain language.",
+    "date": "2026-12-22",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to publish a workbook is a practical route for coaches, therapists, teachers and authors whose readers need to do the work, not just read about it. A workbook sits between a book and a course. It teaches a method in short sections, then gives the reader space to answer questions, complete exercises and track progress. January suits workbooks well, because readers start the year with goals about health, money, habits, study and business, and a guided workbook feels like a plan they can hold."
+        ]
+      },
+      {
+        "heading": "Start with one outcome for one kind of reader",
+        "paragraphs": [
+          "Decide who the workbook serves and what changes by the final page before you design anything. A workbook that helps a new manager prepare for difficult conversations is a different product from one that helps a parent plan family meals, and both are stronger than a general self improvement workbook for everyone. Write down the reader, the outcome and the steps between them. That outline becomes your contents page, and it keeps every exercise tied to a purpose.",
+          "Sequence matters. Introduce one idea, let the reader apply it, then move on. Long chapters with a single question at the end feel like homework, while short sections with regular writing space keep momentum. If your workbook supports a course, a podcast or a coaching programme, say so in the listing and design the pages to match the order you teach in, so readers can follow along without hunting."
+        ]
+      },
+      {
+        "heading": "Page size, margins and honest writing space",
+        "paragraphs": [
+          "Andromeda GFX, writing in July 2026, notes that workbooks and journals commonly use an 8.5 by 11 inch trim size, because readers need room to write. The same guide warns that large trim sizes cost more to print per page, and that margins need care so text and answer lines stay clear of the binding. A smaller trim can work for a reflective workbook with short prompts, but cramped answer boxes are the fastest way to earn a disappointed review.",
+          "Test your layout on paper before you upload anything. Print sample pages at full size and complete them with an ordinary pen, in ordinary handwriting, at a normal speed. If you run out of room, your readers will too. Give lined areas generous height, leave white space around exercises, and avoid pale grey lines that disappear in print. Page numbers, clear headings and a contents page help readers return to an exercise later, which matters for a book they may use over several weeks."
+        ]
+      },
+      {
+        "heading": "Paper choice and print quality",
+        "paragraphs": [
+          "Paper is part of the product in a workbook. Readers write with pens, pencils and sometimes markers, and thin paper that shows heavy bleed through makes the book feel cheap. Amazon KDP offers paper options that vary by trim size and ink choice, so check what is available for your chosen size during setup rather than assuming. Black ink interiors usually keep printing costs lower, while colour interiors suit workbooks where diagrams, charts or colour coding genuinely help the reader.",
+          "Think about binding as well. A workbook that will not lie reasonably flat on a desk is awkward to write in, especially near the spine. Wide inner margins help, and so does avoiding important text close to the centre fold. These are small decisions on screen and large ones in the hands of a reader, which is why the proof copy stage below is not optional for this kind of book."
+        ]
+      },
+      {
+        "heading": "How to publish a workbook on KDP and the royalty maths",
+        "paragraphs": [
+          "Publishing on Amazon KDP is free, and each copy is printed when a reader orders it, so there is no warehouse and no stock to manage. Groweventure and DraftReady, both writing about KDP in 2026, agree on the headline royalty structure. On Amazon.com, a paperback priced at $9.99 or more earns 60 percent of the list price minus printing cost, while a paperback below that level earns 50 percent minus printing cost. Ebooks earn 70 percent at prices from $2.99 to $12.99, although a workbook is usually strongest in print, where readers can write in it.",
+          "Printing cost depends on page count, trim size, ink and paper, so use the royalty preview during setup rather than guessing. A large trim workbook with many pages costs more to print than a slim novel, and the price needs to reflect that. Price from the printing cost upward, leave room for the royalty you want per copy, and check how the figures look in each marketplace you plan to sell in. Our guide to how to publish a planner covers a related format, and KDP royalties explained goes deeper on the maths."
+        ]
+      },
+      {
+        "heading": "Cover, listing and honest positioning",
+        "paragraphs": [
+          "Your cover is a full wrap file covering front, spine and back, with the barcode area left clear. The title on the cover must match the title in your listing, and it should name the reader or the outcome plainly. Choose categories and keywords that match how your reader searches, and answer the AI content questions honestly during setup. If the workbook contains exercises adapted from your own course or practice, describe that accurately rather than presenting it as something it is not.",
+          "Set expectations in the product description. Say how many pages the workbook has, what size it is, whether it is print only, and how it is meant to be used. Readers who know they are buying a write in workbook, rather than a reading book, are far more likely to be pleased with it. Showing sample interior pages in your marketing helps for the same reason. People want to see the exercises before they commit."
+        ]
+      },
+      {
+        "heading": "Proof by hand before you launch",
+        "paragraphs": [
+          "Order a proof copy and complete the workbook yourself, by hand, from the first page to the last. Check margins, binding, paper feel, line spacing and whether your pen writes comfortably without bleeding through. Look for exercises that repeat, instructions that assume knowledge you never gave, and answer spaces that are too small for a real answer. Fixing these problems after readers complain costs far more in reviews than a proof copy costs in money.",
+          "Then share the workbook with the audience it was built for. Coaches can offer it to clients, teachers to students, and authors to readers of a related book. A workbook that genuinely helps someone finish a piece of work earns recommendations that advertising rarely buys. If you want help turning your method into a finished workbook, talk to NextGen Book Publishers about your audience, your page design and your launch timing. We can help with formatting, cover design and publishing, so your workbook reaches readers ready to be written in, not just looked at."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book marketing and PR",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
 ];
