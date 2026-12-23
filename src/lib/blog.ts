@@ -3119,4 +3119,83 @@ export const posts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "how-to-publish-a-devotional-book",
+    "title": "How to Publish a Devotional Book Readers Open Every Morning",
+    "keyword": "how to publish a devotional book",
+    "description": "How to publish a devotional book for January readers, with daily structure, Bible translation permissions, trim size, KDP setup and royalty maths.",
+    "date": "2026-12-23",
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Learning how to publish a devotional book starts with a simple promise: a short, steady moment each day that helps the reader pray, reflect and begin again. January is a natural season for that promise. Many people start the new year wanting a calmer morning routine, a closer walk with God, or a reading habit they can actually keep. A warm, clear devotional can meet that moment well, whether you write for new believers, busy parents, students or a small group."
+        ]
+      },
+      {
+        "heading": "Choose a format readers can finish",
+        "paragraphs": [
+          "InkfluenceAI, writing on 13 October 2026, points to the formats readers already recognise: 30 day and 40 day devotionals, a 52 week journey, and a full 365 day book. Each makes a different promise. A 30 day devotional suits a focused season, such as gratitude, anxiety or new beginnings, and feels achievable in January. A 40 day devotional carries a sense of preparation and discipline. A 52 week book gives one reading for each week, which suits families and groups that meet weekly. A 365 day devotional is the classic daily companion, but also the largest writing task.",
+          "Do not choose the longest format just because it sounds impressive. Readers value a devotional they finish. If your theme is narrow, a shorter book with depth serves them better. A year of sermons or journal entries may support a longer format."
+        ]
+      },
+      {
+        "heading": "Decide one daily structure and keep it",
+        "paragraphs": [
+          "Enduo Media, writing in November and December 2026, advises authors to decide the daily structure early, before drafting drifts in different directions. Consistency is part of the comfort. Readers should know what to expect each morning. A common pattern is a short Bible passage, a reflection in your own voice, a practical thought for the day, and a closing prayer or question. Some devotionals add note space, a verse to remember, or a small action step.",
+          "Keep each reading to a similar length, so the habit stays easy to keep. Write like a person, not a lecture, and test readings aloud. Sentences that sound natural aloud usually read well too."
+        ]
+      },
+      {
+        "heading": "Check Bible translation permission before you publish",
+        "paragraphs": [
+          "This step is easy to overlook and important to get right. Enduo Media also advises choosing one Bible translation and reading its permission notice carefully. Do not assume that because a translation is widely available, you can quote it freely in a commercial book. Each translation has its own copyright notice and conditions for quotation. Read that notice, follow its limits, include the credit line it requires, and ask for written permission where the notice says you must.",
+          "Use a translation you have rights or permission to use, and keep a record of what you checked. If permission is unclear, choose another translation or seek advice. Check hymns, lyrics and quotations too."
+        ]
+      },
+      {
+        "heading": "Trim size, interior and a cover that feels calm",
+        "paragraphs": [
+          "Hundredfold Books, writing in October 2026, notes that a 5.5 by 8.5 inch trim size suits devotionals well. It is comfortable to hold, easy to carry, and familiar to readers who keep a book by the bed or in a bag. A larger size can help if your readers prefer bigger print or you include writing space, but larger books can cost more to print. Older readers may value clear type and generous line spacing more than a compact size.",
+          "Enduo Media notes that a black and white interior is usually cheapest, helping keep the price friendly. Colour raises printing cost, so use it only where it adds meaning. Choose readable fonts, leave breathing room, and make day numbers easy to find. Your cover should name the theme and length clearly."
+        ]
+      },
+      {
+        "heading": "How to publish a devotional book on KDP",
+        "paragraphs": [
+          "Amazon KDP lets you publish paperback and ebook editions without printing stock in advance, because each paperback is printed when a reader orders it. During setup you add your title, description, categories, keywords, manuscript and cover, then set your price and check the preview. Hundredfold Books suggests categories such as Christian Devotionals, which helps the right readers find the book. Choose keywords matching your theme, audience and format, and write a description explaining who the book is for and how each day is structured.",
+          "Enduo Media also explains the choice between a free KDP ISBN and your own ISBN. A free KDP ISBN is simple for selling through Amazon, while your own ISBN gives more control if you plan to sell through other retailers or under your own publishing name. Our guide to how to publish a workbook covers another guided format, and how to publish a book on Amazon KDP walks through the wider setup."
+        ]
+      },
+      {
+        "heading": "Royalty maths in plain language",
+        "paragraphs": [
+          "Hundredfold Books, in October 2026, sets out the headline KDP figures clearly. A paperback priced at $9.99 and up earns 60 percent of the list price before printing cost is taken off, while ebooks earn 70 percent at prices from $2.99 to $12.99. Printing cost depends on page count, trim size and interior choice, so a 365 day devotional costs more to print than a slim 30 day book. Use the royalty preview in KDP and price from the printing cost upward, leaving a fair amount per copy.",
+          "Many readers still prefer print for a morning routine, and print makes a thoughtful gift. An ebook helps travellers and phone readers, so consider offering both."
+        ]
+      },
+      {
+        "heading": "Proof copy first, then a gentle church launch",
+        "paragraphs": [
+          "Order a proof copy and read it over several mornings. Check type size, spacing, page breaks, headings and cover colours. Ask a trusted reader to try a week and say where they felt encouraged or confused.",
+          "For launch, start close to home. Share the devotional with your church, small group, ministry team or existing readers, and invite them to begin together in January or at the start of a new month. A shared start date turns a private habit into a group journey, and members often recommend the book to friends. Keep the invitation warm and pressure free.",
+          "If you would like help shaping your readings into a finished book, talk to NextGen Book Publishers about your theme, format and launch timing. We can help with formatting, cover design and publishing, so your devotional reaches readers as a calm, well made companion they will want to open every morning."
+        ]
+      }
+    ],
+    "serviceLinks": [
+      {
+        "label": "Publishing and distribution services",
+        "href": "/publishing-distribution"
+      },
+      {
+        "label": "Cover design and typesetting",
+        "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Book marketing and PR",
+        "href": "/book-marketing-pr"
+      }
+    ]
+  },
 ];
