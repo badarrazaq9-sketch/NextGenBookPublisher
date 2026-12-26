@@ -65,6 +65,25 @@ export default async function BlogPostPage({
   if (!post) notFound();
 
   const url = `${siteUrl}/blog/${post.slug}`;
+  /* Questionnaire preselect from the first service this guide links
+     to, so a ready author lands on the right questions. */
+  const questionnaireByService: Record<string, string> = {
+    "/ghostwriting": "ghostwriting",
+    "/editing-proofreading": "book-editing",
+    "/cover-design-typesetting": "cover-design",
+    "/publishing-distribution": "book-publishing",
+    "/amazon-kdp-publishing-services": "book-publishing",
+    "/book-marketing-pr": "book-marketing",
+    "/audiobook-production": "audiobook-production",
+    "/booktok-author-marketing": "booktok-author-marketing",
+    "/author-website-design": "author-website-design",
+  };
+  const questionnaireService = post.serviceLinks
+    .map((link) => questionnaireByService[link.href])
+    .find(Boolean);
+  const questionnaireHref = questionnaireService
+    ? `/questionnaire?service=${questionnaireService}`
+    : "/questionnaire";
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -194,9 +213,18 @@ export default async function BlogPostPage({
                   .
                 </p>
               )}
-              <a href="/contact" className="btn-gold mt-6 text-[13px]">
-                Book a Free Consultation
-              </a>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a href="/contact" className="btn-gold text-[13px]">
+                  Book a Free Consultation
+                </a>
+                <Link
+                  href={questionnaireHref}
+                  className="inline-flex items-center gap-2 rounded-full border border-gold-500/25 px-6 py-3 text-[13px] font-semibold text-gold-300 transition-colors hover:border-gold-400 hover:text-gold-200"
+                >
+                  Start the author questionnaire
+                  <ArrowRight size={14} />
+                </Link>
+              </div>
             </div>
           </div>
         </article>

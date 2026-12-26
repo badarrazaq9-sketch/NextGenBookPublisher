@@ -318,6 +318,8 @@ export default function FAQPage() {
           { label: "All book publishing services", href: "/services" },
           { label: "Book publishing guides for authors", href: "/blog" },
           { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "Start the author questionnaire", href: "/questionnaire" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
                     <Contact />

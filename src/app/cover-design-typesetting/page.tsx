@@ -152,6 +152,9 @@ export default function CoverDesignPage() {
           { label: "Book publishing and distribution services", href: "/publishing-distribution" },
           { label: "How much does book cover design cost", href: "/blog/how-much-does-book-cover-design-cost" },
           { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Start the cover design questionnaire", href: "/questionnaire?service=cover-design" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
       </main>

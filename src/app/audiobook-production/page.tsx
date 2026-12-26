@@ -171,6 +171,9 @@ export default function AudiobookPage() {
           { label: "Book marketing and PR services", href: "/book-marketing-pr" },
           { label: "How to publish an audiobook", href: "/blog/how-to-publish-an-audiobook" },
           { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Start the audiobook production questionnaire", href: "/questionnaire?service=audiobook-production" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
       </main>

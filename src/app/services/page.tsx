@@ -327,6 +327,8 @@ export default function ServicesPage() {
           { label: "Our book publishing process", href: "/process" },
           { label: "Book publishing guides for authors", href: "/blog" },
           { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "Start the author questionnaire", href: "/questionnaire" },
+          { label: "Publishing questions answered", href: "/Faq" },
           ]}
         />
         <Contact/>

@@ -155,6 +155,9 @@ export default function BookTokPage() {
           { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
           { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" },
           { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Start the booktok author marketing questionnaire", href: "/questionnaire?service=booktok-author-marketing" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
       </main>

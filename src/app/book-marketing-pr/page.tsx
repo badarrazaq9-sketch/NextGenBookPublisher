@@ -153,6 +153,10 @@ export default function MarketingPage() {
           { label: "Author website design", href: "/author-website-design" },
           { label: "Audiobook production services", href: "/audiobook-production" },
           { label: "How to market a self-published book", href: "/blog/how-to-market-a-self-published-book" },
+          { label: "Start the book marketing questionnaire", href: "/questionnaire?service=book-marketing" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
       </main>

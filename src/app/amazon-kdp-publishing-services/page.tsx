@@ -172,6 +172,10 @@ export default function AmazonKdpPage() {
           { label: "Book editing and proofreading services", href: "/editing-proofreading" },
           { label: "How to format a book for Amazon KDP", href: "/blog/how-to-format-a-book-for-amazon-kdp" },
           { label: "How to price your ebook on Amazon KDP", href: "/blog/how-to-price-your-ebook-on-amazon-kdp" },
+          { label: "Start the amazon kdp publishing questionnaire", href: "/questionnaire?service=book-publishing" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
       </main>

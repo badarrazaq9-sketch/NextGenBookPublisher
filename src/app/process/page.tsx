@@ -340,6 +340,8 @@ export default function ProcessPage() {
           { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
           { label: "How to publish a book: a first-time author guide", href: "/blog/how-to-publish-a-book" },
           { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "Start the author questionnaire", href: "/questionnaire" },
+          { label: "Publishing questions answered", href: "/Faq" },
           ]}
         />
        <Contact />

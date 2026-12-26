@@ -155,6 +155,9 @@ export default function PublishingPage() {
           { label: "Audiobook production services", href: "/audiobook-production" },
           { label: "Book marketing and PR services", href: "/book-marketing-pr" },
           { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Start the book publishing questionnaire", href: "/questionnaire?service=book-publishing" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
       </main>

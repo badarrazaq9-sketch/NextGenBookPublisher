@@ -78,6 +78,8 @@ export default function BlogIndexPage() {
           { label: "Author website design", href: "/author-website-design" },
           { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
           { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "Start the author questionnaire", href: "/questionnaire" },
+          { label: "Ghostwriting services for authors", href: "/ghostwriting" },
           ]}
         />
         <Contact />
