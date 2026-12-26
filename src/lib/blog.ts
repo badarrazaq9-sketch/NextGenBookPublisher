@@ -97,7 +97,11 @@ export const posts: BlogPost[] = [
       { label: "Self-publishing services", href: "/services" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Book editing services", href: "/editing-proofreading" },
-      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" }
+      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" },
+      { label: "Self-publishing vs traditional publishing", href: "/blog/self-publishing-vs-traditional-publishing" },
+      { label: "How to publish a cookbook", href: "/blog/how-to-publish-a-cookbook" },
+      { label: "How to publish a poetry book", href: "/blog/how-to-publish-a-poetry-book" },
+
     ],
   },
   {
@@ -242,7 +246,9 @@ export const posts: BlogPost[] = [
       { label: "Self-publishing services", href: "/services" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
-      { label: "Book publishing packages and prices", href: "/pricing" }
+      { label: "Book publishing packages and prices", href: "/pricing" },
+      { label: "How to write a query letter to a literary agent", href: "/blog/how-to-write-a-query-letter-to-a-literary-agent" },
+
     ],
   },
   {
@@ -314,7 +320,10 @@ export const posts: BlogPost[] = [
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Book cover design services", href: "/cover-design-typesetting" },
       { label: "Book editing services", href: "/editing-proofreading" },
-      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" }
+      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" },
+      { label: "How to publish a book on IngramSpark", href: "/blog/how-to-publish-a-book-on-ingramspark" },
+      { label: "Amazon KDP vs IngramSpark", href: "/blog/amazon-kdp-vs-ingramspark-2026" },
+
     ],
   },
   {
@@ -390,7 +399,11 @@ export const posts: BlogPost[] = [
       { label: "Self-publishing services", href: "/services" },
       { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
       { label: "BookTok author marketing", href: "/booktok-author-marketing" },
-      { label: "Author website design", href: "/author-website-design" }
+      { label: "Author website design", href: "/author-website-design" },
+      { label: "Book launch checklist for authors", href: "/blog/book-launch-checklist-for-authors" },
+      { label: "Book marketing plan for authors", href: "/blog/book-marketing-plan-for-authors" },
+      { label: "Selling film rights to your book", href: "/blog/selling-film-rights-to-your-book" },
+
     ],
   },
   {
@@ -474,6 +487,8 @@ export const posts: BlogPost[] = [
       { label: "Book cover design services", href: "/cover-design-typesetting" },
       { label: "Self-publishing services", href: "/services" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "Book cover design trends 2027", href: "/blog/book-cover-design-trends-2027" },
+
     ],
   },
   {
@@ -624,7 +639,9 @@ export const posts: BlogPost[] = [
       { label: "Book publishing services and pricing", href: "/pricing" },
       { label: "Self-publishing services", href: "/services" },
       { label: "Book cover design services", href: "/cover-design-typesetting" },
-      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" }
+      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" },
+      { label: "How much does it cost to print a book", href: "/blog/how-much-does-it-cost-to-print-a-book" },
+
     ],
   },
   {
@@ -684,6 +701,8 @@ export const posts: BlogPost[] = [
       { label: "Ghostwriting services", href: "/ghostwriting" },
       { label: "How much does a ghostwriter cost", href: "/blog/how-much-does-a-ghostwriter-cost" },
       { label: "Book editing services", href: "/editing-proofreading" },
+      { label: "How to outline a novel", href: "/blog/how-to-outline-a-novel" },
+
     ],
   },
   {
@@ -747,6 +766,8 @@ export const posts: BlogPost[] = [
       { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Self-publishing services", href: "/services" },
+      { label: "How much does it cost to publish a children's book", href: "/blog/how-much-does-it-cost-to-publish-a-childrens-book" },
+
     ],
   },
   {
@@ -1021,7 +1042,9 @@ export const posts: BlogPost[] = [
       { label: "Book marketing and PR services", href: "/book-marketing-pr" },
       { label: "Book cover design services", href: "/cover-design-typesetting" },
       { label: "How to market a self-published book", href: "/blog/how-to-market-a-self-published-book" },
-      { label: "BookTok author marketing", href: "/booktok-author-marketing" }
+      { label: "BookTok author marketing", href: "/booktok-author-marketing" },
+      { label: "How to choose a book title", href: "/blog/how-to-choose-a-book-title" },
+
     ],
   },
   {
@@ -1111,6 +1134,8 @@ export const posts: BlogPost[] = [
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
       { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+      { label: "How to get your book into bookstores", href: "/blog/how-to-get-your-book-into-bookstores" },
+
     ],
   },
   {
@@ -1355,7 +1380,9 @@ export const posts: BlogPost[] = [
       { label: "Book marketing and PR services", href: "/book-marketing-pr" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "BookTok author marketing", href: "/booktok-author-marketing" },
-      { label: "Author website design", href: "/author-website-design" }
+      { label: "Author website design", href: "/author-website-design" },
+      { label: "How to get book reviews as a new author", href: "/blog/how-to-get-book-reviews-as-a-new-author" },
+
     ],
   },
   {
@@ -1515,7 +1542,9 @@ export const posts: BlogPost[] = [
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
       { label: "BookTok author marketing", href: "/booktok-author-marketing" },
-      { label: "Author website design", href: "/author-website-design" }
+      { label: "Author website design", href: "/author-website-design" },
+      { label: "How to self publish a romance novel", href: "/blog/how-to-self-publish-a-romance-novel" },
+
     ],
   },
   {
@@ -1578,6 +1607,8 @@ export const posts: BlogPost[] = [
     serviceLinks: [
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Self-publishing services", href: "/services" },
+      { label: "How to copyright a book", href: "/blog/how-to-copyright-a-book" },
+
     ],
   },
   {
@@ -1777,7 +1808,8 @@ export const posts: BlogPost[] = [
       {
         "label": "Audiobook production services",
         "href": "/audiobook-production"
-      }
+      },
+      { "label": "How to publish a memoir", "href": "/blog/how-to-publish-a-memoir" }
     ]
   },
   {
@@ -1830,7 +1862,7 @@ export const posts: BlogPost[] = [
           "For material hosted online, a takedown notice to the hosting platform or retailer is usually the first step, and the major platforms have standard forms for it. A clear, factual notice that identifies your work and the infringing copy works better than an angry essay. If the copying is commercial, repeated, or causing real harm, speak to a lawyer. This is where timely US registration earns its keep, because it strengthens your position before any court is involved.",
           "Protecting your book is mostly housekeeping. Keep your drafts, agree ownership in writing with anyone you hire, put a proper copyright page in the book, and register in the US if the book matters commercially. Then get back to the part only you can do. If you would like help publishing the finished book properly, with clean files and distribution handled for you, our publishing and distribution team can take it from manuscript to market while you keep your rights."
         ]
-      }
+      },
     ],
     "serviceLinks": [
       {
@@ -1963,7 +1995,8 @@ export const posts: BlogPost[] = [
       {
         "label": "Book publishing and distribution",
         "href": "/publishing-distribution"
-      }
+      },
+      { "label": "How to publish a graphic novel", "href": "/blog/how-to-publish-a-graphic-novel" }
     ]
   },
   {
@@ -2011,7 +2044,7 @@ export const posts: BlogPost[] = [
           "Selling direct to a shop is also an option, and many small independents like dealing with local authors that way. A wholesale discount around 40 percent is a common starting point for direct supply, since no wholesaler is taking a cut. Whatever route you choose, run your numbers honestly. Bookshop sales rarely beat online sales on margin. Their value is discovery, credibility, local press, events, and readers who would never have found you through a search box.",
           "One last duty falls to you. Tell your readers where the book is stocked, and send them there. A shop that sells through its copies orders more, and a shop that watches your book gather dust does not. If you want help preparing a trade ready edition and a launch that supports it, our book marketing and PR team works with authors on exactly this stage. Start with one local shop, prepared properly, and build from there."
         ]
-      }
+      },
     ],
     "serviceLinks": [
       {
@@ -2384,7 +2417,8 @@ export const posts: BlogPost[] = [
       {
         "label": "Audiobook production services",
         "href": "/audiobook-production"
-      }
+      },
+      { "label": "How to publish a coloring book", "href": "/blog/how-to-publish-a-coloring-book" }
     ]
   },
   {
@@ -2422,7 +2456,7 @@ export const posts: BlogPost[] = [
           "If you want the wider process in order, read our guide on how to self publish a book on Amazon, and for budgeting, see how much does it cost to self publish a book before you commit to photography or design.",
           "A cookbook succeeds when the concept is clear, recipes work first time, photos make people hungry, and the printed book feels worth its price. If you would like help, contact NextGen Book Publishers through the website to talk through your recipes, timeline, and route."
         ]
-      }
+      },
     ],
     "serviceLinks": [
       {
@@ -2692,7 +2726,8 @@ export const posts: BlogPost[] = [
       {
         "label": "Audiobook production services",
         "href": "/audiobook-production"
-      }
+      },
+      { "label": "How to write a memoir", "href": "/blog/how-to-write-a-memoir" }
     ]
   },
   {
@@ -2753,7 +2788,7 @@ export const posts: BlogPost[] = [
         "paragraphs": [
           "How to publish a self-help book well comes down to four decisions. Promise one clear transformation to one clear reader. Edit in stages and budget honestly, usually a few thousand dollars for a professional result. Design a cover and interior that make the plan feel doable, and set metadata that states the outcome plainly. Then distribute widely and time the launch for the moments readers are actively looking to change. Do that, and your book stands a real chance of helping readers long after resolution season ends."
         ]
-      }
+      },
     ],
     "serviceLinks": [
       {
@@ -2775,7 +2810,9 @@ export const posts: BlogPost[] = [
       {
         "label": "BookTok author marketing",
         "href": "/booktok-author-marketing"
-      }
+      },
+      { "label": "How to publish a business book", "href": "/blog/how-to-publish-a-business-book" },
+      { "label": "How to publish a devotional book", "href": "/blog/how-to-publish-a-devotional-book" }
     ]
   },
   {
@@ -2828,7 +2865,7 @@ export const posts: BlogPost[] = [
           "A business book launch is a campaign, not a date. Line up podcast and newsletter appearances, give early readers a reason to review honestly, and make the book easy to buy in bulk for teams. Price with your goal in mind. A book meant to win consulting work can price for credibility, while a book meant to spread widely may price for volume.",
           "Finally, keep the asset alive. Update examples, refresh the cover when it dates, and point every talk, profile and proposal at the book. Published well, a business book keeps introducing you to rooms you have not entered yet. If you want help with editing, design, distribution or launch, talk to our team and we will map the route that fits your goal and budget."
         ]
-      }
+      },
     ],
     "serviceLinks": [
       {
@@ -2850,7 +2887,8 @@ export const posts: BlogPost[] = [
       {
         "label": "Author website design",
         "href": "/author-website-design"
-      }
+      },
+      { "label": "How to publish a self-help book", "href": "/blog/how-to-publish-a-self-help-book" }
     ]
   },
   {
@@ -2904,7 +2942,7 @@ export const posts: BlogPost[] = [
           "Build the budget in this order: page count, art rate, lettering, editing, cover and design, ISBN and setup, proofs, then marketing. Keep a contingency, because one redrawn chapter or one delayed artist will test any plan without one.",
           "Graphic novels reward patience and punish shortcuts visibly, on every page. Plan the page count, contract the art properly, letter and edit with care, and proof in print. Do that, and the finished book can sit on a shelf beside traditionally published work and hold its own."
         ]
-      }
+      },
     ],
     "serviceLinks": [
       {
@@ -3141,7 +3179,8 @@ export const posts: BlogPost[] = [
       {
         "label": "Author website design",
         "href": "/author-website-design"
-      }
+      },
+      { "label": "How to publish a workbook", "href": "/blog/how-to-publish-a-workbook" }
     ]
   },
   {
@@ -3198,7 +3237,7 @@ export const posts: BlogPost[] = [
           "Order a proof copy and complete the workbook yourself, by hand, from the first page to the last. Check margins, binding, paper feel, line spacing and whether your pen writes comfortably without bleeding through. Look for exercises that repeat, instructions that assume knowledge you never gave, and answer spaces that are too small for a real answer. Fixing these problems after readers complain costs far more in reviews than a proof copy costs in money.",
           "Then share the workbook with the audience it was built for. Coaches can offer it to clients, teachers to students, and authors to readers of a related book. A workbook that genuinely helps someone finish a piece of work earns recommendations that advertising rarely buys. If you want help turning your method into a finished workbook, talk to NextGen Book Publishers about your audience, your page design and your launch timing. We can help with formatting, cover design and publishing, so your workbook reaches readers ready to be written in, not just looked at."
         ]
-      }
+      },
     ],
     "serviceLinks": [
       {
@@ -3216,7 +3255,8 @@ export const posts: BlogPost[] = [
       {
         "label": "Author website design",
         "href": "/author-website-design"
-      }
+      },
+      { "label": "How to publish a planner", "href": "/blog/how-to-publish-a-planner" }
     ]
   },
   {
@@ -3281,7 +3321,7 @@ export const posts: BlogPost[] = [
           "For launch, start close to home. Share the devotional with your church, small group, ministry team or existing readers, and invite them to begin together in January or at the start of a new month. A shared start date turns a private habit into a group journey, and members often recommend the book to friends. Keep the invitation warm and pressure free.",
           "If you would like help shaping your readings into a finished book, talk to NextGen Book Publishers about your theme, format and launch timing. We can help with formatting, cover design and publishing, so your devotional reaches readers as a calm, well made companion they will want to open every morning."
         ]
-      }
+      },
     ],
     "serviceLinks": [
       {

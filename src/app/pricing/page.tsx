@@ -7,6 +7,7 @@ import PageHeader from "@/components/ui/PageHeader";
 import Reveal from "@/components/ui/Reveal";
 import { pageHeaders } from "@/lib/data";
 import WhyUs from "@/components/sections/WhyUs";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import Contact from "@/components/sections/Contact";
 
 /* ─────────── Types ─────────── */
@@ -338,6 +339,15 @@ export default function PricingPage() {
           </div>
         </section>
 
+        <RelatedLinks
+          title="Before you choose a package"
+          links={[
+          { label: "How much does it cost to self-publish a book", href: "/blog/how-much-does-it-cost-to-self-publish-a-book" },
+          { label: "Start the author questionnaire", href: "/questionnaire" },
+          { label: "All book publishing services", href: "/services" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          ]}
+        />
        <WhyUs />
        <Contact />
       </main>

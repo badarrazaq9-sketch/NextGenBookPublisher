@@ -66,6 +66,15 @@ export default function Pricing() {
           <p className="text-xs text-muted">
             All packages include a signed agreement, NDA, and milestone timeline. Payment plans available.
           </p>
+          <p className="mt-4 text-sm text-muted">
+            <a href="/pricing" className="font-semibold text-gold-300 underline-offset-4 hover:underline">
+              Compare publishing packages and add-ons
+            </a>
+            {" or "}
+            <a href="/questionnaire" className="font-semibold text-gold-300 underline-offset-4 hover:underline">
+              start the author questionnaire
+            </a>
+          </p>
         </Reveal>
       </div>
     </section>
