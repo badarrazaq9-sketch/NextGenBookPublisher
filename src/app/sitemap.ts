@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/publishing-distribution",
     "/book-marketing-pr",
     "/audiobook-production",
+    "/booktok-author-marketing",
     "/process",
     "/Ourbook",
     "/pricing",

@@ -96,7 +96,8 @@ const pricingPlans: PricingPlan[] = [
 
 const addOns = [
   { name: "Additional 10,000 words", price: "$499" },
-  { name: "Audiobook production", price: "$1,299" },
+  { name: "Audiobook production (custom quote, by book length and narrator)", price: "Custom quote" },
+  { name: "BookTok author marketing (custom quote, creator fees separate)", price: "Custom quote" },
   { name: "Author website (5 pages)", price: "$1,999" },
   { name: "Extended marketing (3 months)", price: "$2,499" },
   { name: "Book trailer video", price: "$899" },

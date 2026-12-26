@@ -103,6 +103,25 @@ export default function AudiobookPage() {
         </section>
 
         <section className="py-24">
+          <div className="container-site max-w-4xl">
+            <Reveal>
+              <div className="rounded-2xl border border-gold-500/10 bg-ink-800/30 p-8 text-center md:p-12">
+                <h2 className="font-display text-2xl font-bold text-cream md:text-3xl">Audiobook Add-On, Custom Quote</h2>
+                <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted">
+                  Audiobook production is quoted per book, because cost depends on book length, narrator choice and revision rounds. Tell us your word count and we will give you a written quote before any recording starts.
+                </p>
+                <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted">
+                  Want readers to discover the book too? See our <Link href="/booktok-author-marketing" className="text-gold-300 underline">BookTok author marketing</Link> add-on.
+                </p>
+                <Link href="/contact" className="btn-gold mt-8 inline-flex items-center gap-2">
+                  Get an Audiobook Quote <ArrowRight size={16} />
+                </Link>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        <section className="py-24">
           <div className="container-site max-w-3xl">
             <SectionHeading kicker="Common Questions" title="Everything You Need to" highlight="Know" align="center" />
             <div className="mt-12 space-y-6">
