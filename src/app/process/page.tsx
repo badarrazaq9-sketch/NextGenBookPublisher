@@ -3,6 +3,7 @@
 import { Search, PenTool, FileEdit, Palette, BookOpen, BarChart3, CheckCircle2, ArrowRight, Phone } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import PageHeader from "@/components/ui/PageHeader";
 import Reveal from "@/components/ui/Reveal";
 import { pageHeaders } from "@/lib/data";
@@ -332,6 +333,15 @@ export default function ProcessPage() {
         </section>
 
         {/* ── CTA Banner ── */}
+        <RelatedLinks
+          title="Ready when you are"
+          links={[
+          { label: "All book publishing services", href: "/services" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "How to publish a book: a first-time author guide", href: "/blog/how-to-publish-a-book" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          ]}
+        />
        <Contact />
       </main>
       <Footer />

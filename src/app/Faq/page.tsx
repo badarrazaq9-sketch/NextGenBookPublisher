@@ -4,6 +4,7 @@ import { useState } from "react";
 import { ChevronDown, Phone, MessageCircle, ArrowRight } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import PageHeader from "@/components/ui/PageHeader";
 import Reveal from "@/components/ui/Reveal";
 import { pageHeaders } from "@/lib/data";
@@ -310,6 +311,15 @@ export default function FAQPage() {
             </Reveal> */}
           </div>
         </section>
+        <RelatedLinks
+          title="Still deciding"
+          links={[
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "All book publishing services", href: "/services" },
+          { label: "Book publishing guides for authors", href: "/blog" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          ]}
+        />
                     <Contact />
 
       </main>

@@ -4,6 +4,7 @@ import { BookOpen } from "lucide-react";
 import Image from "next/image";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import PageHeader from "@/components/ui/PageHeader";
 import Reveal from "@/components/ui/Reveal";
 import { pageHeaders, books } from "@/lib/data";
@@ -144,6 +145,15 @@ export default function PortfolioPage() {
         </section>
 
         {/* ── CTA ── */}
+        <RelatedLinks
+          title="Want a cover like these"
+          links={[
+          { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "How much does book cover design cost", href: "/blog/how-much-does-book-cover-design-cost" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          ]}
+        />
         <Contact />
       </main>
       <Footer />

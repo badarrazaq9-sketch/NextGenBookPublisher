@@ -7,6 +7,7 @@ import Link from "next/link";
 import { Check, ArrowRight, Phone, Star } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 
 const included = [
   { title: "KDP Account and Title Setup", desc: "Your book set up in Amazon KDP with the right trim size, formats and territories, under your own account so royalties come to you." },
@@ -164,6 +165,15 @@ export default function AmazonKdpPage() {
             </Reveal>
           </div>
         </section>
+        <RelatedLinks
+          title="Before and after your KDP launch"
+          links={[
+          { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+          { label: "Book editing and proofreading services", href: "/editing-proofreading" },
+          { label: "How to format a book for Amazon KDP", href: "/blog/how-to-format-a-book-for-amazon-kdp" },
+          { label: "How to price your ebook on Amazon KDP", href: "/blog/how-to-price-your-ebook-on-amazon-kdp" },
+          ]}
+        />
       </main>
       <Footer />
     </>

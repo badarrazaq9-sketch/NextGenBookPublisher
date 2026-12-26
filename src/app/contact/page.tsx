@@ -2,6 +2,7 @@
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import PageHeader from "@/components/ui/PageHeader";
 import { pageHeaders } from "@/lib/data";
 import { siteAddress, siteEmail, sitePhone, siteUrl } from "@/lib/seo";
@@ -91,6 +92,15 @@ export default function ContactPage() {
 
         {/* ── Contact Section ── */}
         <Contact />
+        <RelatedLinks
+          title="Before you write to us"
+          links={[
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "All book publishing services", href: "/services" },
+          { label: "Our book publishing process", href: "/process" },
+          { label: "Book publishing guides for authors", href: "/blog" },
+          ]}
+        />
         <WhyUs />
       </main>
       <Footer />

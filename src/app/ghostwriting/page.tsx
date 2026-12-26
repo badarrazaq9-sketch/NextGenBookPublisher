@@ -7,6 +7,7 @@ import Link from "next/link";
 import { Check, ArrowRight, Phone, Star } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 
 export default function GhostwritingPage() {
   return (
@@ -159,6 +160,15 @@ export default function GhostwritingPage() {
             </Reveal>
           </div>
         </section>
+        <RelatedLinks
+          title="After your manuscript is written"
+          links={[
+          { label: "Book editing and proofreading services", href: "/editing-proofreading" },
+          { label: "Book publishing and distribution services", href: "/publishing-distribution" },
+          { label: "How to find a ghostwriter", href: "/blog/how-to-find-a-ghostwriter" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          ]}
+        />
       </main>
       <Footer />
     </>

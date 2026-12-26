@@ -7,6 +7,7 @@ import Link from "next/link";
 import { Check, ArrowRight, Phone, Star } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 
 export default function AudiobookPage() {
   return (
@@ -163,6 +164,15 @@ export default function AudiobookPage() {
             </Reveal>
           </div>
         </section>
+        <RelatedLinks
+          title="Pair your audiobook with"
+          links={[
+          { label: "Book publishing and distribution services", href: "/publishing-distribution" },
+          { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+          { label: "How to publish an audiobook", href: "/blog/how-to-publish-an-audiobook" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          ]}
+        />
       </main>
       <Footer />
     </>

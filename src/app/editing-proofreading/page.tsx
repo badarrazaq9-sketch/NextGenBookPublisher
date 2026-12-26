@@ -6,6 +6,7 @@ import Reveal from "@/components/ui/Reveal";
 import Link from "next/link";
 import { Check, ArrowRight, Phone, Star } from "lucide-react";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import Navbar from "@/components/layout/Navbar";
 
 export default function EditingPage() {
@@ -144,6 +145,15 @@ export default function EditingPage() {
             </Reveal>
           </div>
         </section>
+        <RelatedLinks
+          title="After editing, the next steps"
+          links={[
+          { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+          { label: "Book publishing and distribution services", href: "/publishing-distribution" },
+          { label: "How much does book editing cost", href: "/blog/how-much-does-book-editing-cost" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          ]}
+        />
       </main>
       <Footer />
     </>

@@ -7,6 +7,7 @@ import Link from "next/link";
 import { Check, ArrowRight, Phone, Star } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 
 const included = [
   { title: "Book and Author Pages", desc: "A clear home page, an about page that builds trust, and a page for each book with cover, blurb and buy buttons that go straight to the retailer." },
@@ -164,6 +165,15 @@ export default function AuthorWebsitePage() {
             </Reveal>
           </div>
         </section>
+        <RelatedLinks
+          title="Connect your website to your book"
+          links={[
+          { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" },
+          { label: "Book publishing and distribution services", href: "/publishing-distribution" },
+          { label: "How to sell books on your own website", href: "/blog/how-to-sell-books-on-your-own-website" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          ]}
+        />
       </main>
       <Footer />
     </>

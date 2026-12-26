@@ -7,6 +7,7 @@ import Link from "next/link";
 import { Check, ArrowRight, Phone, Star } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 
 export default function PublishingPage() {
   return (
@@ -147,6 +148,15 @@ export default function PublishingPage() {
             </Reveal>
           </div>
         </section>
+        <RelatedLinks
+          title="Ways to reach more readers"
+          links={[
+          { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" },
+          { label: "Audiobook production services", href: "/audiobook-production" },
+          { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          ]}
+        />
       </main>
       <Footer />
     </>

@@ -87,7 +87,28 @@ export default async function BlogPostPage({
     },
   };
 
-  const related = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
+  /* Related by shared service links first, nearest neighbours win
+     ties, so guides link across the whole blog instead of every post
+     pointing at the same first three. Previous and next guide links
+     below guarantee no post is left orphaned. */
+  const postIndex = posts.findIndex((p) => p.slug === post.slug);
+  const previousPost = posts[postIndex - 1];
+  const nextPost = posts[postIndex + 1];
+  const related = posts
+    .map((p, i) => ({
+      post: p,
+      score: p.serviceLinks.filter((l) =>
+        post.serviceLinks.some((own) => own.href === l.href)
+      ).length,
+      distance: Math.min(
+        Math.abs(i - postIndex),
+        posts.length - Math.abs(i - postIndex)
+      ),
+    }))
+    .filter((entry) => entry.post.slug !== post.slug)
+    .sort((a, b) => b.score - a.score || a.distance - b.distance)
+    .slice(0, 3)
+    .map((entry) => entry.post);
 
   return (
     <>
@@ -161,6 +182,18 @@ export default async function BlogPostPage({
                   </li>
                 ))}
               </ul>
+              {!post.serviceLinks.some((l) => l.href === "/pricing") && (
+                <p className="mt-4 text-sm text-muted">
+                  Comparing costs? See our{" "}
+                  <Link
+                    href="/pricing"
+                    className="font-semibold text-gold-300 underline-offset-4 hover:underline"
+                  >
+                    book publishing packages and prices from $2,499
+                  </Link>
+                  .
+                </p>
+              )}
               <a href="/contact" className="btn-gold mt-6 text-[13px]">
                 Book a Free Consultation
               </a>
@@ -198,6 +231,36 @@ export default async function BlogPostPage({
             </div>
           </div>
         </section>
+
+        {(previousPost || nextPost) && (
+          <nav
+            aria-label="More guides"
+            className="border-t border-gold-500/10 bg-ink-950 pb-20"
+          >
+            <div className="container-site flex flex-col gap-4 sm:flex-row sm:justify-between">
+              {previousPost ? (
+                <Link
+                  href={`/blog/${previousPost.slug}`}
+                  className="inline-flex items-center gap-2 text-sm font-medium text-cream/85 transition-colors hover:text-gold-300"
+                >
+                  <ArrowLeft size={15} className="shrink-0 text-gold-400" />
+                  Previous guide: {previousPost.title}
+                </Link>
+              ) : (
+                <span />
+              )}
+              {nextPost && (
+                <Link
+                  href={`/blog/${nextPost.slug}`}
+                  className="inline-flex items-center gap-2 text-sm font-medium text-cream/85 transition-colors hover:text-gold-300 sm:text-right"
+                >
+                  Next guide: {nextPost.title}
+                  <ArrowRight size={15} className="shrink-0 text-gold-400" />
+                </Link>
+              )}
+            </div>
+          </nav>
+        )}
 
         <Contact />
       </main>
