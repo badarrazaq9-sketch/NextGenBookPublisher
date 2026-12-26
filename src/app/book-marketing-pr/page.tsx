@@ -7,6 +7,7 @@ import Reveal from "@/components/ui/Reveal";
 import Link from "next/link";
 import { Check, ArrowRight, Phone, Star } from "lucide-react";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import Navbar from "@/components/layout/Navbar";
 
 export default function MarketingPage() {
@@ -145,6 +146,15 @@ export default function MarketingPage() {
             </Reveal>
           </div>
         </section>
+        <RelatedLinks
+          title="More ways readers find your book"
+          links={[
+          { label: "BookTok author marketing", href: "/booktok-author-marketing" },
+          { label: "Author website design", href: "/author-website-design" },
+          { label: "Audiobook production services", href: "/audiobook-production" },
+          { label: "How to market a self-published book", href: "/blog/how-to-market-a-self-published-book" },
+          ]}
+        />
       </main>
       <Footer />
     </>

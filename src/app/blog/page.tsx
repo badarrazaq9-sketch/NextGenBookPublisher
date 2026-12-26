@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, CalendarDays } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import PageHeader from "@/components/ui/PageHeader";
 import Reveal from "@/components/ui/Reveal";
 import { posts } from "@/lib/blog";
@@ -68,6 +69,17 @@ export default function BlogIndexPage() {
           </div>
         </section>
 
+        <RelatedLinks
+          title="Popular author services"
+          links={[
+          { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" },
+          { label: "Audiobook production services", href: "/audiobook-production" },
+          { label: "BookTok author marketing", href: "/booktok-author-marketing" },
+          { label: "Author website design", href: "/author-website-design" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          ]}
+        />
         <Contact />
       </main>
       <Footer />

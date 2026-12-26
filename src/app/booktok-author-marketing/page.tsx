@@ -7,6 +7,7 @@ import Link from "next/link";
 import { Check, ArrowRight, Phone, Star } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 
 export default function BookTokPage() {
   return (
@@ -147,6 +148,15 @@ export default function BookTokPage() {
             </Reveal>
           </div>
         </section>
+        <RelatedLinks
+          title="Make the buy path easy"
+          links={[
+          { label: "Author website design", href: "/author-website-design" },
+          { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+          { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          ]}
+        />
       </main>
       <Footer />
     </>

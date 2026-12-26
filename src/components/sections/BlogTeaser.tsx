@@ -24,7 +24,7 @@ export default function BlogTeaser() {
         />
 
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {posts.map((post, i) => (
+          {[...posts].slice(-4).reverse().map((post, i) => (
             <Reveal key={post.slug} delay={(i % 4) * 0.08}>
               <Link
                 href={`/blog/${post.slug}`}

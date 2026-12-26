@@ -3,6 +3,7 @@
 import { Check, ArrowRight, PenTool, FileText, Palette, BookOpen, BarChart3, Headphones, Clapperboard, Globe, Rocket, Phone } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import PageHeader from "@/components/ui/PageHeader";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
@@ -234,35 +235,12 @@ function ServiceCard({ service, index }: { service: ServiceDetail; index: number
             href={service.href}
             className="btn-gold mt-8 inline-flex items-center gap-2 !px-7 !py-3"
           >
-            See This Service
+            See {service.title}
             <ArrowRight size={16} />
           </a>
         </div>
       </div>
     </Reveal>
-  );
-}
-
-function ServiceQuickCard({ service }: { service: ServiceDetail }) {
-  const Icon = service.icon;
-  return (
-    <a
-      href={`#${service.id}`}
-      className="group relative overflow-hidden rounded-xl border border-gold-500/10 bg-ink-800/50 p-6 transition-all duration-500 hover:border-gold-500/30 hover:bg-ink-800"
-    >
-      <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-lg border border-gold-500/15 bg-gold-500/5 transition-all duration-300 group-hover:border-gold-500/30 group-hover:bg-gold-500/10">
-        <Icon size={20} className="text-gold-400" />
-      </div>
-      <h4 className="font-display text-lg font-semibold text-cream text-gold-shimmer cursor-default">
-        {service.title}
-      </h4>
-      <p className="mt-2 text-sm leading-relaxed text-muted">
-        {service.shortDesc}
-      </p>
-      <div className="mt-4 flex items-center gap-1 text-xs font-medium text-gold-400 opacity-0 transition-all duration-300 group-hover:opacity-100">
-        Learn more <ArrowRight size={12} />
-      </div>
-    </a>
   );
 }
 
@@ -332,7 +310,7 @@ export default function ServicesPage() {
                   Book Free Consultation
                 </a>
                 <a
-                  href="tel:+1234567890"
+                  href="tel:+18434109324"
                   className="inline-flex items-center gap-2 text-sm font-medium text-cream/75 transition-colors hover:text-gold-300"
                 >
                   <Phone size={16} className="text-gold-400" />
@@ -342,6 +320,15 @@ export default function ServicesPage() {
             </Reveal>
           </div>
         </section> */}
+        <RelatedLinks
+          title="Not sure where to start"
+          links={[
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Our book publishing process", href: "/process" },
+          { label: "Book publishing guides for authors", href: "/blog" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          ]}
+        />
         <Contact/>
       </main>
       <Footer />

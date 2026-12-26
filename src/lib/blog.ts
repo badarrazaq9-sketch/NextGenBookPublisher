@@ -97,6 +97,7 @@ export const posts: BlogPost[] = [
       { label: "Self-publishing services", href: "/services" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Book editing services", href: "/editing-proofreading" },
+      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" }
     ],
   },
   {
@@ -241,6 +242,7 @@ export const posts: BlogPost[] = [
       { label: "Self-publishing services", href: "/services" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+      { label: "Book publishing packages and prices", href: "/pricing" }
     ],
   },
   {
@@ -312,6 +314,7 @@ export const posts: BlogPost[] = [
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Book cover design services", href: "/cover-design-typesetting" },
       { label: "Book editing services", href: "/editing-proofreading" },
+      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" }
     ],
   },
   {
@@ -386,6 +389,8 @@ export const posts: BlogPost[] = [
       { label: "Book marketing and PR services", href: "/book-marketing-pr" },
       { label: "Self-publishing services", href: "/services" },
       { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+      { label: "BookTok author marketing", href: "/booktok-author-marketing" },
+      { label: "Author website design", href: "/author-website-design" }
     ],
   },
   {
@@ -547,6 +552,7 @@ export const posts: BlogPost[] = [
       { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" }
     ],
   },
   {
@@ -618,6 +624,7 @@ export const posts: BlogPost[] = [
       { label: "Book publishing services and pricing", href: "/pricing" },
       { label: "Self-publishing services", href: "/services" },
       { label: "Book cover design services", href: "/cover-design-typesetting" },
+      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" }
     ],
   },
   {
@@ -810,6 +817,7 @@ export const posts: BlogPost[] = [
       { label: "Self-publishing services", href: "/services" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "How much does book editing cost", href: "/blog/how-much-does-book-editing-cost" },
+      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" }
     ],
   },
   {
@@ -942,6 +950,7 @@ export const posts: BlogPost[] = [
       { label: "Audiobook production services", href: "/audiobook-production" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "How to publish a book on Amazon KDP", href: "/blog/how-to-publish-a-book-on-amazon-kdp" },
+      { label: "Book marketing and PR services", href: "/book-marketing-pr" }
     ],
   },
   {
@@ -1012,6 +1021,7 @@ export const posts: BlogPost[] = [
       { label: "Book marketing and PR services", href: "/book-marketing-pr" },
       { label: "Book cover design services", href: "/cover-design-typesetting" },
       { label: "How to market a self-published book", href: "/blog/how-to-market-a-self-published-book" },
+      { label: "BookTok author marketing", href: "/booktok-author-marketing" }
     ],
   },
   {
@@ -1266,6 +1276,7 @@ export const posts: BlogPost[] = [
     serviceLinks: [
       { label: "Book marketing and PR services", href: "/book-marketing-pr" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "BookTok author marketing", href: "/booktok-author-marketing" }
     ],
   },
   {
@@ -1343,6 +1354,8 @@ export const posts: BlogPost[] = [
     serviceLinks: [
       { label: "Book marketing and PR services", href: "/book-marketing-pr" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
+      { label: "BookTok author marketing", href: "/booktok-author-marketing" },
+      { label: "Author website design", href: "/author-website-design" }
     ],
   },
   {
@@ -1501,6 +1514,8 @@ export const posts: BlogPost[] = [
       { label: "Book marketing and PR services", href: "/book-marketing-pr" },
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Book cover design and typesetting", href: "/cover-design-typesetting" },
+      { label: "BookTok author marketing", href: "/booktok-author-marketing" },
+      { label: "Author website design", href: "/author-website-design" }
     ],
   },
   {
@@ -1623,6 +1638,7 @@ export const posts: BlogPost[] = [
     serviceLinks: [
       { label: "Book publishing and distribution", href: "/publishing-distribution" },
       { label: "Book marketing and PR services", href: "/book-marketing-pr" },
+      { label: "Amazon KDP publishing services", href: "/amazon-kdp-publishing-services" }
     ],
   },
   {
@@ -1757,6 +1773,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Editing and proofreading services",
         "href": "/editing-proofreading"
+      },
+      {
+        "label": "Audiobook production services",
+        "href": "/audiobook-production"
       }
     ]
   },
@@ -1882,6 +1902,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Cover design and typesetting",
         "href": "/cover-design-typesetting"
+      },
+      {
+        "label": "Author website design",
+        "href": "/author-website-design"
       }
     ]
   },
@@ -2061,6 +2085,14 @@ export const posts: BlogPost[] = [
       {
         "label": "Book publishing and distribution",
         "href": "/publishing-distribution"
+      },
+      {
+        "label": "BookTok author marketing",
+        "href": "/booktok-author-marketing"
+      },
+      {
+        "label": "Author website design",
+        "href": "/author-website-design"
       }
     ]
   },
@@ -2213,6 +2245,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR services",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Amazon KDP publishing services",
+        "href": "/amazon-kdp-publishing-services"
       }
     ]
   },
@@ -2282,6 +2318,10 @@ export const posts: BlogPost[] = [
       {
         "label": "KDP royalties explained",
         "href": "/blog/kdp-royalties-explained-2026"
+      },
+      {
+        "label": "Amazon KDP publishing services",
+        "href": "/amazon-kdp-publishing-services"
       }
     ]
   },
@@ -2340,6 +2380,10 @@ export const posts: BlogPost[] = [
       {
         "label": "KDP royalties explained",
         "href": "/blog/kdp-royalties-explained-2026"
+      },
+      {
+        "label": "Audiobook production services",
+        "href": "/audiobook-production"
       }
     ]
   },
@@ -2392,6 +2436,10 @@ export const posts: BlogPost[] = [
       {
         "label": "How much does it cost to self publish a book",
         "href": "/blog/how-much-does-it-cost-to-self-publish-a-book"
+      },
+      {
+        "label": "Author website design",
+        "href": "/author-website-design"
       }
     ]
   },
@@ -2467,6 +2515,10 @@ export const posts: BlogPost[] = [
       {
         "label": "How much does it cost to self publish a book",
         "href": "/blog/how-much-does-it-cost-to-self-publish-a-book"
+      },
+      {
+        "label": "BookTok author marketing",
+        "href": "/booktok-author-marketing"
       }
     ]
   },
@@ -2545,6 +2597,14 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "BookTok author marketing",
+        "href": "/booktok-author-marketing"
+      },
+      {
+        "label": "Audiobook production services",
+        "href": "/audiobook-production"
       }
     ]
   },
@@ -2628,6 +2688,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Audiobook production services",
+        "href": "/audiobook-production"
       }
     ]
   },
@@ -2703,6 +2767,14 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Audiobook production services",
+        "href": "/audiobook-production"
+      },
+      {
+        "label": "BookTok author marketing",
+        "href": "/booktok-author-marketing"
       }
     ]
   },
@@ -2770,6 +2842,14 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Audiobook production services",
+        "href": "/audiobook-production"
+      },
+      {
+        "label": "Author website design",
+        "href": "/author-website-design"
       }
     ]
   },
@@ -2838,6 +2918,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "BookTok author marketing",
+        "href": "/booktok-author-marketing"
       }
     ]
   },
@@ -2907,6 +2991,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Book publishing packages and prices",
+        "href": "/pricing"
       }
     ]
   },
@@ -2979,6 +3067,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "BookTok author marketing",
+        "href": "/booktok-author-marketing"
       }
     ]
   },
@@ -3045,6 +3137,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Author website design",
+        "href": "/author-website-design"
       }
     ]
   },
@@ -3116,6 +3212,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Author website design",
+        "href": "/author-website-design"
       }
     ]
   },
@@ -3195,6 +3295,10 @@ export const posts: BlogPost[] = [
       {
         "label": "Book marketing and PR",
         "href": "/book-marketing-pr"
+      },
+      {
+        "label": "Audiobook production services",
+        "href": "/audiobook-production"
       }
     ]
   },

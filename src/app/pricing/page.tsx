@@ -95,14 +95,14 @@ const pricingPlans: PricingPlan[] = [
 ];
 
 const addOns = [
-  { name: "Additional ghostwriting words", price: "Custom quote" },
-  { name: "Audiobook production (by book length and narrator)", price: "Custom quote" },
-  { name: "BookTok author marketing (creator fees separate)", price: "Custom quote" },
-  { name: "Author website design", price: "Custom quote" },
-  { name: "Amazon KDP setup help for a finished book", price: "Custom quote" },
-  { name: "Extended book marketing", price: "Custom quote" },
-  { name: "Book trailer video", price: "Custom quote" },
-  { name: "Extra cover concept designs", price: "Custom quote" },
+  { name: "Additional ghostwriting words", price: "Custom quote", href: "/ghostwriting" },
+  { name: "Audiobook production (by book length and narrator)", price: "Custom quote", href: "/audiobook-production" },
+  { name: "BookTok author marketing (creator fees separate)", price: "Custom quote", href: "/booktok-author-marketing" },
+  { name: "Author website design", price: "Custom quote", href: "/author-website-design" },
+  { name: "Amazon KDP setup help for a finished book", price: "Custom quote", href: "/amazon-kdp-publishing-services" },
+  { name: "Extended book marketing", price: "Custom quote", href: "/book-marketing-pr" },
+  { name: "Book trailer video", price: "Custom quote", href: "/book-marketing-pr" },
+  { name: "Extra cover concept designs", price: "Custom quote", href: "/cover-design-typesetting" },
 ];
 
 /* ─────────── Schema: Product + Offer + PriceSpecification ─────────── */
@@ -297,7 +297,12 @@ export default function PricingPage() {
                       key={addon.name}
                       className="flex items-center justify-between rounded-xl border border-gold-500/10 bg-ink-900/50 px-5 py-4"
                     >
-                      <span className="text-sm text-cream/80">{addon.name}</span>
+                      <a
+                        href={addon.href}
+                        className="text-sm text-cream/80 underline-offset-4 transition-colors hover:text-gold-300 hover:underline"
+                      >
+                        {addon.name}
+                      </a>
                       <span className="font-display text-sm font-semibold text-gold-400">
                         {addon.price}
                       </span>
