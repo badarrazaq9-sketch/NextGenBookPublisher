@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/pricing",
     "/Faq",
     "/blog",
+    "/questionnaire",
     "/contact",
     "/privacy",
     "/terms",

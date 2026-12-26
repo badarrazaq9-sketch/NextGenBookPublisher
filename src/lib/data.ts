@@ -321,6 +321,7 @@ export const footerColumns = [
       // { label: "Why NexGen", href: "#why-us" },
       { label: "Pricing", href: "/pricing" },
       { label: "Blog", href: "/blog" },
+      { label: "Author Questionnaire", href: "/questionnaire" },
       { label: "Contact Us", href: "/contact" },
     ],
   },
