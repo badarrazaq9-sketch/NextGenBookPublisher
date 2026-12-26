@@ -152,6 +152,9 @@ export default function EditingPage() {
           { label: "Book publishing and distribution services", href: "/publishing-distribution" },
           { label: "How much does book editing cost", href: "/blog/how-much-does-book-editing-cost" },
           { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Start the book editing questionnaire", href: "/questionnaire?service=book-editing" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
       </main>

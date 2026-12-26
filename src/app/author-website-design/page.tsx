@@ -172,6 +172,9 @@ export default function AuthorWebsitePage() {
           { label: "Book publishing and distribution services", href: "/publishing-distribution" },
           { label: "How to sell books on your own website", href: "/blog/how-to-sell-books-on-your-own-website" },
           { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "Start the author website design questionnaire", href: "/questionnaire?service=author-website-design" },
+          { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
       </main>

@@ -99,6 +99,8 @@ export default function ContactPage() {
           { label: "All book publishing services", href: "/services" },
           { label: "Our book publishing process", href: "/process" },
           { label: "Book publishing guides for authors", href: "/blog" },
+          { label: "Start the author questionnaire", href: "/questionnaire" },
+          { label: "Publishing questions answered", href: "/Faq" },
           ]}
         />
         <WhyUs />

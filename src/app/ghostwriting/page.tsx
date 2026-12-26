@@ -167,6 +167,9 @@ export default function GhostwritingPage() {
           { label: "Book publishing and distribution services", href: "/publishing-distribution" },
           { label: "How to find a ghostwriter", href: "/blog/how-to-find-a-ghostwriter" },
           { label: "Book publishing packages and prices from $2,499", href: "/pricing" },
+          { label: "Start the ghostwriting questionnaire", href: "/questionnaire?service=ghostwriting" },
+          { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
       </main>

@@ -346,6 +346,8 @@ export default function PricingPage() {
           { label: "Start the author questionnaire", href: "/questionnaire" },
           { label: "All book publishing services", href: "/services" },
           { label: "Book a free publishing consultation", href: "/contact" },
+          { label: "Publishing questions answered", href: "/Faq" },
+          { label: "See published book examples", href: "/Ourbook" },
           ]}
         />
        <WhyUs />
