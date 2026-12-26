@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ArrowRight, PenTool, FileText, Palette, BookOpen, BarChart3, Headphones, Phone } from "lucide-react";
+import { Check, ArrowRight, PenTool, FileText, Palette, BookOpen, BarChart3, Headphones, Clapperboard, Phone } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import PageHeader from "@/components/ui/PageHeader";
@@ -125,6 +125,23 @@ const services: ServiceDetail[] = [
       "ACX-ready delivery",
       "Audible, Apple Books & Spotify",
       "Full rights stay with you",
+    ],
+  },
+  {
+    id: "booktok",
+    icon: Clapperboard,
+    title: "BookTok Author Marketing",
+    href: "/booktok-author-marketing",
+    image: "",
+    shortDesc: "Help BookTok readers discover your book with genre hooks, a content calendar and honest expectations.",
+    fullDesc:
+      "Many readers now find books in short videos. We plan BookTok hooks around your genre and tropes, build a posting calendar you can keep, check your profile buy path, and guide creator outreach with clear written agreements. No sales or viral guarantee, creator fees are separate.",
+    features: [
+      "Genre and hook planning",
+      "Content calendar and captions",
+      "Profile and buy path check",
+      "Creator outreach guidance",
+      "Custom quote add-on",
     ],
   },
 ];

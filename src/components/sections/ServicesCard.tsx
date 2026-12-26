@@ -6,6 +6,7 @@ import {
   Library,
   Megaphone,
   Headphones,
+  Clapperboard,
   Check,
   ArrowRight,
   type LucideIcon,
@@ -21,6 +22,7 @@ const iconMap: Record<string, LucideIcon> = {
   Library,
   Megaphone,
   Headphones,
+  Clapperboard,
 };
 
 export default function Services() {

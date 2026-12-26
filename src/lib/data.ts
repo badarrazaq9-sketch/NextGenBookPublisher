@@ -87,6 +87,15 @@ export const services = [
       "Audiobook production services for authors. Professional narration, studio mastering and distribution to Audible, Apple Books and Spotify.",
     points: ["Pro narrators", "Studio mastering", "ACX-ready delivery"],
   },
+  {
+    slug: "booktok-author-marketing",
+    href: "/booktok-author-marketing",
+    icon: "Clapperboard",
+    title: "BookTok Author Marketing",
+    description:
+      "BookTok marketing for authors. Genre hook planning, a content calendar and creator outreach guidance so readers can discover your book on TikTok, with no sales or viral guarantee.",
+    points: ["Hook and trope planning", "Content calendar", "Creator outreach guidance"],
+  },
 ];
 
 
@@ -281,6 +290,7 @@ export const footerColumns = [
       { label: "Publishing & Distribution", href: "/publishing-distribution" },
       { label: "Book Marketing", href: "/book-marketing-pr" },
       { label: "Audiobook Production", href: "/audiobook-production" },
+      { label: "BookTok Author Marketing", href: "/booktok-author-marketing" },
     ],
   },
   {

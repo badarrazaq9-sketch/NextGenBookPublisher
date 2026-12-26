@@ -111,6 +111,12 @@ export const meta = {
       "Book marketing and PR services for authors with a finished book. Launch campaigns, Amazon ads, press outreach and author platform building.",
     path: "/book-marketing-pr",
   }),
+  booktok: makeMetadata({
+    title: "BookTok Marketing for Authors",
+    description:
+      "BookTok marketing for authors. Genre hook planning, content calendar, profile setup and creator outreach guidance, with honest expectations and no sales guarantee.",
+    path: "/booktok-author-marketing",
+  }),
   audiobook: makeMetadata({
     title: "Audiobook Production Services",
     description:
