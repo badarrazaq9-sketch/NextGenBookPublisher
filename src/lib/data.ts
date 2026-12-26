@@ -96,6 +96,24 @@ export const services = [
       "BookTok marketing for authors. Genre hook planning, a content calendar and creator outreach guidance so readers can discover your book on TikTok, with no sales or viral guarantee.",
     points: ["Hook and trope planning", "Content calendar", "Creator outreach guidance"],
   },
+  {
+    slug: "author-website-design",
+    href: "/author-website-design",
+    icon: "Globe",
+    title: "Author Website Design",
+    description:
+      "Author website design for writers. One professional home for your books, email list and reader enquiries, with buy buttons that go straight to the retailer.",
+    points: ["Book and author pages", "Email list signup", "Mobile first design"],
+  },
+  {
+    slug: "amazon-kdp-publishing-services",
+    href: "/amazon-kdp-publishing-services",
+    icon: "Rocket",
+    title: "Amazon KDP Publishing",
+    description:
+      "Amazon KDP publishing services for authors. Setup under your own account, categories and keywords, and print and ebook files checked before upload.",
+    points: ["KDP title setup", "Categories and keywords", "Book page copy"],
+  },
 ];
 
 
@@ -230,7 +248,7 @@ export const pricingPlans = [
     cta: "Start Your Book",
   },
   {
-    name: "Legacy & Bestseller",
+    name: "Legacy Publication",
     tagline: "Ghostwritten, published & promoted",
     price: "$12,499",
     period: "starting at",
@@ -238,9 +256,9 @@ export const pricingPlans = [
     features: [
       "Everything in Signature",
       "Full ghostwriting by senior writer",
-      "Audiobook production",
+      "Audiobook production available as a custom quote",
       "PR & media outreach",
-      "Bestseller launch strategy",
+      "Launch marketing strategy",
       "12-month marketing support",
     ],
     cta: "Book a Consultation",
@@ -291,6 +309,8 @@ export const footerColumns = [
       { label: "Book Marketing", href: "/book-marketing-pr" },
       { label: "Audiobook Production", href: "/audiobook-production" },
       { label: "BookTok Author Marketing", href: "/booktok-author-marketing" },
+      { label: "Author Website Design", href: "/author-website-design" },
+      { label: "Amazon KDP Publishing", href: "/amazon-kdp-publishing-services" },
     ],
   },
   {

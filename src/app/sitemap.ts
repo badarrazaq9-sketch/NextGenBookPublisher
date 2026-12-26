@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/book-marketing-pr",
     "/audiobook-production",
     "/booktok-author-marketing",
+    "/author-website-design",
+    "/amazon-kdp-publishing-services",
     "/process",
     "/Ourbook",
     "/pricing",

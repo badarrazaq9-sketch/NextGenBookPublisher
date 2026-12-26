@@ -44,7 +44,7 @@ const pricingPlans: PricingPlan[] = [
       { text: "Author website", included: false },
       { text: "PR & media outreach", included: false },
     ],
-    cta: "Get Started",
+    cta: "Get a Starter Quote",
     ctaLink: "/contact?plan=starter",
   },
   {
@@ -67,7 +67,7 @@ const pricingPlans: PricingPlan[] = [
       { text: "Ghostwriting services", included: false },
       { text: "Author branding & website", included: false },
     ],
-    cta: "Most Popular  Choose Plan",
+    cta: "Get a Professional Quote",
     ctaLink: "/contact?plan=professional",
   },
   {
@@ -76,7 +76,7 @@ const pricingPlans: PricingPlan[] = [
     icon: Crown,
     price: "$12,499",
     priceNote: "One-time payment",
-    description: "The complete author transformation. From idea to bestseller with full-service support.",
+    description: "The complete author package. From idea to published book with full-service support.",
     features: [
       { text: "Everything in Professional, plus:", included: true },
       { text: "Full ghostwriting (up to 80,000 words)", included: true },
@@ -89,19 +89,20 @@ const pricingPlans: PricingPlan[] = [
       { text: "Audiobook production guidance", included: true },
       { text: "Dedicated publishing manager", included: true },
     ],
-    cta: "Go Elite",
+    cta: "Get an Elite Quote",
     ctaLink: "/contact?plan=elite",
   },
 ];
 
 const addOns = [
-  { name: "Additional 10,000 words", price: "$499" },
-  { name: "Audiobook production (custom quote, by book length and narrator)", price: "Custom quote" },
-  { name: "BookTok author marketing (custom quote, creator fees separate)", price: "Custom quote" },
-  { name: "Author website (5 pages)", price: "$1,999" },
-  { name: "Extended marketing (3 months)", price: "$2,499" },
-  { name: "Book trailer video", price: "$899" },
-  { name: "Extra cover concept designs", price: "$299" },
+  { name: "Additional ghostwriting words", price: "Custom quote" },
+  { name: "Audiobook production (by book length and narrator)", price: "Custom quote" },
+  { name: "BookTok author marketing (creator fees separate)", price: "Custom quote" },
+  { name: "Author website design", price: "Custom quote" },
+  { name: "Amazon KDP setup help for a finished book", price: "Custom quote" },
+  { name: "Extended book marketing", price: "Custom quote" },
+  { name: "Book trailer video", price: "Custom quote" },
+  { name: "Extra cover concept designs", price: "Custom quote" },
 ];
 
 /* ─────────── Schema: Product + Offer + PriceSpecification ─────────── */
@@ -122,7 +123,6 @@ const pricingSchema = {
     url: `https://www.nextgenbookpublishers.com/contact?plan=${plan.id}`,
     price: plan.price.replace(/[$,]/g, ""),
     priceCurrency: "USD",
-    priceValidUntil: "2026-12-31",
     availability: "https://schema.org/InStock",
     seller: {
       "@type": "LocalBusiness",
@@ -266,7 +266,7 @@ export default function PricingPage() {
                   <Check size={14} className="text-gold-400" /> Payment plans available
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <Check size={14} className="text-gold-400" /> 30-day money-back guarantee
+                  <Check size={14} className="text-gold-400" /> Free 30-minute consultation
                 </span>
               </div>
             </Reveal>
@@ -289,7 +289,7 @@ export default function PricingPage() {
                   Popular Add-Ons
                 </h3>
                 <p className="mt-2 text-center text-sm text-muted">
-                  Customize any package with these additional services
+                  Add-ons are quoted to your book, so you only pay for what you need. Ask for a custom quote and we will price each add-on in writing before you commit.
                 </p>
                 <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                   {addOns.map((addon) => (
@@ -309,7 +309,30 @@ export default function PricingPage() {
           </div>
         </section>
 
-        {/* ── CTA Banner ── */}
+        {/* ── Quote CTA ── */}
+        <section className="bg-ink-950 pb-20 lg:pb-28">
+          <div className="container-site max-w-4xl">
+            <Reveal>
+              <div className="rounded-2xl border border-gold-500/15 bg-gradient-to-br from-gold-500/10 via-transparent to-gold-500/5 p-8 text-center md:p-12">
+                <h3 className="font-display text-2xl font-bold text-cream md:text-3xl">
+                  Not Sure Which Package Fits Your Book?
+                </h3>
+                <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted">
+                  Tell us where your manuscript stands and what you want to achieve. We will recommend the smallest package that does the job, quote any add-ons in writing, and explain the next step with no pressure and no sales guarantee.
+                </p>
+                <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
+                  <a href="/contact" className="btn-gold inline-flex items-center justify-center gap-2">
+                    Get My Free Quote <ArrowRight size={16} />
+                  </a>
+                  <a href="/services" className="inline-flex items-center justify-center gap-2 rounded-full border border-gold-500/20 px-8 py-3 text-sm font-medium text-gold-300 transition-all hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200">
+                    Compare All Services
+                  </a>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
        <WhyUs />
        <Contact />
       </main>
