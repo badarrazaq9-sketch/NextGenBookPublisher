@@ -192,6 +192,13 @@ export default function Contact() {
                   <p className="text-center text-[11px] text-muted sm:text-left">
                     Protected by our mutual NDA. We never share your ideas or information.
                   </p>
+                  <p className="text-center text-sm text-muted sm:text-left">
+                    Prefer guided questions?{" "}
+                    <a href="/questionnaire" className="text-gold-300 underline">
+                      Start the author questionnaire
+                    </a>{" "}
+                    — about two minutes, service by service.
+                  </p>
                 </form>
               )}
             </div>

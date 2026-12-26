@@ -165,6 +165,12 @@ export const meta = {
       "Answers about rights, timelines, ghostwriting confidentiality, distribution, and publishing costs, for authors considering NexGen.",
     path: "/Faq",
   }),
+  questionnaire: makeMetadata({
+    title: "Author Questionnaire — Tell Us About Your Book",
+    description:
+      "Answer a few short questions about your book and the service you need — ghostwriting, editing, cover design, publishing, audiobook or BookTok marketing — and get an honest quote.",
+    path: "/questionnaire",
+  }),
   contact: makeMetadata({
     title: "Contact NexGen Book Publishers",
     description:
