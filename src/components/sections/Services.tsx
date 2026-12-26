@@ -7,6 +7,8 @@ import {
   Megaphone,
   Headphones,
   Clapperboard,
+  Globe,
+  Rocket,
   Check,
   ArrowRight,
   type LucideIcon,
@@ -23,6 +25,8 @@ const iconMap: Record<string, LucideIcon> = {
   Megaphone,
   Headphones,
   Clapperboard,
+  Globe,
+  Rocket,
 };
 
 export default function Services() {
@@ -33,7 +37,7 @@ export default function Services() {
           kicker="What We Do"
           title="Every chapter of publishing,"
           highlight="mastered."
-          description="Six disciplines, one team, zero hand-offs. Choose a single service or let us carry your book from blank page to published book."
+          description="One team, zero hand-offs. Choose a single service or let us carry your book from blank page to published book."
         />
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ArrowRight, PenTool, FileText, Palette, BookOpen, BarChart3, Headphones, Clapperboard, Phone } from "lucide-react";
+import { Check, ArrowRight, PenTool, FileText, Palette, BookOpen, BarChart3, Headphones, Clapperboard, Globe, Rocket, Phone } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import PageHeader from "@/components/ui/PageHeader";
@@ -46,7 +46,7 @@ const services: ServiceDetail[] = [
     id: "editing",
     icon: FileText,
     title: "Book Editing",
-     href: "/services/editing-proofreading",
+     href: "/editing-proofreading",
     image: "/services/editing.png",
     shortDesc: "From developmental editing to proofreading  polish your manuscript to perfection.",
     fullDesc:
@@ -63,7 +63,7 @@ const services: ServiceDetail[] = [
     id: "design",
     icon: Palette,
     title: "Cover Design",
-     href: "/services/cover-design-typesetting",
+     href: "/cover-design-typesetting",
     image: "/services/design.png",
     shortDesc: "Stunning covers that sell  designed by experienced cover artists.",
     fullDesc:
@@ -80,7 +80,7 @@ const services: ServiceDetail[] = [
     id: "publishing",
     icon: BookOpen,
     title: "Publishing",
-     href: "/services/publishing-distribution",
+     href: "/publishing-distribution",
     image: "/services/publishing.png",
     shortDesc: "End-to-end publishing  from ISBN to global distribution on every major platform.",
     fullDesc:
@@ -97,7 +97,7 @@ const services: ServiceDetail[] = [
     id: "marketing",
     icon: BarChart3,
     title: "Book Marketing",
-     href: "/services/book-marketing-pr",
+     href: "/book-marketing-pr",
     image: "/services/marketing.png",
     shortDesc: "Launch strategies that drive sales  from Amazon ads to PR campaigns.",
     fullDesc:
@@ -142,6 +142,40 @@ const services: ServiceDetail[] = [
       "Profile and buy path check",
       "Creator outreach guidance",
       "Custom quote add-on",
+    ],
+  },
+  {
+    id: "author-website",
+    icon: Globe,
+    title: "Author Website Design",
+    href: "/author-website-design",
+    image: "",
+    shortDesc: "One professional home for your books, email list and reader enquiries, designed mobile first.",
+    fullDesc:
+      "Readers search your name before they buy. We design author websites with clear book pages, buy buttons that go straight to the retailer, email list signup you own, and search basics built in. Custom quote add-on, included in the Elite package.",
+    features: [
+      "Book and author pages",
+      "Email list signup",
+      "Mobile first design",
+      "Search basics built in",
+      "Custom quote add-on",
+    ],
+  },
+  {
+    id: "amazon-kdp",
+    icon: Rocket,
+    title: "Amazon KDP Publishing",
+    href: "/amazon-kdp-publishing-services",
+    image: "",
+    shortDesc: "Your book live on Amazon KDP, set up under your account with files checked before upload.",
+    fullDesc:
+      "KDP publishing is included in our packages, and standalone setup help is a custom quote. We handle title setup, categories and keywords, book page copy and print and ebook file checks, so avoidable rejections do not delay your launch. No sales or bestseller guarantee.",
+    features: [
+      "KDP title setup under your account",
+      "Categories and keywords",
+      "Book page description",
+      "Print and ebook file checks",
+      "Included in publishing packages",
     ],
   },
 ];
@@ -197,10 +231,10 @@ function ServiceCard({ service, index }: { service: ServiceDetail; index: number
           </ul>
 
           <a
-            href="/contact"
+            href={service.href}
             className="btn-gold mt-8 inline-flex items-center gap-2 !px-7 !py-3"
           >
-            Get Started
+            See This Service
             <ArrowRight size={16} />
           </a>
         </div>

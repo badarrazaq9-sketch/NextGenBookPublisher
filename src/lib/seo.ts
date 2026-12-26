@@ -117,6 +117,18 @@ export const meta = {
       "BookTok marketing for authors. Genre hook planning, content calendar, profile setup and creator outreach guidance, with honest expectations and no sales guarantee.",
     path: "/booktok-author-marketing",
   }),
+  authorWebsite: makeMetadata({
+    title: "Author Website Design Services",
+    description:
+      "Author website design services for writers. Book pages with buy buttons, email list signup and mobile first design, quoted to your books and goals.",
+    path: "/author-website-design",
+  }),
+  amazonKdp: makeMetadata({
+    title: "Amazon KDP Publishing Services",
+    description:
+      "Amazon KDP publishing services for authors. KDP setup under your account, categories and keywords, book page copy and print and ebook files checked before upload.",
+    path: "/amazon-kdp-publishing-services",
+  }),
   audiobook: makeMetadata({
     title: "Audiobook Production Services",
     description:
