@@ -18,7 +18,7 @@ export default function FeaturedBooks() {
         <div className="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           {books.map((book, i) => (
             <Reveal key={book.title} delay={(i % 3) * 0.1}>
-              <a href="#contact" className="group block">
+              <a href="/Ourbook" className="group block">
                 <div className="relative overflow-hidden rounded-xl border border-gold-500/15 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.8)]">
                   <div className="relative aspect-[2/3] w-full">
                     <Image

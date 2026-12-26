@@ -42,6 +42,11 @@ export default function Process() {
           <a href="#contact" className="btn-outline">
             Book Your Free Consultation
           </a>
+          <p className="mt-5 text-sm text-muted">
+            <a href="/process" className="font-semibold text-gold-300 underline-offset-4 hover:underline">
+              See the full book publishing process
+            </a>
+          </p>
         </Reveal>
       </div>
     </section>
