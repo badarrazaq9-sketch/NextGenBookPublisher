@@ -16,6 +16,7 @@ const inter = Inter({
 
 import { orgSchema, localSchema, siteName, siteUrl, ogImage } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
+import ClickHook from "@/components/ClickHook";
 import Script from "next/script";
 
 export const metadata: Metadata = {
@@ -89,6 +90,7 @@ export default function RootLayout({
         <JsonLd data={[orgSchema, localSchema]} />
 
         {children}
+        <ClickHook />
         {/* Google Analytics 4 */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-8K29YJKPN1"
