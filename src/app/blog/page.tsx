@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, CalendarDays } from "lucide-react";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
+import { ArrowRight, CalendarDays, Clock3 } from "lucide-react";
 import RelatedLinks from "@/components/sections/RelatedLinks";
 import PageHeader from "@/components/ui/PageHeader";
 import Reveal from "@/components/ui/Reveal";
 import { posts } from "@/lib/blog";
+import { blogVisual, readingMinutes } from "@/lib/blog-visual";
 import { meta } from "@/lib/seo";
 import Contact from "@/components/sections/Contact";
 
@@ -22,9 +22,7 @@ function formatDate(date: string) {
 
 export default function BlogIndexPage() {
   return (
-    <>
-      <Navbar />
-      <main>
+    <main>
         <section className="relative overflow-hidden bg-ink-900 pb-20 pt-36 lg:pb-28 lg:pt-44">
           <div className="pointer-events-none absolute inset-0">
             <div className="absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-gold-500/3 blur-[120px]" />
@@ -41,26 +39,44 @@ export default function BlogIndexPage() {
 
         <section className="bg-ink-950 py-20 lg:py-28">
           <div className="container-site">
-            <div className="grid gap-6 md:grid-cols-2">
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {posts.map((post, i) => (
-                <Reveal key={post.slug} delay={(i % 2) * 0.1}>
+                <Reveal key={post.slug} delay={(i % 3) * 0.08}>
                   <Link
                     href={`/blog/${post.slug}`}
-                    className="group card-surface flex h-full flex-col p-8 transition-all duration-500 hover:-translate-y-1.5 hover:border-gold-500/30"
+                    className="group card-surface flex h-full flex-col overflow-hidden transition-all duration-500 hover:-translate-y-1.5 hover:border-gold-500/30"
                   >
-                    <p className="flex items-center gap-2 text-xs text-muted">
-                      <CalendarDays size={14} className="text-gold-400" />
-                      {formatDate(post.date)}
-                    </p>
-                    <h2 className="mt-4 font-display text-2xl font-semibold leading-snug text-cream transition-colors group-hover:text-gold-200">
-                      {post.title}
-                    </h2>
-                    <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
-                      {post.description}
-                    </p>
-                    <span className="mt-6 inline-flex items-center gap-2 text-[13px] font-semibold text-gold-300 transition-all group-hover:gap-3">
-                      Read the guide
-                      <ArrowRight size={14} />
+                    <span className="relative block aspect-[16/10] overflow-hidden">
+                      <Image
+                        src={blogVisual(post).src}
+                        alt={blogVisual(post).alt}
+                        fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                      <span className="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent" />
+                    </span>
+                    <span className="flex flex-1 flex-col p-7">
+                      <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted">
+                        <span className="inline-flex items-center gap-2">
+                          <CalendarDays size={14} className="text-gold-400" />
+                          {formatDate(post.date)}
+                        </span>
+                        <span className="inline-flex items-center gap-2">
+                          <Clock3 size={14} className="text-gold-400" />
+                          {readingMinutes(post)} min read
+                        </span>
+                      </span>
+                      <span className="mt-4 block font-display text-[1.35rem] font-semibold leading-snug text-cream transition-colors group-hover:text-gold-200">
+                        {post.title}
+                      </span>
+                      <span className="mt-3 block flex-1 text-sm leading-relaxed text-muted">
+                        {post.description}
+                      </span>
+                      <span className="mt-6 inline-flex items-center gap-2 text-[13px] font-semibold text-gold-300 transition-all group-hover:gap-3">
+                        Read the guide
+                        <ArrowRight size={14} />
+                      </span>
                     </span>
                   </Link>
                 </Reveal>
@@ -83,8 +99,6 @@ export default function BlogIndexPage() {
           ]}
         />
         <Contact />
-      </main>
-      <Footer />
-    </>
+    </main>
   );
 }

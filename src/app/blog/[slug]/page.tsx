@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, CalendarDays } from "lucide-react";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
+import { ArrowLeft, ArrowRight, CalendarDays, Check, Clock3 } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import { posts } from "@/lib/blog";
-import { ogImage, siteUrl } from "@/lib/seo";
+import { blogVisual, keyTakeaways, readingMinutes } from "@/lib/blog-visual";
+import { siteUrl } from "@/lib/seo";
 import Contact from "@/components/sections/Contact";
 
 export function generateStaticParams() {
@@ -31,7 +31,7 @@ export async function generateMetadata({
       description: post.description,
       url,
       siteName: "NexGen Book Publishers",
-      images: [{ url: ogImage, width: 1251, height: 835, alt: post.title }],
+      images: [{ url: `${siteUrl}${blogVisual(post).src}`, width: 1200, height: 800, alt: blogVisual(post).alt }],
       locale: "en_US",
       type: "article",
       publishedTime: `${post.date}T12:00:00-05:00`,
@@ -42,7 +42,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${post.title} | NexGen Book Publishers`,
       description: post.description,
-      images: [ogImage],
+      images: [`${siteUrl}${blogVisual(post).src}`],
     },
   };
 }
@@ -90,7 +90,7 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.description,
     url,
-    image: ogImage,
+    image: `${siteUrl}${blogVisual(post).src}`,
     datePublished: post.date,
     dateModified: post.date,
     author: {
@@ -136,7 +136,6 @@ export default async function BlogPostPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
 
-      <Navbar />
       <main>
         <article className="relative overflow-hidden bg-ink-900 pb-20 pt-36 lg:pb-28 lg:pt-44">
           <div className="pointer-events-none absolute inset-0">
@@ -152,7 +151,7 @@ export default async function BlogPostPage({
 
             <p className="mt-8 flex items-center gap-2 text-xs uppercase tracking-[0.22em] text-gold-400">
               <CalendarDays size={14} />
-              {formatDate(post.date)} · NexGen Book Publishers
+              {formatDate(post.date)} · {readingMinutes(post)} min read · NexGen Book Publishers
             </p>
 
             <h1 className="mt-5 font-display text-4xl font-bold leading-tight text-cream sm:text-5xl">
@@ -163,18 +162,61 @@ export default async function BlogPostPage({
               {post.description}
             </p>
 
-            <div className="mt-12 space-y-10 border-t border-gold-500/10 pt-10">
+            <figure className="mt-10">
+              <span className="relative block aspect-[16/9] overflow-hidden rounded-3xl border border-gold-500/15 shadow-[0_30px_80px_-30px_rgba(212,175,55,0.35)]">
+                <Image
+                  src={blogVisual(post).src}
+                  alt={blogVisual(post).alt}
+                  fill
+                  priority
+                  sizes="(max-width: 768px) 100vw, 768px"
+                  className="object-cover"
+                />
+                <span className="absolute inset-0 bg-gradient-to-t from-ink-950/45 via-transparent to-transparent" />
+              </span>
+              <figcaption className="mt-3 text-right text-[11px] text-muted/70">
+                Photo:{" "}
+                <a
+                  href={blogVisual(post).credit}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline-offset-4 hover:text-gold-300 hover:underline"
+                >
+                  Pexels
+                </a>
+              </figcaption>
+            </figure>
+
+            {keyTakeaways(post).length > 0 && (
+              <aside className="mt-10 rounded-3xl border border-gold-500/20 bg-ink-800/60 p-7 sm:p-8">
+                <h2 className="text-xs font-semibold uppercase tracking-[0.24em] text-gold-400">
+                  In this guide
+                </h2>
+                <ul className="mt-5 space-y-3">
+                  {keyTakeaways(post).map((item) => (
+                    <li key={item} className="flex items-start gap-3 text-[15px] leading-relaxed text-cream/90">
+                      <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold-500/15">
+                        <Check size={12} className="text-gold-300" />
+                      </span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+            )}
+
+            <div className="mt-12 space-y-12 border-t border-gold-500/10 pt-12">
               {post.sections.map((section, i) => (
                 <div key={i}>
                   {section.heading && (
-                    <h2 className="font-display text-2xl font-semibold text-cream sm:text-3xl">
+                    <h2 className="font-display text-2xl font-semibold leading-snug text-cream before:mb-4 before:block before:h-px before:w-12 before:bg-gold-500/70 sm:text-3xl">
                       {section.heading}
                     </h2>
                   )}
                   {section.paragraphs.map((paragraph, j) => (
                     <p
                       key={j}
-                      className="mt-4 text-base leading-relaxed text-cream/85"
+                      className="mt-5 text-[1.05rem] leading-8 text-cream/85"
                     >
                       {paragraph}
                     </p>
@@ -242,17 +284,33 @@ export default async function BlogPostPage({
                 <Link
                   key={rel.slug}
                   href={`/blog/${rel.slug}`}
-                  className="group card-surface flex h-full flex-col p-7 transition-all duration-500 hover:-translate-y-1.5 hover:border-gold-500/30"
+                  className="group card-surface flex h-full flex-col overflow-hidden transition-all duration-500 hover:-translate-y-1.5 hover:border-gold-500/30"
                 >
-                  <h3 className="font-display text-lg font-semibold leading-snug text-cream transition-colors group-hover:text-gold-200">
-                    {rel.title}
-                  </h3>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">
-                    {rel.description}
-                  </p>
-                  <span className="mt-5 inline-flex items-center gap-2 text-[13px] font-semibold text-gold-300">
-                    Read the guide
-                    <ArrowRight size={14} />
+                  <span className="relative block aspect-[16/10] overflow-hidden">
+                    <Image
+                      src={blogVisual(rel).src}
+                      alt={blogVisual(rel).alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <span className="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent" />
+                  </span>
+                  <span className="flex flex-1 flex-col p-7">
+                    <span className="inline-flex items-center gap-2 text-xs text-muted">
+                      <Clock3 size={13} className="text-gold-400" />
+                      {readingMinutes(rel)} min read
+                    </span>
+                    <span className="mt-3 block font-display text-lg font-semibold leading-snug text-cream transition-colors group-hover:text-gold-200">
+                      {rel.title}
+                    </span>
+                    <span className="mt-2 block flex-1 text-sm leading-relaxed text-muted">
+                      {rel.description}
+                    </span>
+                    <span className="mt-5 inline-flex items-center gap-2 text-[13px] font-semibold text-gold-300">
+                      Read the guide
+                      <ArrowRight size={14} />
+                    </span>
                   </span>
                 </Link>
               ))}
@@ -292,7 +350,6 @@ export default async function BlogPostPage({
 
         <Contact />
       </main>
-      <Footer />
     </>
   );
 }
