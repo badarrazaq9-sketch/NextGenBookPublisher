@@ -31,7 +31,7 @@ export async function generateMetadata({
       description: post.description,
       url,
       siteName: "NexGen Book Publishers",
-      images: [{ url: `${siteUrl}${blogVisual(post).src}`, width: 1200, height: 800, alt: blogVisual(post).alt }],
+      images: [{ url: blogVisual(post).src, width: 1200, height: 800, alt: blogVisual(post).alt }],
       locale: "en_US",
       type: "article",
       publishedTime: `${post.date}T12:00:00-05:00`,
@@ -42,7 +42,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${post.title} | NexGen Book Publishers`,
       description: post.description,
-      images: [`${siteUrl}${blogVisual(post).src}`],
+      images: [blogVisual(post).src],
     },
   };
 }
@@ -90,7 +90,7 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.description,
     url,
-    image: `${siteUrl}${blogVisual(post).src}`,
+    image: blogVisual(post).src,
     datePublished: post.date,
     dateModified: post.date,
     author: {

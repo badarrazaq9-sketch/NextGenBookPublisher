@@ -5,6 +5,10 @@ const nextConfig: NextConfig = {
   // Images are optimized by Next.js (responsive sizes, modern formats).
   // Do not set images.unoptimized: it serves full-size originals and
   // hurts page speed and Core Web Vitals.
+  images: {
+    // Blog hero photos are served from the Pexels CDN.
+    remotePatterns: [{ protocol: "https", hostname: "images.pexels.com" }],
+  },
 
   async headers() {
     return [

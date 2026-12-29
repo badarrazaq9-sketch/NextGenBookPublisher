@@ -2,8 +2,8 @@
 
 All photos are from Pexels under the Pexels license: free for personal and
 commercial use, attribution not required (given here and under each hero anyway).
-Files were downloaded into this folder on 2026-12-30, resized and compressed.
-No hotlinking, no AI images.
+Heroes are served from the Pexels CDN (images.pexels.com) because the
+push route is text-only and cannot commit JPG files. No AI images.
 License: https://www.pexels.com/license/
 
 | File | Source |
