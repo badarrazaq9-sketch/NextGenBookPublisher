@@ -301,17 +301,17 @@ export const faqs = [
 
 export const footerColumns = [
   {
+    /* Short main-services list only (2027-01-01); the full labelled
+       list lives on /services behind "View all services". */
     title: "Services",
     links: [
       { label: "Ghostwriting", href: "/ghostwriting" },
       { label: "Editing & Proofreading", href: "/editing-proofreading" },
-      { label: "Cover Design", href: "/cover-design-typesetting" },
+      { label: "Cover Design & Typesetting", href: "/cover-design-typesetting" },
       { label: "Publishing & Distribution", href: "/publishing-distribution" },
-      { label: "Book Marketing", href: "/book-marketing-pr" },
-      { label: "Audiobook Production", href: "/audiobook-production" },
-      { label: "BookTok Author Marketing", href: "/booktok-author-marketing" },
-      { label: "Author Website Design", href: "/author-website-design" },
+      { label: "Book Marketing & PR", href: "/book-marketing-pr" },
       { label: "Amazon KDP Publishing", href: "/amazon-kdp-publishing-services" },
+      { label: "View all services", href: "/services" },
     ],
   },
   {
