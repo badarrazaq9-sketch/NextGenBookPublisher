@@ -14,7 +14,17 @@ const contactCards = [
   { icon: Clock, label: "Hours", value: site.hours },
 ];
 
-export default function Contact() {
+export default function Contact({
+  kicker = "Contact",
+  title = "Let's talk about",
+  highlight = "your book.",
+  description = "Tell us where you are in the journey — an idea, a draft, or a finished manuscript — and we'll respond within one business day.",
+}: {
+  kicker?: string;
+  title?: string;
+  highlight?: string;
+  description?: string;
+} = {}) {
   const [submitted, setSubmitted] = useState(false);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
@@ -64,10 +74,10 @@ export default function Contact() {
     <section id="contact" className="relative py-24 lg:py-32">
       <div className="container-site">
         <SectionHeading
-          kicker="Contact"
-          title="Let's talk about"
-          highlight="your book."
-          description="Tell us where you are in the journey — an idea, a draft, or a finished manuscript — and we'll respond within one business day."
+          kicker={kicker}
+          title={title}
+          highlight={highlight}
+          description={description}
         />
 
         <div className="mt-14 grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
@@ -150,6 +160,7 @@ export default function Contact() {
                           </option>
                         ))}
                         <option value="Full Package" className="bg-ink-800">Full Publishing Package</option>
+                        <option value="Other" className="bg-ink-800">Other / Not sure yet</option>
                       </select>
                     </div>
                   </div>
